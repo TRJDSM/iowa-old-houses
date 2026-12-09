@@ -32,7 +32,7 @@ select,.btn{font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--
 .marker-cluster div{font-weight:700}
 #loc{position:absolute;z-index:1000;right:10px;bottom:calc(30px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;border:0;background:#fff;box-shadow:0 1px 5px rgba(0,0,0,.35);font-size:20px}
 @media (max-width:600px){.yr{font-size:10px;padding:1px 4px;border-width:1.5px}#q{font-size:16px}.dec button{font-size:12px;padding:6px 8px}select,.btn{font-size:13px;padding:7px 8px}#bar .row{flex-wrap:nowrap}#q{min-width:0}}</style>
-</head>
+<style>.tb-r,#rsb{display:none!important}</style></head>
 <body>
 <div id="map"></div>
 <div id="bar">
@@ -203,7 +203,7 @@ document.head.appendChild(css);
 var bar=document.createElement('div');bar.className='obar';
 bar.innerHTML='<div class="l l1"><button class="nm n1" title="Change map"></button><input type="range" class="s1" min="0" max="100"><button class="x mn" title="Make smaller" aria-label="Make smaller"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button><button class="x x1" title="Turn off">×</button></div>'+
 '<div class="l l2" style="display:none"><button class="nm n2" title="Change map"></button><input type="range" class="s2" min="0" max="100" value="60"><button class="x x2" title="Remove">×</button></div>'+
-'<div class="l r2"><button class="add">+ Add another layer</button><label class="lt"><input type="checkbox" class="lt1"> Lot lines (2017 data)</label></div><div class="tip"></div><div class="pk"></div>';
+'<div class="l r2"><button class="add">+ Add another layer</button><label class="lt"><input type="checkbox" class="lt1"> Lot lines</label></div><div class="tip"></div><div class="pk"></div>';
 D.appendChild(bar);
 var pill=document.createElement('button');pill.className='opill';D.appendChild(pill);var GC=D.querySelector('.omg'),LT=null;var dn=document.createElement('button');dn.className='omdone';dn.textContent='Done';var pn=D.querySelector('.pn');if(pn)pn.appendChild(dn);dn.addEventListener('click',function(e){e.stopPropagation();D.classList.remove('open');sync()});pill.addEventListener('click',function(){D.classList.remove('mini');try{localStorage.removeItem('OIH_obmin')}catch(e){}sync()});try{if(localStorage.getItem('OIH_obmin'))D.classList.add('mini')}catch(e){}MP.on('click',function(){if(D.classList.contains('open')&&O.cur!=='none'){D.classList.remove('open');sync()}});
 L.DomEvent.disableClickPropagation(bar);L.DomEvent.disableScrollPropagation(bar);
@@ -685,7 +685,7 @@ MP.getContainer().addEventListener('click',async function(ev){
  if(!on)return;var t=ev.target;if(t.closest&&t.closest('.leaflet-control,.leaflet-popup,.tbx,#rsb,#bar,.bpop,#loc,.marker-cluster,.leaflet-marker-icon'))return;
  ev.stopImmediatePropagation();ev.preventDefault();
  var ll=MP.mouseEventToLatLng(ev);
- try{var u=new URLSearchParams({geometry:ll.lng+','+ll.lat,geometryType:'esriGeometryPoint',inSR:'4326',spatialRel:'esriSpatialRelIntersects',outFields:'PARCELNUMB,PARCELCLAS,COUNTYNAME',returnGeometry:'true',outSR:'4326',geometryPrecision:'6',f:'geojson'});
+ try{var u=new URLSearchParams({geometry:ll.lng+','+ll.lat,geometryType:'esriGeometryPoint',inSR:'4326',spatialRel:'esriSpatialRelIntersects',outFields:'PARCELNUMB,PARCELCLAS,COUNTYNAME,UNPARCELID',returnGeometry:'true',outSR:'4326',geometryPrecision:'6',f:'geojson'});
   var j=await (await fetch(PU+'?'+u.toString())).json();var f=(j.features||[])[0];
   if(hl){MP.removeLayer(hl);hl=null}
   if(!f){L.popup().setLatLng(ll).setContent('<div class="lotp">No parcel found here.</div>').openOn(MP);return}
@@ -693,7 +693,7 @@ MP.getContainer().addEventListener('click',async function(ev){
   hl=L.geoJSON(f.geometry,{pane:'lotp',style:{color:'#fff',weight:5,fill:false,opacity:.95},interactive:false}).addTo(MP);
   L.geoJSON(f.geometry,{pane:'lotp',style:{color:'#1e6dff',weight:3,fill:true,fillColor:'#1e6dff',fillOpacity:.12},interactive:false}).addTo(hl);
   var la=ll.lat.toFixed(6),lo=ll.lng.toFixed(6),html='<div class="lotp"><b>Parcel '+esc(dp)+'</b><div class="c">'+esc(String(p.PARCELCLAS||'').toLowerCase())+(cty?' · '+esc(cty.charAt(0)+cty.slice(1).toLowerCase())+' County':'')+'</div>';
-  if(/^POLK$/i.test(cty)&&/^\d{14}$/.test(dp))html+='<a target="_blank" rel="noopener" href="https://www.assess.co.polk.ia.us/cgi-bin/web/tt/infoqry.cgi?tt=card/card&dp='+dp+'">Assessor record ↗</a>';
+  var ug=String(p.UNPARCELID||'').replace(/\D/g,'');if(/^POLK$/i.test(cty)&&/^\d{12}$/.test(ug))html+='<a target="_blank" rel="noopener" href="https://polk.iowaassessors.com/parcel/'+ug+'">Assessor record ↗</a>';
   html+='<a target="_blank" rel="noopener" href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+la+','+lo+'">Street View ↗</a></div>';
   L.popup({offset:[0,0]}).setLatLng(ll).setContent(html).openOn(MP)}catch(e){L.popup().setLatLng(ll).setContent('<div class="lotp">Lot lookup failed. Try again.</div>').openOn(MP)}
 },true);
