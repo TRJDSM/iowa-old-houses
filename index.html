@@ -57,7 +57,7 @@ const lab2=L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Ref
 const street=L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:20,maxNativeZoom:19,attribution:"&copy; OpenStreetMap contributors"});
 const hybrid=L.layerGroup([sat,lab,lab2]);
 const M=L.map("map",{zoomControl:true,layers:[hybrid]}).setView([41.66,-93.62],12);try{const v=JSON.parse(localStorage.getItem("OIH_view")||"null");if(v&&v.z)M.setView([v.la,v.lo],v.z,{animate:false})}catch(e){}M.on("moveend",()=>{try{const c=M.getCenter();localStorage.setItem("OIH_view",JSON.stringify({la:c.lat,lo:c.lng,z:M.getZoom()}))}catch(e){}});
-const hybridS=L.layerGroup([sum,lab,lab2]);const hybridN=L.layerGroup([ISL("naip_2025_nc",{maxNativeZoom:18}),lab,lab2]);const hybridM=L.layerGroup([ISL("naip_2023_nc",{maxNativeZoom:19}),lab,lab2]);L.control.layers({"Leaf-off photo (2023–25)":hybrid,"Summer photo":hybridS,"Street map":street},null,{position:"bottomleft"}).addTo(M);
+const hybridS=L.layerGroup([sum,lab,lab2]);const hybridN=L.layerGroup([ISL("naip_2025_nc",{maxNativeZoom:18}),lab,lab2]);const hybridM=L.layerGroup([ISL("naip_2023_nc",{maxNativeZoom:19}),lab,lab2]);L.control.layers({"Winter Photo":hybrid,"Summer Photo":hybridS,"Street Map":street},null,{position:"bottomleft"}).addTo(M);
 const CL=L.markerClusterGroup({disableClusteringAtZoom:17,maxClusterRadius:z=>z>=15?16:40,spiderfyOnMaxZoom:true,showCoverageOnHover:false,chunkedLoading:true});M.addLayer(CL);
 let on=new Set(DEC.map(d=>d[0]));
 $=id=>document.getElementById(id);
@@ -239,12 +239,13 @@ var oms=D.querySelector('.oms');if(oms)oms.addEventListener('change',after);
 setTimeout(function(){sync();try{var k=localStorage.getItem('OIH_ov2');if(k&&O.cur!=='none')addSecond(k)}catch(e){}if(O.cur!=='none')D.classList.remove('open')},600);
 /* ---------------- background maps ---------------- */
 var BASES=[
- {id:'sum',n:'Photo – summer',s:'Older Esri archive photo (date varies, looks like ~2017), green trees',l:BB.hybridS},
- {id:'n25',n:'Photo – summer 2025',s:'Iowa NAIP, Sept 2025, green trees but blurrier and darker',l:BB.hybridN}, {id:'leaf',n:'Photo – leaf-off',s:'Newest sharp photo: Iowa 2023–25, bare trees so you can see the ground (default)',l:BB.hybrid},
- {id:'new',n:'Photo – newest',s:'April 2026, blurrier and buildings lean',l:L.tileLayer('https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Imagery © Esri, Vantor'})},
- {id:'street',n:'Street map',s:'OpenStreetMap',l:BB.street},
- {id:'topo',n:'Topographic',s:'Esri world topo',l:L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Esri'})},
- {id:'blank',n:'No background',s:'Old map only',l:L.layerGroup()}
+ {id:'leaf',n:'Winter Photo',s:'Newest sharp photo, Iowa 2023 to 2025. Bare trees, so you can see the ground. Default.',l:BB.hybrid},
+ {id:'sum',n:'Summer Photo',s:'Esri archive, about 2017. Sharp, with green trees.',l:BB.hybridS},
+ {id:'n25',n:'Summer 2025',s:'Iowa NAIP, September 2025. Green trees, but softer and darker.',l:BB.hybridN},
+ {id:'new',n:'Spring 2026',s:'Esri, April 2026. Softer, and tall buildings lean.',l:L.tileLayer('https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Imagery © Esri, Vantor'})},
+ {id:'street',n:'Street Map',s:'OpenStreetMap streets and place names.',l:BB.street},
+ {id:'topo',n:'Topo Map',s:'Esri topographic map with hills and streams.',l:L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Esri'})},
+ {id:'blank',n:'No Background',s:'Old map only, on plain white.',l:L.layerGroup()}
 ];
 function curBase(){for(var i=0;i<BASES.length;i++)if(BASES[i].l&&MP.hasLayer(BASES[i].l))return BASES[i].id;return ''}
 function setBase(id){BASES.forEach(function(b){if(b.l&&MP.hasLayer(b.l))MP.removeLayer(b.l)});var b=BASES.filter(function(x){return x.id===id})[0];if(b&&b.l){b.l.addTo(MP);if(b.l.bringToBack)b.l.bringToBack()}try{localStorage.setItem('OIH_base3',id)}catch(e){}drawB()}
