@@ -1,10 +1,10 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 5:45:17 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 5:56:37 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
-Done (42): 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 40, 43, 44, 47, 51, 52, 55, 56, 57, 62, 63, 64, 66, 67, 68, 73, 78, 79
+Done (47): 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 40, 43, 44, 47, 50, 51, 52, 55, 56, 57, 62, 63, 64, 66, 67, 68, 73, 78, 79, 87, 88, 89, 90
 
 Questionable (11):
 - 8 (max 0.9 m, 2 corners): 2 corners on Market (0.9 m); tilt 16 matches downtown 15.5
@@ -19,7 +19,7 @@ Questionable (11):
 - 77 (max 0.3 m, 3 corners): 3 corners all on University (0.3 m); Ascension 60 m off (probably renamed)
 - 85 (max 0.8 m, 3 corners): 3 corners within 1 m (100 ft scale); 44th & University 19 m off
 
-Hidden (27):
+Hidden (32):
 - 1: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
 - 2: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
 - 3: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
@@ -28,6 +28,7 @@ Hidden (27):
 - 6: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
 - 7: rail area; two Market streets (N/S) on scan, unclear which is today Market
 - 19: rail yard / roundhouse, few streets
+- 20: two separate insets on one page (Grand at Terrace Rd / Grand by Ford Motor bldg) - needs split fit, tool does one per sheet
 - 33: river edge; only 2 corners on W 2nd, tilt 10 vs 13-15 next door
 - 34: near-miss: diagonal Pleasant/Woodland corners 4-8 m
 - 38: near-miss: W 14th & W 15th corners 6-7 m; 14th & Woodland gone
@@ -37,6 +38,7 @@ Hidden (27):
 - 48: Methodist Hospital / Pleasant curve area rebuilt
 - 49: Keosauqua Way area rebuilt; corners disagree 9-40 m
 - 53: W 2nd/3rd near School/Crocker do not match today 2nd Ave/3rd St spacing (99 m vs 142 m)
+- 54: only Center & 2nd/3rd survive; Chestnut gone and today Park St cuts a block that was solid in 1920 - 2 corners
 - 60: mostly St Ambrose cemetery; W 22nd/23rd at School/Olive no longer exist (I-235)
 - 61: near-miss: University corners fit but Cottage Grove corners 11-12 m off
 - 70: School/Olive/Atkins near W 18th-21st gone today (I-235); no matching corners
@@ -45,18 +47,22 @@ Hidden (27):
 - 75: University corners fit but Laurel corners 15-20 m off at any scale
 - 76: near-miss: only 4 corners exist today, best 3 at ~5 m, one 32 m off
 - 80: W 3rd/4th at School/Ridge/Ascension gone today (only 1 corner exists)
+- 81: only University Ave corners (all one street, jog differs from today); Ascension St rerouted today (now angles 190 m)
 - 82: Mercy Hospital area; W 2nd-4th at University/Division inconsistent (46-49 m)
+- 83: 100 ft scale, east of 2nd Ave by the river: only University Ave corners survive (Division, Ascension, Sycamore, W 1st gone)
+- 84: 100 ft scale, river flats east of 2nd Ave: only School St at 2nd survives (Ridge, Willow, Short, W 1st gone)
 - 86: 100 ft scale; curved streets (Harwood/Woodland), corners 19-22 m - needs careful label check
 
-Not tried yet (16): 20, 50, 54, 81, 83-84, 87-96
+Not tried yet (6): 91-96
 
 ## Volume 2 (sheets 151-254)
 
 Done (61): 151, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 166, 167, 168, 169, 170, 171, 172, 173, 176, 177, 178, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 192, 193, 194, 195, 196, 197, 198, 203, 204, 207, 209, 210, 212, 213, 214, 220, 221, 223, 228, 231, 232, 242, 243, 245, 246, 247, 248
 
-Questionable (12):
+Questionable (13):
 - 165 (max 3.4 m, 4 corners): E 22nd & Des Moines also within 1 m
 - 199 (max 3.9 m, 3 corners): 1920 SE 15th Ct = today SE 15th; 1920 Astor = today SE 15th Ct
+- 208 (max 5.9 m, 4 corners): rotated sheet (15 deg, matches its north arrow); 4 corners within 6 m but E9th&Des Moines (14 m) and E10th&Lyon (9 m) dropped - check
 - 211 (max 0.1 m, 2 corners): only Walker corners exist today (0.4 m); tilt 14.7 matches 223/224
 - 216 (max 6.6 m, 3 corners): 2 crisp corners on E 19th 1-2 m apart; Hubbell/Lyon 6.6 m (fuzzy corner)
 - 217 (max 3.6 m, 4 corners): 1920 E 21st = today E 21st Ct; 1920 E 20th Ct = today E 21st
@@ -68,7 +74,7 @@ Questionable (12):
 - 244 (max 1.1 m, 3 corners): Granger/SE 5th 11.5 m off, dropped
 - 252 (max 1.3 m, 3 corners): 3 corners all on Lacona (within 1.3 m); Davis not in OSM there
 
-Hidden (27):
+Hidden (30):
 - 152: 1920 E 2nd to E 4th spacing 30 m shorter than today; cannot match both
 - 174: E 12th-13th, Walnut-Court: grid rotated ~30-40 deg; Walnut-Court spacing 136 m on scan vs 153 m today
 - 175: skewed E 14th-15th Walnut/Dean/Court block; corners disagree 7-17 m, Court jogs at E 14th on scan
@@ -79,6 +85,7 @@ Hidden (27):
 - 201: mostly empty; only SE 18th crosses Maury (same SE 18th problem as 200)
 - 202: stock yards, only SE 20th/Maury
 - 205: same as 152: E 2nd-E 4th is 135 m on scan vs 87 m today (E 2nd moved)
+- 206: rebuilt: only E5th&Lyon, E6th&Lyon survive today, and Lyon now angles 29 m between them (flat on sheet); Maple/Longfellow gone
 - 215: sideways sheet; E 18th/University on scan do not match today (University now Easton Blvd); Claypool/Hubbell corners 11-13 m
 - 219: industrial river edge (Iowa Pipe & Tile); Hays/Algona gone; needs landmarks
 - 222: Fillmore/Buchanan do not meet E 12th today; Fremont jogs at E 9th on scan
@@ -89,6 +96,8 @@ Hidden (27):
 - 234: west half street names conflict with modern (32-38 m), retry later
 - 235: near-miss: 3 of 5 corners fit (2.5-6 m), Des Moines/E 29th off 6-9 m; Maple jogs at E 29th
 - 236: half-scale sheet printed sideways, needs corner matching
+- 237: State Fairgrounds, 100 ft scale: only E 30th St corners (Grand, Walnut, Logan) survive - all on one line; fair roads rebuilt
+- 238: State Fairgrounds interior, 100 ft scale: no public street intersections
 - 240: normal scale (not half). Only E 18th crosses Court and Vine; needs a 3rd landmark
 - 241: Clay and Monroe Av no longer exist (south of Raccoon River)
 - 249: Hillside-Fulton on SW 1st is 203 m on scan vs 236 m today; Hartford gone; Indianola Rd re-routed
@@ -97,7 +106,7 @@ Hidden (27):
 - 253: several separate insets (Capitol Clay Co, greenhouses, brick works) - each needs its own placement
 - 254: several separate insets (schools, tire co) - each needs its own placement
 
-Not tried yet (4): 206, 208, 237-238
+Not tried yet (0): none
 
 ## Volume 3 (sheets 301-391)
 
@@ -118,7 +127,7 @@ Not tried yet (75): 307-308, 319-391
 
 ## Totals
 
-Done 112, questionable 24, hidden 60. A * after a done sheet means fitted but not yet published.
+Done 117, questionable 25, hidden 68. A * after a done sheet means fitted but not yet published.
 
 ## Street-name notes
 
