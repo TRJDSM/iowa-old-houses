@@ -259,3 +259,15 @@ Everything was already published to GitHub except a separate copy of the last fe
 ### Next
 1. Refit the remaining 1901 sheets with the method above (+-8 m), eye-check each, publish in batches.
 2. Still open from before: Valley Junction plat atlas (1902 Hovey vs 1914 Kenyon), stereo photo (waiting on card back), commercial Assessor data (waiting on Tyler's records request), final missed-address list, links on the pre-1900 raw list.
+
+
+## Dec 11, 2026 (after midnight): 1901 refit DONE (two batches live)
+- Tool: work/fit1901.js (load after rowkit.js on work/blank.html; F.init(), await F.fit(i), F.show([...])). Results cache: localStorage FIT1901b, decisions FIT1901acc on trjdsm.github.io.
+- 137 of 225 sheets refit and live (batch 1: 69 sheets, batch 2: 68), plus 0170a from earlier. Every one eye-checked with modern lot lines drawn over it.
+- Rejected after eye check (left at old position; area redeveloped, too few lot lines, or fit unclear): 0036,0071b,0064n,0090,0177b,0177c,0190,0221c,0222a,0176,0224,0223,0238a,0238b,0236w,0088,0231a,0232a,0013,0170b,0217,0025,0030,0032,0001,0002,0003,0004,0005,0011,0012,0010a,0010b,0014,0026a,0026b,0038,0049,0050,0051,0052,0084b,0087,0092,0094a,0094b,0151,0180,0181,0189a,0195a,0195b,0198b,0219a,0219b,0165
+- Not changed (already within about a foot, no ink found, or too few parcels): 0061a,0061b,0059b,0059c,0057a,0058a,0058b,0192,0070a,0065b,0065c,0167,0208b,0213b,0213c,0213d,0221b,0225,0228,0206,0238b2,0238d,0157,0227,0031,0094c,0179,0189b,0198a,0219c,0166
+- Some part sheets (0061b, 0059b, 0059c, 0057a, 0058a, 0070a, 0208b, 0213d) gave zero ink: their crops may be blank or the region string is off. Worth a look.
+- Downtown west / rail yard sheets (0001-0014) mostly rejected: modern parcels there don't follow the 1901 blocks. These need hand anchors (street corners) like the 1884 downtown work.
+- Moving corners from the work page to GitHub: put JSON in window.name, add a button that copies it (navigator.clipboard needs a real click, use the computer click), then in the GitHub editor tab add a textarea, focus it and press cmd+v (Mac). Then JSON.parse the SHEETS array in the editor, set a and b, JSON.stringify and replace (round-trips exactly).
+
+### Next: 1920s Sanborn overlay (Tyler asked for it as the overnight project)
