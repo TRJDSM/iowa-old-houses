@@ -618,6 +618,7 @@ function MP(){return window.OV&&OV.M}
 document.addEventListener('click',function(e){
  var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a||e.defaultPrevented)return;
  var u=a.href;if(!/^https?:/i.test(u)||a.hostname===location.hostname)return;
+ if(/assess\.co\.polk\.ia\.us/i.test(u)){var d=u.match(/dp=(\d{14})/),v=d&&window.OIHM&&OIHM[d[1]];if(!v)return;u=(typeof v[0]==='string'?'https://polk.iowaassessors.com/parcel/':'https://polk.iowaassessors.com/parcel/gid/')+v[0];a.href=u;e.stopPropagation()}
  try{var m=MP(),p=m&&m._popup;if(p&&m.hasLayer(p)){var ll=p.getLatLng();sessionStorage.setItem('OIH_back',JSON.stringify({la:ll.lat,lo:ll.lng,t:Date.now()}))}}catch(x){}
  a.target='_blank';a.rel='noopener';
  var w=null;try{w=window.open(u,'_blank')}catch(x){}
