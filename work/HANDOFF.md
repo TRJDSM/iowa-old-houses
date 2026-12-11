@@ -291,3 +291,18 @@ Everything was already published to GitHub except a separate copy of the last fe
 - Sheets 229-236 and 239 are drawn at 100 ft/in (half scale): place them with {k:2} (patch G.place so W=334*(o.k||1), H=396*(o.k||1); not yet in the committed fit1920.js). 231-234 and 236 accepted that way.
 - Rejected (skip) so far in Vol 2: 158, 174-176, 179, 180, 201-203, 205-208, 214-219, 222-227, 235, 239.
 - Vol 2 left to try: 229, 230 (k:2), 240-254 (south side, rotation about -15: th0 -8 th 17). Then Vol 1 and Vol 3.
+
+## 1920 - Dec 11 afternoon: what went wrong and the new method
+
+What went wrong: sheets were first placed by matching modern parcel lines and checked with small thumbnails. Where blocks repeat, a sheet one block off still looks right, so several were 30-230 m off (159-161, 164, 168, 170, 184-186, 209, 213). Also whole page images (titles, margins) were drawn, so a sheet border printed over its neighbor.
+
+New method (required for every sheet):
+1. Named street intersections from OpenStreetMap (Overpass), saved in localStorage XI.
+2. On the raw 1920 scan, click 3-6 named intersections spread across the sheet.
+3. Rigid fit (shift + rotate, fixed Sanborn scale). Corners off more than 6 m are dropped; pass only with 3+ corners all within 6 m (2 only when both agree and the other streets are gone).
+4. Trim each sheet to its own area: midline toward each neighbor sheet plus 1.2% page-edge inset (voro()).
+5. Look at seams on a modern street map before publishing.
+
+Data in localStorage on trjdsm.github.io: CPV1920 (clicks, names, fits), STAT1920 (status per sheet), XI (OSM intersections), AUDCODE / BOOT20 (tools).
+
+Hidden / to do later: 152 (E 2nd-E 4th spacing on 1920 sheet ~30 m different from today), 165, 167, 169 (two strips each), 177 (Redhead Park area), 181-183, 190 (rail yards, no streets left), 191 (streets rebuilt), 200, 231 (Garfield corner conflicts), 232, 233, 234, 236 (half-scale, 236 printed sideways), plus never-placed 229, 230, 240-254 and the held-back list. 204 and 211 used only 2 surviving corners.
