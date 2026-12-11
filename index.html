@@ -171,7 +171,7 @@ css.textContent=[
 '.tbx{position:fixed;right:10px;top:132px;z-index:1200;display:flex;flex-direction:column;gap:8px}',
 '.tbx button{width:44px;height:44px;border-radius:22px;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}',
 '.tbx svg{width:22px;height:22px;stroke:#1c1c1c;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}',
-'.bpop{position:fixed;right:62px;top:132px;z-index:1200;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.3);padding:6px;display:none;min-width:210px;font:600 14px system-ui}',
+'.bpop .bph{font:700 13px system-ui;letter-spacing:.06em;text-transform:uppercase;color:#555;padding:10px 14px 6px;border-bottom:1px solid #e5e5e5;margin-bottom:4px}.bpop{position:fixed;right:62px;top:132px;z-index:1200;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.3);padding:6px;display:none;min-width:210px;font:600 14px system-ui}',
 '.bpop.on{display:block}.bpop button{display:block;width:100%;text-align:left;border:0;background:none;padding:10px 12px;border-radius:8px;font:600 14px system-ui;color:#1c1c1c}',
 '.bpop button.on{background:#e8eefb;color:#1f3f8f}.bpop small{display:block;font-weight:500;color:#666;font-size:12px}',
 'body.snapmode .leaflet-control-container,body.snapmode .tbx,body.snapmode .bpop,body.snapmode #bar,body.snapmode #loc,body.snapmode #sqp{visibility:hidden!important}',
@@ -255,7 +255,7 @@ tbx.innerHTML='<button class="tb-b" title="Background map" aria-label="Backgroun
 document.body.appendChild(tbx);
 var bp=document.createElement('div');bp.className='bpop';document.body.appendChild(bp);
 function placeT(){var h=document.getElementById('bar');var t=h?Math.round(h.getBoundingClientRect().bottom)+10:132;tbx.style.top=t+'px';bp.style.top=t+'px'}window.addEventListener('resize',function(){setTimeout(placeT,50)});
-function drawB(){var c=curBase();bp.innerHTML=BASES.map(function(b){return '<button data-b="'+b.id+'" class="'+(b.id===c?'on':'')+'">'+b.n+'<small>'+b.s+'</small></button>'}).join('')}
+function drawB(){var c=curBase();bp.innerHTML='<div class="bph">Background Map</div>'+BASES.map(function(b){return '<button data-b="'+b.id+'" class="'+(b.id===c?'on':'')+'">'+b.n+'<small>'+b.s+'</small></button>'}).join('')}
 drawB();placeT();setTimeout(placeT,800);
 $q('.tb-b',tbx).onclick=function(){drawB();bp.classList.toggle('on')};
 bp.onclick=function(e){var b=e.target.closest('button[data-b]');if(b){setBase(b.dataset.b);bp.classList.remove('on')}};
