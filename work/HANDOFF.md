@@ -306,3 +306,10 @@ New method (required for every sheet):
 Data in localStorage on trjdsm.github.io: CPV1920 (clicks, names, fits), STAT1920 (status per sheet), XI (OSM intersections), AUDCODE / BOOT20 (tools).
 
 Hidden / to do later: 152 (E 2nd-E 4th spacing on 1920 sheet ~30 m different from today), 165, 167, 169 (two strips each), 177 (Redhead Park area), 181-183, 190 (rail yards, no streets left), 191 (streets rebuilt), 200, 231 (Garfield corner conflicts), 232, 233, 234, 236 (half-scale, 236 printed sideways), plus never-placed 229, 230, 240-254 and the held-back list. 204 and 211 used only 2 surviving corners.
+
+## 1920 - Dec 11 ~2:30 PM
+
+Added back with corner fits (all within 4 m): 165, 167, 169, 177 (Redhead Park lines up), 181, 182, 183, 231, 232, 233 (half-scale, fixed width 658 m works).
+Sheet search now uses the 1920 sheets when the 1920 layer is on.
+OSM intersections (XI) now cover 41.54-41.68 N, 93.52-93.70 W.
+Still hidden: 152, 190, 191, 200 (SE 16th-18th spacing does not match today), 229 (Arthur-Milton spacing off), 234 (west half names conflict), 236 (sideways), 241 (Clay / Monroe gone). Not yet tried: 230, 240, 242-254, Vol 1, Vol 3.
