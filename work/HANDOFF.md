@@ -276,3 +276,11 @@ Everything was already published to GitHub except a separate copy of the last fe
 - Tried: auto-georeferencing the key map by correlating it with parcel edges. Failed (no clear peak; key map is too busy). Don't retry.
 - Tried: big loops inside the page. Chrome kills the tab after ~45-60 s of blocking. Keep every call under ~20 s.
 - PLAN for placing 1920 sheets: (1) a few manual control points per key map -> key georef; (2) read each sheet number's label position off the key map -> rough center; (3) north-up, fixed scale -> first guess; (4) refine by correlating the 1920 sheet's ink against the already-placed 1901 sheets' ink (buildings make it unique, unlike lot lines alone) plus parcels; (5) eye-check thumbnails with street names; (6) add a "1920s Sanborn" layer to index.html (SHEETS20, same entry format) and publish in batches.
+
+### 1920 progress (Dec 11, ~3 AM)
+- WORKS: work/fit1920.js. Load rowkit.js, fit1901.js, fit1920.js on work/blank.html, then await G.init(). Loop: await G.batch(list, 9000, {r:50}) (about 1 sheet per call; keep lim ~9000 so one call stays under 45 s), then await G.show([4 sheet numbers]) + screenshot, then G.ok([...]) / G.bad([...]). G.ok refits the key-map georef (G.kfit).
+- Rotation: east side and downtown-east sheets are about -15 deg (default search th0 -8, th 17 covers it). North side / E Grand east of 14th are about 0 deg: use {r:50, th0:0, th:8}.
+- LIVE: new "1920 Sanborn" layer (top of old map menu). index.html has const SHEETS20 (31 sheets of Vol 2: 151-157, 159-173, 187-190, 209-212, 220), san20, LY.s1920, NOTE.s1920, PRI/GOOD include s1920. To add sheets: JSON.parse the SHEETS20 array in the editor, push {id,a}, stringify back.
+- Results cache: localStorage FIT1920 (key '02629_02_1920-NNNN', ok:'eye' accepted / 'bad'). Vol 2 key labels are in fit1920.js (G.LBL['007']).
+- Rejected so far (parcels changed too much; need anchors from the placed 1901 sheets or hand control points): 158, 174, 175, 205, 206, 207, 208, 219. 176 placed but not yet eye-checked.
+- Vol 2 still to do: 177-186, 191-204, 213-218, 221-236, 239-254. Then Vol 1 (sanborn02629_006, key maps are files 'ind1','ind2','cbd') and Vol 3 (sanborn02629_008, key 'file 0000'): read label positions off each key map the same way (G.LBL[vol]) and set G.vol.
