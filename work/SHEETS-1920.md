@@ -1,6 +1,6 @@
 # 1920 Sanborn - sheet tracker
 
-Auto-built from the work data, 12/11/2026, 4:53:26 PM. Live on map: 135 sheets (136 pieces).
+Auto-built from the work data, 12/11/2026, 4:54:40 PM. Live on map: 135 sheets (136 pieces).
 
 Method: click named street corners on the scan, fit to OpenStreetMap intersections. Vol 2 fixed scale; Vol 1 photos vary slightly, so scale is fitted per sheet (usually 330-358 m page width). Good = 3+ corners within 6 m.
 
@@ -37,7 +37,7 @@ Method: click named street corners on the scan, fit to OpenStreetMap intersectio
 - 252: 3 corners all on Lacona (within 1.3 m); Davis not in OSM there
 - 317: 3 corners within 3 m but tilt 2.8 deg vs ~0 next door; 2nd Av corner 73 m off
 
-## 3. Hidden - not on the map (58)
+## 3. Hidden - not on the map (60)
 
 - 1: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
 - 2: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
@@ -96,12 +96,14 @@ Method: click named street corners on the scan, fit to OpenStreetMap intersectio
 - 301: Drake campus edge; 26th gone; Clark jogs at 27th, corners 4-6 m with odd scale
 - 302: Drake campus; only 25th & Carpenter still exists
 - 303: Forest corners fit (W 366) but Clark 13 m off at every scale - check Vol 3 scale first
+- 304: near-miss: only Carpenter corners, spacing off (5-10 m) - same 22nd-25th spacing issue as 303
+- 305: 1920 20th = today MLK Pkwy here, but 19th-22nd / Clark-Forest spacing still off 7-10 m
 - 309: near-miss: 14th jogs at Forest; 3 corners 4-8 m
 
 ## Not tried yet
 
 - Vol 1: 20, 50, 54, 81, 83, 84, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96
-- Vol 3: 304, 305, 306, 307, 308, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391
+- Vol 3: 306, 307, 308, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391
 
 ## Street-name notes
 
