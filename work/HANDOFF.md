@@ -284,3 +284,10 @@ Everything was already published to GitHub except a separate copy of the last fe
 - Results cache: localStorage FIT1920 (key '02629_02_1920-NNNN', ok:'eye' accepted / 'bad'). Vol 2 key labels are in fit1920.js (G.LBL['007']).
 - Rejected so far (parcels changed too much; need anchors from the placed 1901 sheets or hand control points): 158, 174, 175, 205, 206, 207, 208, 219. 176 placed but not yet eye-checked.
 - Vol 2 still to do: 177-186, 191-204, 213-218, 221-236, 239-254. Then Vol 1 (sanborn02629_006, key maps are files 'ind1','ind2','cbd') and Vol 3 (sanborn02629_008, key 'file 0000'): read label positions off each key map the same way (G.LBL[vol]) and set G.vol.
+
+### 1920 progress (Dec 11, ~10:30 AM)
+- LIVE: SHEETS20 has 58 Vol 2 sheets (added 177, 178, 181-186, 191-200, 204, 213, 221, 228, 231-234, 236).
+- The overnight stall was self-inflicted: long in-page loops froze the tab, so screenshots timed out. The Mac was awake. Run ONE sheet per tool call and it stays responsive.
+- Sheets 229-236 and 239 are drawn at 100 ft/in (half scale): place them with {k:2} (patch G.place so W=334*(o.k||1), H=396*(o.k||1); not yet in the committed fit1920.js). 231-234 and 236 accepted that way.
+- Rejected (skip) so far in Vol 2: 158, 174-176, 179, 180, 201-203, 205-208, 214-219, 222-227, 235, 239.
+- Vol 2 left to try: 229, 230 (k:2), 240-254 (south side, rotation about -15: th0 -8 th 17). Then Vol 1 and Vol 3.
