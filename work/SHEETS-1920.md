@@ -1,61 +1,93 @@
-# 1920 Sanborn Vol 2 - sheet tracker
+# 1920 Sanborn - sheet tracker
 
-Updated Dec 11 2026, 4:30 PM. Method: click named street corners on the scan, fit to today's OSM intersections at fixed Sanborn scale. Good = 3+ corners all within 6 m.
+Auto-built from the work data, 12/11/2026, 4:27:07 PM. Live on map: 107 sheets (108 pieces).
 
-## 1. Done (on the map, checked)
+Method: click named street corners on the scan, fit to OpenStreetMap intersections. Vol 2 fixed scale; Vol 1 photos vary slightly, so scale is fitted per sheet (usually 330-353 m page width). Good = 3+ corners within 6 m.
 
-151, 153, 154, 155, 156 (2 pieces), 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 176, 177, 178, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 192, 193, 194, 195, 196, 197, 198, 199, 203, 204, 207, 209, 210, 212, 213, 214, 217, 218, 220, 221, 223, 228, 231, 232, 233, 242, 243, 244, 245, 246, 247, 248
+## 1. Done (91)
 
-## 2. Questionable (on the map, weaker evidence - check these)
+- Vol 1 (30): 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 40, 43, 44, 47, 51, 52
+- Vol 2 (61): 151, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 166, 167, 168, 169, 170, 171, 172, 173, 176, 177, 178, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 192, 193, 194, 195, 196, 197, 198, 203, 204, 207, 209, 210, 212, 213, 214, 220, 221, 223, 228, 231, 232, 242, 243, 245, 246, 247, 248
 
-- 239: 3 corners, all on E 32nd (within 1.5 m); E 31st gone today
-- 252: 3 corners, all on Lacona (within 1.3 m); Davis not in OSM there
-- 211: only 2 corners, both on Walker (0.4 m); tilt matches 223/224
-- 216: 2 clean corners on E 19th; Hubbell/Lyon corner 6.6 m off
-- 224: only 2 corners on E 14th (E 15th gone today); tilt matches 223
-- 226: only 2 corners on E 16th; tilt matches 225
+## 2. Questionable - on the map, weaker evidence (16)
 
-## 3. Hidden (not on the map)
+- 8: 2 corners on Market (0.9 m); tilt 16 matches downtown 15.5
+- 35: 1920 W 21st matched to MLK Pkwy (built on old 21st); corners 3.8-5 m
+- 39: 3 corners all on Center (free scale 353)
+- 42: 3 corners all on Pleasant (0.4 m)
+- 165: E 22nd & Des Moines also within 1 m
+- 199: 1920 SE 15th Ct = today SE 15th; 1920 Astor = today SE 15th Ct
+- 211: only Walker corners exist today (0.4 m); tilt 14.7 matches 223/224
+- 216: 2 crisp corners on E 19th 1-2 m apart; Hubbell/Lyon 6.6 m (fuzzy corner)
+- 217: 1920 E 21st = today E 21st Ct; 1920 E 20th Ct = today E 21st
+- 218: 1920 E 21st = today E 21st Ct
+- 224: 2 corners on E 14th (0.1 m) + rotation matches 223; E 15th not in OSM
+- 226: 2 corners on E 16th (2.7 m); rotation -74.7 agrees with 225 (-74.3) found independently
+- 233: 3 corners along Cleveland; Easton corner 9 m off (Easton reworked)
+- 239: 3 corners all on E 32nd (0.6-1.5 m); E 31st gone today
+- 244: Granger/SE 5th 11.5 m off, dropped
+- 252: 3 corners all on Lacona (within 1.3 m); Davis not in OSM there
 
-- 152, 205: E 2nd moved (E 2nd-E 4th is 135 m on scan, 87 m today)
-- 174: E 12th-13th Walnut-Court, spacing off ~17 m
-- 175: skewed E 14th-15th Walnut/Dean/Court, corners disagree 7-17 m
-- 180: almost blank (Walnut to Dean, E 20th-22nd)
-- 190: rail yards
-- 191: area rebuilt
-- 200, 201: 1920 SE 16th Ct to SE 18th is ~80 m shorter than today; only SE 18th usable
-- 202: stock yards, only one usable street
-- 206, 208: scan image will not load
-- 215: sideways; University there is now Easton Blvd; corners 11-13 m
-- 219: river edge industrial, Hays/Algona gone
-- 222: Fillmore/Buchanan no longer meet E 12th; Fremont jogs
-- 225: near miss - 3 corners on Walker only, 4-9 m (McKinley = today E 17th Ct)
-- 227: river edge, Fillmore gone
-- 229: Arthur-Milton spacing off
-- 230: only E 14th; spacing off
-- 234: west half names conflict 30-40 m
-- 235: near miss - 3 of 5 corners fit, 2 off 6-9 m
-- 236: half-scale, printed sideways
-- 240: only E 18th crosses Court/Vine
-- 241: Clay and Monroe Av gone
-- 249: Hillside-Fulton on SW 1st is 203 m on scan vs 236 m today; Hartford gone
-- 250: only Indianola Rd (re-routed) crosses named streets
+## 3. Hidden - not on the map (43)
+
+- 1: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
+- 2: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
+- 3: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
+- 4: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
+- 5: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
+- 6: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
+- 7: rail area; two Market streets (N/S) on scan, unclear which is today Market
+- 19: rail yard / roundhouse, few streets
+- 33: river edge; only 2 corners on W 2nd, tilt 10 vs 13-15 next door
+- 34: near-miss: diagonal Pleasant/Woodland corners 4-8 m
+- 38: near-miss: W 14th & W 15th corners 6-7 m; 14th & Woodland gone
+- 41: Vol 1: only 2 corners match (W 19th/Leyner, W 18th/Crocker); Crocker jogs
+- 45: W 13th/14th no longer meet Center/Park (rebuilt)
+- 46: W 12th Pl-14th / Park / Pleasant area rebuilt; few matching corners
+- 48: Methodist Hospital / Pleasant curve area rebuilt
+- 49: Keosauqua Way area rebuilt; corners disagree 9-40 m
+- 152: 1920 E 2nd to E 4th spacing 30 m shorter than today; cannot match both
+- 174: E 12th-13th, Walnut-Court: grid rotated ~30-40 deg; Walnut-Court spacing 136 m on scan vs 153 m today
+- 175: skewed E 14th-15th Walnut/Dean/Court block; corners disagree 7-17 m, Court jogs at E 14th on scan
+- 180: almost blank (Walnut to Dean, E 20th-22nd); dashed lines do not match street spacing
+- 190: no modern streets left (rail yards) to check against
+- 191: streets rebuilt (MLK Pkwy), no matching intersections
+- 200: 1920 SE 16th Ct-SE 18th is 221 m; with 199 fixed, SE 18th today would be 78 m further east. Only 2 corners (SE 18th).
+- 201: mostly empty; only SE 18th crosses Maury (same SE 18th problem as 200)
+- 202: stock yards, only SE 20th/Maury
+- 205: same as 152: E 2nd-E 4th is 135 m on scan vs 87 m today (E 2nd moved)
+- 215: sideways sheet; E 18th/University on scan do not match today (University now Easton Blvd); Claypool/Hubbell corners 11-13 m
+- 219: industrial river edge (Iowa Pipe & Tile); Hays/Algona gone; needs landmarks
+- 222: Fillmore/Buchanan do not meet E 12th today; Fremont jogs at E 9th on scan
+- 225: near-miss: 3 corners on Walker only, 4-9 m; McKinley is today E 17th Ct. Needs a corner off Walker
+- 227: river edge; Fillmore gone, 1920 E 6th seems to be today E 7th; only 1 usable corner
+- 229: Arthur-Milton spacing on scan (~100 m) vs today (128 m); street names may have shifted
+- 230: only one N-S street (E 14th); Thompson/Wilson/Mattern/Jefferson evenly spaced on scan but not today
+- 234: west half street names conflict with modern (32-38 m), retry later
+- 235: near-miss: 3 of 5 corners fit (2.5-6 m), Des Moines/E 29th off 6-9 m; Maple jogs at E 29th
+- 236: half-scale sheet printed sideways, needs corner matching
+- 240: normal scale (not half). Only E 18th crosses Court and Vine; needs a 3rd landmark
+- 241: Clay and Monroe Av no longer exist (south of Raccoon River)
+- 249: Hillside-Fulton on SW 1st is 203 m on scan vs 236 m today; Hartford gone; Indianola Rd re-routed
+- 250: only Indianola Rd (re-routed) crosses named streets; Hartford gone
 - 251: only Hartford (gone) crosses SE 5th/6th/8th
-- 253, 254: several separate insets (clay works, greenhouses, schools) - each needs its own placement
+- 253: several separate insets (Capitol Clay Co, greenhouses, brick works) - each needs its own placement
+- 254: several separate insets (schools, tire co) - each needs its own placement
 
 ## Not tried yet
 
-Vol 1 (0001-0096), Vol 3 (0301-0391)
+- Vol 1: 20, 50, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96
+- Vol 3: 301-391 (all)
 
 ## Street-name notes
 
-- 1920 "E 21st St" (NE, Ankeny/Maple/Lyon) = today E 21st Ct
-- 1920 "E 20th St Ct" there = today E 21st
-- 1920 McKinley (sheet 225) = today E 17th Ct
+- 1920 E 21st St (NE, Ankeny/Maple/Lyon) = today E 21st Ct; 1920 E 20th St Ct there = today E 21st
+- 1920 McKinley (225) = today E 17th Ct
 - 1920 E University east of Dixon = today Easton Blvd
-- 1920 SE 15th Ct (sheet 199) = today SE 15th; 1920 Astor there = today SE 15th Ct
+- 1920 SE 15th Ct (199) = today SE 15th; 1920 Astor there = today SE 15th Ct
+- 1920 W 21st (Vol 1) = today MLK Pkwy
 
 ## Fix log
 
 - 204 was live one block (170 m) too far east. Refit Dec 11 with 6 corners within 4.5 m.
-- 199 refit with corners on two streets (was one street only).
+- 199 refit with corners on two streets.
