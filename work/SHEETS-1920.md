@@ -1,16 +1,15 @@
 # 1920 Sanborn Vol 2 - sheet tracker
 
-Updated Dec 11 2026, 3 PM. Method: click named street corners on the scan, fit to today's OSM intersections at fixed Sanborn scale. Good = 3+ corners all within 6 m.
+Updated Dec 11 2026, 3:30 PM. Method: click named street corners on the scan, fit to today's OSM intersections at fixed Sanborn scale. Good = 3+ corners all within 6 m.
 
 ## 1. Done (on the map, checked)
 
-151, 153, 154, 155, 156 (2 pieces), 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 176, 177, 178, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 192, 193, 194, 195, 196, 197, 198, 207, 209, 210, 212, 213, 214, 217, 218, 220, 221, 223, 228, 231, 232, 233
+151, 153, 154, 155, 156 (2 pieces), 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 176, 177, 178, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 192, 193, 194, 195, 196, 197, 198, 199, 203, 204, 207, 209, 210, 212, 213, 214, 217, 218, 220, 221, 223, 228, 231, 232, 233
 
 ## 2. Questionable (on the map, weaker evidence - check these)
 
-- 199: 3 corners, but all on SE 15th (one street)
-- 204: only SE 25th usable; shifted 14 m west
-- 211: only 2 corners, both on Walker
+- 239: 3 corners, all on E 32nd (within 1.5 m); E 31st gone today
+- 211: only 2 corners, both on Walker (0.4 m); tilt matches 223/224
 - 216: 2 clean corners on E 19th; Hubbell/Lyon corner 6.6 m off
 - 224: only 2 corners on E 14th (E 15th gone today); tilt matches 223
 - 226: only 2 corners on E 16th; tilt matches 225
@@ -23,7 +22,7 @@ Updated Dec 11 2026, 3 PM. Method: click named street corners on the scan, fit t
 - 180: almost blank (Walnut to Dean, E 20th-22nd)
 - 190: rail yards
 - 191: area rebuilt
-- 200, 201: SE 16th-18th spacing does not match today
+- 200, 201: 1920 SE 16th Ct to SE 18th is ~80 m shorter than today; only SE 18th usable
 - 202: stock yards, only one usable street
 - 206, 208: scan image will not load
 - 215: sideways; University there is now Easton Blvd; corners 11-13 m
@@ -41,7 +40,7 @@ Updated Dec 11 2026, 3 PM. Method: click named street corners on the scan, fit t
 
 ## Not tried yet
 
-203, 239, 242-254 (south side - streets mostly gone, will need landmarks), Vol 1 (0001-0096), Vol 3 (0301-0391)
+242-254 (south side - streets mostly gone, will need landmarks), Vol 1 (0001-0096), Vol 3 (0301-0391)
 
 ## Street-name notes
 
@@ -49,3 +48,9 @@ Updated Dec 11 2026, 3 PM. Method: click named street corners on the scan, fit t
 - 1920 "E 20th St Ct" there = today E 21st
 - 1920 McKinley (sheet 225) = today E 17th Ct
 - 1920 E University east of Dixon = today Easton Blvd
+- 1920 SE 15th Ct (sheet 199) = today SE 15th; 1920 Astor there = today SE 15th Ct
+
+## Fix log
+
+- 204 was live one block (170 m) too far east. Refit Dec 11 with 6 corners within 4.5 m.
+- 199 refit with corners on two streets (was one street only).
