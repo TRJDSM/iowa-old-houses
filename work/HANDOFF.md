@@ -313,3 +313,12 @@ Added back with corner fits (all within 4 m): 165, 167, 169, 177 (Redhead Park l
 Sheet search now uses the 1920 sheets when the 1920 layer is on.
 OSM intersections (XI) now cover 41.54-41.68 N, 93.52-93.70 W.
 Still hidden: 152, 190, 191, 200 (SE 16th-18th spacing does not match today), 229 (Arthur-Milton spacing off), 234 (west half names conflict), 236 (sideways), 241 (Clay / Monroe gone). Not yet tried: 230, 240, 242-254, Vol 1, Vol 3.
+
+## 1920 - Dec 11 ~4 PM (64 sheets live)
+
+Added, all by named-corner fit: 158, 176, 179, 207, 214, 217, 218, 223 (corners within 4 m).
+Added with 2 crisp corners + rotation check: 216 (Hubbell/Lyon corner 6.6 m), 224 (E 15th gone from OSM; rotation matches 223), 226 (rotation matches 225).
+KEY FINDING: 1920 street numbers in the NE (around Ankeny/Maple/Lyon) are shifted. 1920 "E 21st St" = today E 21st Ct, 1920 "E 20th St Ct" = today E 21st. Try this on other hidden NE sheets.
+1920 McKinley (sheet 225) = today E 17th Ct.
+Still hidden (reasons in STAT1920): 174, 175 (skewed Walnut/Dean/Court), 180 (blank), 201, 202 (stock yards), 205 and 152 (E 2nd moved), 215, 219, 222, 225 and 235 (near-misses), 227, 229, 230, 240, 241. 206 and 208 images missing.
+Next: 203, 236, 239, 242-254 (south side, need landmarks), then Vol 1 / Vol 3.
