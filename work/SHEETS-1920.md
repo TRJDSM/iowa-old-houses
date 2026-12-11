@@ -1,16 +1,16 @@
 # 1920 Sanborn - sheet tracker
 
-Auto-built from the work data, 12/11/2026, 4:50:29 PM. Live on map: 129 sheets (130 pieces).
+Auto-built from the work data, 12/11/2026, 4:53:26 PM. Live on map: 135 sheets (136 pieces).
 
 Method: click named street corners on the scan, fit to OpenStreetMap intersections. Vol 2 fixed scale; Vol 1 photos vary slightly, so scale is fitted per sheet (usually 330-358 m page width). Good = 3+ corners within 6 m.
 
-## 1. Done (106)
+## 1. Done (111)
 
 - Vol 1 (42): 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 40, 43, 44, 47, 51, 52, 55, 56, 57, 62, 63, 64, 66, 67, 68, 73, 78, 79
 - Vol 2 (61): 151, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 166, 167, 168, 169, 170, 171, 172, 173, 176, 177, 178, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 192, 193, 194, 195, 196, 197, 198, 203, 204, 207, 209, 210, 212, 213, 214, 220, 221, 223, 228, 231, 232, 242, 243, 245, 246, 247, 248
-- Vol 3 (3): 310, 311, 312
+- Vol 3 (8): 310, 311, 312, 313, 314, 315, 316, 318
 
-## 2. Questionable - on the map, weaker evidence (23)
+## 2. Questionable - on the map, weaker evidence (24)
 
 - 8: 2 corners on Market (0.9 m); tilt 16 matches downtown 15.5
 - 35: 1920 W 21st matched to MLK Pkwy (built on old 21st); corners 3.8-5 m
@@ -35,6 +35,7 @@ Method: click named street corners on the scan, fit to OpenStreetMap intersectio
 - 239: 3 corners all on E 32nd (0.6-1.5 m); E 31st gone today
 - 244: Granger/SE 5th 11.5 m off, dropped
 - 252: 3 corners all on Lacona (within 1.3 m); Davis not in OSM there
+- 317: 3 corners within 3 m but tilt 2.8 deg vs ~0 next door; 2nd Av corner 73 m off
 
 ## 3. Hidden - not on the map (58)
 
@@ -100,7 +101,7 @@ Method: click named street corners on the scan, fit to OpenStreetMap intersectio
 ## Not tried yet
 
 - Vol 1: 20, 50, 54, 81, 83, 84, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96
-- Vol 3: 304, 305, 306, 307, 308, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391
+- Vol 3: 304, 305, 306, 307, 308, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391
 
 ## Street-name notes
 
