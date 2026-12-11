@@ -86,3 +86,29 @@ https://tile.loc.gov/image-services/iiif/service:gmd:gmd415m:g4154m:g4154dm:{id}
 | E North | University |
 | 21st St (at Grand) | MLK Pkwy |
 | E 4th (sheets 179–181) | Now the rail corridor |
+
+## Lot-line fitting with rowkit.js (added Dec 10, 2026)
+
+This is the most accurate way found so far to place a sheet. It replaced the street-centerline method for the whole 1884 downtown set (sheets 2 to 15). The 1901 sheets have not been redone with it yet.
+
+How it works: it pulls modern parcel lines and street centerlines for the area, keeps the parcel edges that run beside a street (block faces), finds the matching block line drawn on the scan, and solves the sheet position from those matches.
+
+### Steps
+
+1. Open `work/blank.html` on the live site in a fresh browser tab. Chrome discards the tab after about 10 minutes, so write results down as they come.
+2. Load the kit: `var s=document.createElement('script');s.src='rowkit.js?'+Date.now();document.head.appendChild(s)`
+3. For each sheet: `R.add(key,id,a,k)` (id like `g026291884:02629_1884-0012`), then `R.load(key)`. Once per area: `R.area([west,south,east,north])`.
+4. `R.fmt(R.fit(key,{aff:true}))` returns the new corners and the leftover error at each block face, in meters.
+5. `R.tab(key)` lists every face and where the sheet line sits. Use it when the automatic fit drops too many faces, then pick faces by hand with `R.picks` and `R.solve`.
+6. `R.view([keys],lat,lon,metersPerPixel,{key:a})` draws the sheets with lot lines in red and centerlines in blue. Look at it before publishing.
+
+### What was learned
+
+- Lot lines are better anchors than centerlines. A centerline can sit 2 m off the middle of the right of way (E Locust St does).
+- The scans are not square. Scale across the page differs from scale down the page by 0 to 4%, so solve an affine, not a similarity. Sheet 10 is 4% off.
+- Lot lines inside a block repeat every 22 ft. A north-south face can lock onto the wrong line if the start is more than about 3 m off. The fit skips faces with two equally good matches.
+- Railroad corridors have many parallel lines. Check faces there by eye.
+- A street that was widened or moved shows up as one face that will not fit. Leave it out.
+- Sheet 8 (rail yard) has few surviving lot lines. It is tied to sheet 5 at four block corners on the Vine St curb, plus SW 5th, SW 7th and Market faces.
+
+Results and the old corners are in `sanborn1884_positions.json` under `ROW84`.
