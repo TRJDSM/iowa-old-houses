@@ -1,44 +1,25 @@
-# 1920 Sanborn - sheet tracker
+# 1920 Sanborn sheet tracker
 
-Auto-built from the work data, 12/11/2026, 4:54:40 PM. Live on map: 135 sheets (136 pieces).
+Updated 12/11/2026, 5:45:17 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
-Method: click named street corners on the scan, fit to OpenStreetMap intersections. Vol 2 fixed scale; Vol 1 photos vary slightly, so scale is fitted per sheet (usually 330-358 m page width). Good = 3+ corners within 6 m.
+## Volume 1 (sheets 1-96, downtown/near west/north)
 
-## 1. Done (111)
+Done (42): 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 40, 43, 44, 47, 51, 52, 55, 56, 57, 62, 63, 64, 66, 67, 68, 73, 78, 79
 
-- Vol 1 (42): 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 40, 43, 44, 47, 51, 52, 55, 56, 57, 62, 63, 64, 66, 67, 68, 73, 78, 79
-- Vol 2 (61): 151, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 166, 167, 168, 169, 170, 171, 172, 173, 176, 177, 178, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 192, 193, 194, 195, 196, 197, 198, 203, 204, 207, 209, 210, 212, 213, 214, 220, 221, 223, 228, 231, 232, 242, 243, 245, 246, 247, 248
-- Vol 3 (8): 310, 311, 312, 313, 314, 315, 316, 318
+Questionable (11):
+- 8 (max 0.9 m, 2 corners): 2 corners on Market (0.9 m); tilt 16 matches downtown 15.5
+- 35 (max 5 m, 4 corners): 1920 W 21st matched to MLK Pkwy (built on old 21st); corners 3.8-5 m
+- 39 (max 1.5 m, 3 corners): 3 corners all on Center (free scale 353)
+- 42 (max 0.4 m, 3 corners): 3 corners all on Pleasant (0.4 m)
+- 58 (max 5.2 m, 4 corners): 4 corners 2-5 m; School is at the sheet edge
+- 59 (max 0.9 m, 3 corners): 3 corners all on School (within 1 m)
+- 65 (max 2 m, 4 corners): 4 corners all on University (within 2 m)
+- 69 (max 0.9 m, 3 corners): 3 corners all on University (within 1 m)
+- 72 (max 1.4 m, 2 corners): only 2 corners on School (1.4 m); tilt matches neighbors
+- 77 (max 0.3 m, 3 corners): 3 corners all on University (0.3 m); Ascension 60 m off (probably renamed)
+- 85 (max 0.8 m, 3 corners): 3 corners within 1 m (100 ft scale); 44th & University 19 m off
 
-## 2. Questionable - on the map, weaker evidence (24)
-
-- 8: 2 corners on Market (0.9 m); tilt 16 matches downtown 15.5
-- 35: 1920 W 21st matched to MLK Pkwy (built on old 21st); corners 3.8-5 m
-- 39: 3 corners all on Center (free scale 353)
-- 42: 3 corners all on Pleasant (0.4 m)
-- 58: 4 corners 2-5 m; School is at the sheet edge
-- 59: 3 corners all on School (within 1 m)
-- 65: 4 corners all on University (within 2 m)
-- 69: 3 corners all on University (within 1 m)
-- 72: only 2 corners on School (1.4 m); tilt matches neighbors
-- 77: 3 corners all on University (0.3 m); Ascension 60 m off (probably renamed)
-- 85: 3 corners within 1 m (100 ft scale); 44th & University 19 m off
-- 165: E 22nd & Des Moines also within 1 m
-- 199: 1920 SE 15th Ct = today SE 15th; 1920 Astor = today SE 15th Ct
-- 211: only Walker corners exist today (0.4 m); tilt 14.7 matches 223/224
-- 216: 2 crisp corners on E 19th 1-2 m apart; Hubbell/Lyon 6.6 m (fuzzy corner)
-- 217: 1920 E 21st = today E 21st Ct; 1920 E 20th Ct = today E 21st
-- 218: 1920 E 21st = today E 21st Ct
-- 224: 2 corners on E 14th (0.1 m) + rotation matches 223; E 15th not in OSM
-- 226: 2 corners on E 16th (2.7 m); rotation -74.7 agrees with 225 (-74.3) found independently
-- 233: 3 corners along Cleveland; Easton corner 9 m off (Easton reworked)
-- 239: 3 corners all on E 32nd (0.6-1.5 m); E 31st gone today
-- 244: Granger/SE 5th 11.5 m off, dropped
-- 252: 3 corners all on Lacona (within 1.3 m); Davis not in OSM there
-- 317: 3 corners within 3 m but tilt 2.8 deg vs ~0 next door; 2nd Av corner 73 m off
-
-## 3. Hidden - not on the map (60)
-
+Hidden (27):
 - 1: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
 - 2: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
 - 3: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
@@ -66,6 +47,28 @@ Method: click named street corners on the scan, fit to OpenStreetMap intersectio
 - 80: W 3rd/4th at School/Ridge/Ascension gone today (only 1 corner exists)
 - 82: Mercy Hospital area; W 2nd-4th at University/Division inconsistent (46-49 m)
 - 86: 100 ft scale; curved streets (Harwood/Woodland), corners 19-22 m - needs careful label check
+
+Not tried yet (16): 20, 50, 54, 81, 83-84, 87-96
+
+## Volume 2 (sheets 151-254)
+
+Done (61): 151, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 166, 167, 168, 169, 170, 171, 172, 173, 176, 177, 178, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 192, 193, 194, 195, 196, 197, 198, 203, 204, 207, 209, 210, 212, 213, 214, 220, 221, 223, 228, 231, 232, 242, 243, 245, 246, 247, 248
+
+Questionable (12):
+- 165 (max 3.4 m, 4 corners): E 22nd & Des Moines also within 1 m
+- 199 (max 3.9 m, 3 corners): 1920 SE 15th Ct = today SE 15th; 1920 Astor = today SE 15th Ct
+- 211 (max 0.1 m, 2 corners): only Walker corners exist today (0.4 m); tilt 14.7 matches 223/224
+- 216 (max 6.6 m, 3 corners): 2 crisp corners on E 19th 1-2 m apart; Hubbell/Lyon 6.6 m (fuzzy corner)
+- 217 (max 3.6 m, 4 corners): 1920 E 21st = today E 21st Ct; 1920 E 20th Ct = today E 21st
+- 218 (max 1.8 m, 4 corners): 1920 E 21st = today E 21st Ct
+- 224 (max 0.1 m, 2 corners): 2 corners on E 14th (0.1 m) + rotation matches 223; E 15th not in OSM
+- 226 (max 2.7 m, 2 corners): 2 corners on E 16th (2.7 m); rotation -74.7 agrees with 225 (-74.3) found independently
+- 233 (max 1.9 m, 3 corners): 3 corners along Cleveland; Easton corner 9 m off (Easton reworked)
+- 239 (max 1.5 m, 3 corners): 3 corners all on E 32nd (0.6-1.5 m); E 31st gone today
+- 244 (max 1.1 m, 3 corners): Granger/SE 5th 11.5 m off, dropped
+- 252 (max 1.3 m, 3 corners): 3 corners all on Lacona (within 1.3 m); Davis not in OSM there
+
+Hidden (27):
 - 152: 1920 E 2nd to E 4th spacing 30 m shorter than today; cannot match both
 - 174: E 12th-13th, Walnut-Court: grid rotated ~30-40 deg; Walnut-Court spacing 136 m on scan vs 153 m today
 - 175: skewed E 14th-15th Walnut/Dean/Court block; corners disagree 7-17 m, Court jogs at E 14th on scan
@@ -93,6 +96,17 @@ Method: click named street corners on the scan, fit to OpenStreetMap intersectio
 - 251: only Hartford (gone) crosses SE 5th/6th/8th
 - 253: several separate insets (Capitol Clay Co, greenhouses, brick works) - each needs its own placement
 - 254: several separate insets (schools, tire co) - each needs its own placement
+
+Not tried yet (4): 206, 208, 237-238
+
+## Volume 3 (sheets 301-391)
+
+Done (9): 306, 310, 311, 312, 313, 314, 315, 316, 318
+
+Questionable (1):
+- 317 (max 3 m, 3 corners): 3 corners within 3 m but tilt 2.8 deg vs ~0 next door; 2nd Av corner 73 m off
+
+Hidden (6):
 - 301: Drake campus edge; 26th gone; Clark jogs at 27th, corners 4-6 m with odd scale
 - 302: Drake campus; only 25th & Carpenter still exists
 - 303: Forest corners fit (W 366) but Clark 13 m off at every scale - check Vol 3 scale first
@@ -100,10 +114,11 @@ Method: click named street corners on the scan, fit to OpenStreetMap intersectio
 - 305: 1920 20th = today MLK Pkwy here, but 19th-22nd / Clark-Forest spacing still off 7-10 m
 - 309: near-miss: 14th jogs at Forest; 3 corners 4-8 m
 
-## Not tried yet
+Not tried yet (75): 307-308, 319-391
 
-- Vol 1: 20, 50, 54, 81, 83, 84, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96
-- Vol 3: 306, 307, 308, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391
+## Totals
+
+Done 112, questionable 24, hidden 60. A * after a done sheet means fitted but not yet published.
 
 ## Street-name notes
 
