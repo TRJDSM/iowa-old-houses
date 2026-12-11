@@ -1,14 +1,15 @@
 # 1920 Sanborn Vol 2 - sheet tracker
 
-Updated Dec 11 2026, 3:30 PM. Method: click named street corners on the scan, fit to today's OSM intersections at fixed Sanborn scale. Good = 3+ corners all within 6 m.
+Updated Dec 11 2026, 4:30 PM. Method: click named street corners on the scan, fit to today's OSM intersections at fixed Sanborn scale. Good = 3+ corners all within 6 m.
 
 ## 1. Done (on the map, checked)
 
-151, 153, 154, 155, 156 (2 pieces), 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 176, 177, 178, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 192, 193, 194, 195, 196, 197, 198, 199, 203, 204, 207, 209, 210, 212, 213, 214, 217, 218, 220, 221, 223, 228, 231, 232, 233
+151, 153, 154, 155, 156 (2 pieces), 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 176, 177, 178, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 192, 193, 194, 195, 196, 197, 198, 199, 203, 204, 207, 209, 210, 212, 213, 214, 217, 218, 220, 221, 223, 228, 231, 232, 233, 242, 243, 244, 245, 246, 247, 248
 
 ## 2. Questionable (on the map, weaker evidence - check these)
 
 - 239: 3 corners, all on E 32nd (within 1.5 m); E 31st gone today
+- 252: 3 corners, all on Lacona (within 1.3 m); Davis not in OSM there
 - 211: only 2 corners, both on Walker (0.4 m); tilt matches 223/224
 - 216: 2 clean corners on E 19th; Hubbell/Lyon corner 6.6 m off
 - 224: only 2 corners on E 14th (E 15th gone today); tilt matches 223
@@ -37,10 +38,14 @@ Updated Dec 11 2026, 3:30 PM. Method: click named street corners on the scan, fi
 - 236: half-scale, printed sideways
 - 240: only E 18th crosses Court/Vine
 - 241: Clay and Monroe Av gone
+- 249: Hillside-Fulton on SW 1st is 203 m on scan vs 236 m today; Hartford gone
+- 250: only Indianola Rd (re-routed) crosses named streets
+- 251: only Hartford (gone) crosses SE 5th/6th/8th
+- 253, 254: several separate insets (clay works, greenhouses, schools) - each needs its own placement
 
 ## Not tried yet
 
-242-254 (south side - streets mostly gone, will need landmarks), Vol 1 (0001-0096), Vol 3 (0301-0391)
+Vol 1 (0001-0096), Vol 3 (0301-0391)
 
 ## Street-name notes
 
