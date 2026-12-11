@@ -236,3 +236,26 @@ Never navigate inside the same JS call.
 Claude's tool for running code in Chrome was intermittently blocked by Claude Code's automatic safety check. The check gave no verdict, which is not a judgment that anything was unsafe. Other browser actions still worked. Starting a new chat should clear it.
 
 Everything was already published to GitHub except a separate copy of the last few add-on tweaks, and those tweaks are inside the live index.html.
+
+
+## Session of Dec 10, 2026 (late): menus, links, 1901 refit started
+
+### Done and live
+- Old map menu: 1901 Sanborn, 1884 Sanborn, 1875 Atlas first; every name is two words (e.g. "1930s Aerial", "LiDAR Color", "DOT Maps"). Button grid is now 3 columns, panel 270px.
+- Background menu: renamed (Winter Photo = default, Summer Photo, Summer 2025, Spring 2026, Street Map, Topo Map, No Background), no dashes, plus a "Background Map" heading.
+- Outside links: script id="newtab" at the end of index.html. Capture-phase click handler opens any off-site link with window.open; old assess.co.polk.ia.us dp= links are rewritten to polk.iowaassessors.com/parcel/gid/<id> (or /parcel/<pin>) using window.OIHM from gidmap.json (all 4,462 houses map). If a browser still opens in the same tab, sessionStorage OIH_back reopens the last house popup on Back.
+  - Tyler opens the map in the Google app's in-app browser, which ignores new tabs. Nothing in the page can fix that; advised Safari/Chrome or Add to Home Screen.
+- New Assessor site: owner shows as Deed Holder / Mailing Address under Computer ID. Some parcels omit it entirely (e.g. 818 and 820 15th St, Sherman Hill). Treasurer tax link returned Access Denied.
+- 1901 sheet 170 part a (SE 2nd & Allen) refit to lot lines and live, Tyler approved it:
+  a = [[41.5822752,-93.6141738],[41.5830846,-93.6102676],[41.5803072,-93.6134262]] (old: [[41.5823307,-93.6141059],[41.5830558,-93.6102121],[41.5803685,-93.6134339]])
+
+### 1901 refit: method and lessons (NOT finished, 224 sheets left)
+- rowkit's ink test (lum<165) fails on 1901 scans: paper there is ~150-170 lum, so ~90% of pixels counted as ink and every fit failed or was ambiguous. Fix used: local background = 85th-percentile lum in 24px cells; ink = lum < bg-30 and not yellow (r-b>55 && g-b>40). Gives ~5-7% ink, clean lines.
+- Fit used: correlation of ALL modern parcel edges (2017 parcels, sampled every 0.6 m) against dilated ink, searching shift, then rotation +-2 deg and scale +-3%, maximizing hit fraction. Sheet 170a: score 0.226 -> 0.307, visually verified.
+- Lesson: a +-24 m shift search ALIASES on the lot grid (lots ~15 m wide). The batch of 14 sheets gave 15-33 m moves with near-equal second peaks; all rejected, none published. Next time: limit shift to about +-8 m, require the peak to be inside the search box, and check every sheet by eye (parcels over the sheet) before publishing.
+- Running a long loop in the page freezes the tab; yield between sheets and save results to localStorage (key FIT1901 on trjdsm.github.io holds the rejected 14).
+- Tyler wants: accuracy, double checking, publish in small verified batches so he can check before the rest.
+
+### Next
+1. Refit the remaining 1901 sheets with the method above (+-8 m), eye-check each, publish in batches.
+2. Still open from before: Valley Junction plat atlas (1902 Hovey vs 1914 Kenyon), stereo photo (waiting on card back), commercial Assessor data (waiting on Tyler's records request), final missed-address list, links on the pre-1900 raw list.
