@@ -251,6 +251,13 @@ Confidence: **A** = lot lines agree within about 1 m both ways. **B** = agree on
 - Neighbour-edge check: flagged 48 edges, but the worst ones checked by eye (362/365 at New York Ave, 14/27 at Walnut and 8th, 35/42 at Woodland and MLK) all line up on the map. The check gives false alarms, so nothing was changed from it.
 - Review list (26 sheets): 95, 151, 189, 349, 373, 378 were moved by the lot-line pass; 63 already matched (A). The rest are not settled by lot lines and keep their street-centre placement.
 
+## Hidden sheets brought back (Dec 12)
+
+Placed from the saved street corners at true scale, then (where enough old lots survive) slid onto today's lot lines, then checked by eye with Lot lines on.
+
+- Now shown: 175 (E Court, E 14th-15th), 301 (Drake Stadium to 25th, Clark-Forest), 303 (24th-22nd, Forest), 304 (25th-22nd, Carpenter), 305 (22nd-19th, Forest), 322 (24th-22nd, Clark), 331 (23rd-MLK, Lincoln). Confidence B: lot lines agree by eye within about 2-3 m.
+- Tried and still hidden: 38 (Grand/Ingersoll, about 10 m off), 309 (Harrison, corners give a 7 degree tilt). Lot lines could not place 33, 49, 53, 74, 75, 76, 82, 86, 152, 174, 200, 205, 215, 229, 235, 249 (too few surviving lots, tinted scans, or lot-width jumps).
+
 ## Street-name notes
 
 - 1920 E 21st St (NE, Ankeny/Maple/Lyon) = today E 21st Ct; 1920 E 20th St Ct there = today E 21st
