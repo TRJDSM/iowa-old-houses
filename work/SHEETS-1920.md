@@ -1,6 +1,6 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/12/2026, 1:34:08 AM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/12/2026, 10:17:38 AM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
@@ -218,31 +218,32 @@ Every placed sheet was re-tested from its saved corner points (leave-one-out che
 - 378: affine least-squares refit Dec 11 (audit): 9 corners, max 0.8 m, stretch -0.4%
 - 385: Dec 12: refit and split into 35 blocks | Dec 12: refit from measured street centers (28th St was 14 m west)
 
-## Fixes from Tyler's own checks (Dec 12)
+## Lot-line check (Dec 12)
 
-- 376: blank bottom of the page was hiding houses on 223/224 south of Fillmore. Cut off along Fillmore.
-- 365 (below 362): was turned about 2 degrees wrong; re-pinned on 6th and Sheridan and 4th St.
-- 385 (28th and Clark): 28th St was 14 m west; refit, now about 3 m.
+Every placed 1920 page was compared by computer with today's county lot lines (the map's Lot lines layer). The page was only allowed to slide (no turning or stretching), and a move was only accepted when fewer drawn lines and fewer houses ended up in today's streets. Moves of 6 m or more were refused: those are one lot-width jumps, not real errors.
 
-## Visual check at zoom 18 (Dec 11)
+Confidence: **A** = lot lines agree within about 1 m both ways. **B** = agree one way, or weaker evidence. **Not settled by lot lines** = too few surviving lots, tinted page, split page, or the test disagreed; these keep their street-centre placement (usually 2-4 m).
 
-Every questionable sheet and every sheet placed from 3 or fewer corners was looked at on the live map at zoom 18 (zoom 17 for the 100-ft sheets). Problems found and fixed: 216 (rotated), 335 (9 m south), 342 (inset in wrong place). Lesson from Tyler's finds: that check missed 365 and 385, so it is not proof.
+### Volume 1
 
-## Half-width streets: block columns, rows and grids (Dec 11-12)
+- Moved to match lot lines: 90 (2.5 m, A), 95 (2.2 m, A)
+- Already matched, A: 12, 25, 26, 42, 43, 51, 63
+- Already matched, B: 9, 24, 27, 50, 58
+- Not settled by lot lines: 8, 10, 11, 13, 14, 15, 16, 17, 18, 21, 22, 23, 28, 29, 30, 31, 32, 34, 35, 36, 37, 39, 40, 44, 47, 52, 55, 56, 57, 59, 61, 62, 64, 65, 66, 67, 68, 69, 72, 73, 77, 78, 79, 85, 87, 88, 89, 91, 92, 93, 94, 96
 
-On some pages the streets running one or both ways are drawn narrower than real (about half) while blocks are true scale. Those pages are cut down the middle of the narrow streets and each block is placed by itself at true scale.
+### Volume 2
 
-- Columns (north-south streets narrow): 370, 372, 374, 376.
-- Rows (east-west streets narrow): 359, 360, 329, 330.
-- Grid of blocks, both ways narrow (auto grid, gridPieces): 362 (12 blocks), 35 (6 blocks).
-- Still stretched, not done: 39, 58, 59, 62, 57, 73, 40. These have streets between the saved corners that were never clicked; add them first. Not sorted out: 34, 61, 208.
+- Moved to match lot lines: 151 (3.9 m, A), 153 (4.4 m, A), 162 (1.5 m, A), 169 (2.9 m, A), 171 (3.6 m, A), 177 (1.2 m, B), 185 (1.1 m, A), 189 (2.5 m, B), 193 (2.9 m, A), 197 (2.4 m, A), 198 (3.1 m, B), 199 (2.4 m, B), 209 (3.8 m, A), 210 (2.8 m, A), 216 (2.4 m, B), 218 (1.8 m, B), 224 (3.9 m, A), 244 (1.2 m, B)
+- Already matched, A: 167, 178, 184, 212
+- Already matched, B: 186, 246
+- Not settled by lot lines: 154, 155, 156, 157, 158, 159, 160, 161, 163, 164, 165, 166, 168, 170, 172, 173, 176, 179, 181, 182, 183, 187, 188, 192, 194, 195, 196, 203, 204, 207, 208, 211, 213, 214, 217, 220, 221, 223, 225, 226, 228, 231, 232, 233, 239, 242, 243, 245, 247, 248, 252
 
-## Street centers measured by computer (Dec 12)
+### Volume 3
 
-- Stretch removed, it was click error: 320, 353, 354, 361.
-- Refit from measured centers, all corners agreeing: 12, 14, 16, 17, 22, 27, 37, 65, 184, 204, 248, 311, 324, 339, 346, 352, 369.
-- Confirmed, measured fit within 3 m of what is published: 44 sheets.
-- Measured fit differs 3 m or more but evidence is thinner, NOT applied, to review: 10 (3.1 m), 15 (3.8 m), 23 (6.1 m), 30 (3.2 m), 44 (4.1 m), 63 (4.2 m), 95 (6.1 m), 151 (5.1 m), 165 (5.6 m), 170 (3.7 m), 189 (4.2 m), 217 (3.2 m), 242 (7.6 m), 245 (4.3 m), 246 (3.3 m), 247 (4.3 m), 325 (4.5 m), 343 (5.5 m), 347 (9 m), 349 (5.2 m), 351 (5.1 m), 357 (13 m), 373 (4.8 m), 378 (5.8 m), 382 (7.3 m), 384 (10.3 m).
+- Moved to match lot lines: 307 (1.3 m, B), 310 (2.2 m, B), 313 (2.9 m, A), 323 (4.6 m, A), 332 (2.8 m, A), 333 (4.1 m, A), 335 (1.1 m, A), 336 (1.5 m, B), 338 (3.8 m, A), 346 (2.8 m, B), 349 (1.3 m, B), 352 (1.0 m, B), 358 (3.0 m, A), 363 (2.6 m, B), 371 (4.4 m, A), 373 (4.3 m, A), 375 (1.3 m, B), 378 (2.3 m, B), 380 (2.2 m, A)
+- Already matched, A: 353, 369
+- Already matched, B: 366, 381
+- Not settled by lot lines: 306, 308, 311, 312, 314, 315, 316, 317, 318, 319, 320, 321, 324, 325, 326, 327, 328, 329, 330, 334, 337, 339, 340, 342, 343, 344, 345, 347, 348, 350, 351, 354, 355, 356, 357, 359, 360, 361, 362, 364, 365, 370, 372, 374, 376, 377, 379, 382, 383, 384, 385
 
 ## Street-name notes
 
