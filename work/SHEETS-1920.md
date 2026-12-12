@@ -199,7 +199,7 @@ Every questionable sheet and every sheet placed from 3 or fewer corners was look
 
 Finding: on some pages the north-south streets are drawn at about half their real width while the blocks are true scale (checked on 370: E 13th is labeled 60 ft but drawn 29 ft wide; block widths match today within 0.5 m). One stretched image cannot fit such a page, so buildings near the street edge sat up to 5 m off. Fix: cut the page down the middle of each street and place each block column by itself at true scale between the real street lines.
 
-- Done this way: 370, 372, 374 (block widths check within 1 m). Not yet seen on the live map by eye (screenshots were not available at the end of the session), only checked by the numbers.
+- Done this way: 370, 372, 374 (block widths check within 1 m). Checked on the live map at zoom 18: lot lines on both sides of E 13th are 60 ft apart and on York 50 ft apart, with today's street centered in the gap.
 - Next: 376, then other stretched pages: 320, 329, 330, 359, 360 (stretched north-south), 354, 361, 34, 61, and same-scale pages that came out 3 to 8 percent large (39, 58, 59, 62, 35, 57, 73, 40, 208, 353, 362).
 - Work-page tools (saved in POST20): getPix(n), vlines/hlines (find street lines in the scan), colPieces(n,spec), specs saved as localStorage SP370, SP372, SP374.
 
