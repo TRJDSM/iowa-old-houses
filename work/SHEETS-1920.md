@@ -1,6 +1,6 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/12/2026, 12:53:28 AM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/12/2026, 1:06:00 AM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
@@ -10,7 +10,7 @@ Questionable (15):
 - 8 (max 0.9 m, 2 corners): 2 corners on Market (0.9 m); tilt 16 matches downtown 15.5 | visual check at zoom 18, Dec 11: streets line up with today's map
 - 18 (max 0.7 m, 4 corners): refit Dec 11 from all corners, checked on live map | visual check at zoom 18, Dec 11: streets line up with today's map
 - 34 (max 4.9 m, 6 corners): stretch fit: 6 corners within 4.9 m, tilt 14.5 deg (matches neighbors), skew 1.3 deg; 10th & Pleasant dropped (9 m) | visual check at zoom 18, Dec 11: streets line up with today's map
-- 35 (max 1.9 m, 5 corners): 1920 W 21st matched to MLK Pkwy (built on old 21st); corners 3.8-5 m; refit Dec 11 from all corners, checked on live map | visual check at zoom 18, Dec 11: streets line up with today's map
+- 35 (max 1.9 m, 5 corners): Dec 12: placed as 6 separate blocks at true scale. Streets on this page are drawn narrower than real in both directions, so one image could not fit. Street centers were measured from the scan by computer. Blocks should be within about 2 m; the outer edge blocks are the least sure.
 - 39 (max 1.5 m, 3 corners): 3 corners all on Center (free scale 353) | visual check at zoom 18, Dec 11: streets line up with today's map
 - 42 (max 0.4 m, 3 corners): 3 corners all on Pleasant (0.4 m) | visual check at zoom 18, Dec 11: streets line up with today's map
 - 58 (max 5.2 m, 4 corners): 4 corners 2-5 m; School is at the sheet edge | visual check at zoom 18, Dec 11: streets line up with today's map
@@ -112,9 +112,9 @@ Not tried yet (0): none
 
 ## Volume 3 (sheets 301-391)
 
-Done (47): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 321, 324, 325, 326, 327, 328, 334, 336, 338, 339, 340, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 355, 356, 357, 358, 362, 363, 369, 371, 373, 375, 377, 378, 379, 382
+Done (46): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 321, 324, 325, 326, 327, 328, 334, 336, 338, 339, 340, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 355, 356, 357, 358, 363, 369, 371, 373, 375, 377, 378, 379, 382
 
-Questionable (27):
+Questionable (28):
 - 317 (max 3 m, 3 corners): 3 corners within 3 m but tilt 2.8 deg vs ~0 next door; 2nd Av corner 73 m off | visual check at zoom 18, Dec 11: streets line up with today's map
 - 320 (max 2.4 m, 6 corners): Dec 12: the north-south stretch on this page was my mistake (University Ave centerline was clicked in the wrong place; that street is drawn 28 m wide at the page edge). Now at normal scale, pinned on Indiana Ave and the Maine/Ohio/Illinois street lines. University Ave edge may be 1 to 3 m off.
 - 323 (max 2.8 m, 5 corners): 1920 lower street (2 blocks W of 13th) matched to today 14th St; 13th label confirmed - re-placed after first fit wrongly used 16th-18th (overlapped 324) | visual check at zoom 18, Dec 11: streets line up with today's map
@@ -130,6 +130,7 @@ Questionable (27):
 - 359 (max 2.4 m, 10 corners): Dec 12: placed as 2 block rows. On this page the east-west streets are drawn at about half their real width, so one stretched image put buildings near those streets several metres off. Each row of blocks now sits at true scale between the real street lines (widths from the labels printed on the page); the blank strip along the middle street is the missing street width. Euclid is labeled 80 ft, Ovid taken as 50 ft.
 - 360 (max 2.1 m, 8 corners): Dec 12: placed as 2 block rows. On this page the east-west streets are drawn at about half their real width, so one stretched image put buildings near those streets several metres off. Each row of blocks now sits at true scale between the real street lines (widths from the labels printed on the page); the blank strip along the middle street is the missing street width. Tiffin is labeled 50 ft.
 - 361 (max 3.1 m, 5 corners): Dec 12: refit at normal scale. The earlier stretch came from street centers clicked a little off (worst at streets cut by the page edge). Street centers are now measured from the scan by computer: 5 corners, worst 3.1 m.
+- 362 (max 2.7 m, 8 corners): Dec 12: placed as 12 separate blocks at true scale. Streets on this page are drawn narrower than real in both directions, so one image could not fit. Street centers were measured from the scan by computer. Blocks should be within about 2 m; the outer edge blocks are the least sure.
 - 364 (max 0.7 m, 4 corners): 4 corners only on left third (1st & Oxford x Corning/New York); east part (Cornell) mostly open land - check scale vs 360/379 | visual check at zoom 18, Dec 11: streets line up with today's map
 - 365 (max 5.4 m, 5 corners): WEAK: Birdland Park area rebuilt - only New York Ave row + 6th&Sheridan survive; fit tilts 1.5 deg (neighbors ~0) - likely a few m off in the south half. Chain off 362/366 later | visual check at zoom 18, Dec 11: streets line up with today's map
 - 366 (max 5.1 m, 4 corners): 4 corners (4th/2nd & New York, 2nd/1st & Sheridan) up to 5 m; west half below New York (Birdland area) has no surviving corners | visual check at zoom 18, Dec 11: streets line up with today's map
@@ -166,18 +167,22 @@ Not tried yet (0): none
 
 ## Totals
 
-Done 159, questionable 56, hidden 76. A * after a done sheet means fitted but not yet published.
+Done 158, questionable 57, hidden 76. A * after a done sheet means fitted but not yet published.
 
 ## Accuracy audit refits (Dec 11)
 
 Every placed sheet was re-tested from its saved corner points (leave-one-out check). These were re-fitted because the test showed a better position; several were then checked on the live map at zoom 18.
 
+- 12: Dec 12: refit from computer-measured street centers (4 corners, worst 1 m, moved 3.4 m)
 - 14: Dec 12: refit from computer-measured street centers (6 corners, worst 1.1 m, moved 5.4 m)
+- 16: Dec 12: refit from computer-measured street centers (4 corners, worst 0.9 m, moved 3.5 m)
+- 17: Dec 12: refit from computer-measured street centers (4 corners, worst 1.1 m, moved 5.4 m)
 - 18: similarity least-squares refit Dec 11 (audit): 4 corners, max 0.7 m
 - 22: Dec 12: refit from computer-measured street centers (6 corners, worst 2.2 m, moved 4 m)
 - 27: Dec 12: refit from computer-measured street centers (6 corners, worst 2 m, moved 9.7 m)
-- 35: similarity least-squares refit Dec 11 (audit): 5 corners, max 1.9 m
+- 35: similarity least-squares refit Dec 11 (audit): 5 corners, max 1.9 m | Dec 12: split into 6 true-scale blocks (auto grid)
 - 37: Dec 12: refit from computer-measured street centers (6 corners, worst 1.3 m, moved 6.1 m)
+- 65: Dec 12: refit from computer-measured street centers (4 corners, worst 1.1 m, moved 7.6 m)
 - 66: affine least-squares refit Dec 11 (audit): 6 corners, max 0.4 m, stretch -1.9%
 - 167: affine least-squares refit Dec 11 (audit): 6 corners, max 0.5 m, stretch 1.1%
 - 170: affine least-squares refit Dec 11 (audit): 6 corners, max 1.2 m, stretch -2.4%
@@ -203,6 +208,7 @@ Every placed sheet was re-tested from its saved corner points (leave-one-out che
 - 359: affine least-squares refit Dec 11 (audit): 10 corners, max 2.4 m, stretch 5.4% | Dec 12: split into 2 block rows at true scale
 - 360: affine least-squares refit Dec 11 (audit): 8 corners, max 2.1 m, stretch 6.7% | Dec 12: split into 2 block rows at true scale
 - 361: affine least-squares refit Dec 11 (audit): 7 corners, max 2.6 m, stretch 3.8% | Dec 12: refit from computer-measured street centers, normal scale
+- 362: Dec 12: split into 12 true-scale blocks (auto grid)
 - 369: Dec 12: refit from computer-measured street centers (9 corners, worst 1.8 m, moved 3.3 m)
 - 370: Dec 11: split into 3 block columns at true scale
 - 372: Dec 11: split into 3 block columns at true scale
@@ -214,23 +220,24 @@ Every placed sheet was re-tested from its saved corner points (leave-one-out che
 
 Every questionable sheet and every sheet placed from 3 or fewer corners was looked at on the live map at zoom 18 (zoom 17 for the 100-ft sheets). Problems found and fixed: 216 (rotated), 335 (9 m south), 342 (inset in wrong place).
 
-## Half-width streets: block columns and rows (Dec 11-12)
+## Half-width streets: block columns, rows and grids (Dec 11-12)
 
-On some pages the streets running one way are drawn at about half their real width while blocks are true scale. Those pages are cut down the middle of the narrow streets and each block column or row is placed by itself at true scale.
+On some pages the streets running one or both ways are drawn narrower than real (about half) while blocks are true scale. Those pages are cut down the middle of the narrow streets and each block is placed by itself at true scale.
 
 - Columns (north-south streets narrow): 370, 372, 374, 376.
 - Rows (east-west streets narrow): 359, 360, 329, 330.
-- All eight checked on the live map: lot lines sit the labeled street width apart with today's street centered in the blank strip.
-- Still stretched and probably the same thing, not done yet: 362, 39, 58, 59, 62, 35, 57, 73, 40. Not sorted out: 34, 61, 208.
+- Grid of blocks, both ways narrow (auto grid, gridPieces): 362 (12 blocks), 35 (6 blocks).
+- All ten looked at on the live map: block edges hug the streets and today's street sits in the blank strip.
+- Still stretched, not done: 39, 58, 59, 62, 57, 73, 40. These have streets between the saved corners that were never clicked, so the auto grid cannot split them yet; the missing streets must be added first. Not sorted out: 34, 61, 208.
 
 ## Street centers measured by computer (Dec 12)
 
-The work page can now find the two lines of each street in the scan and use the exact middle instead of a hand click (refineFit, runAud; results saved in localStorage AUDR).
+The work page finds the two lines of each street in the scan and uses the exact middle instead of a hand click (refineFit, runAud; results in localStorage AUDR).
 
 - Stretch removed, it was click error: 320, 353, 354, 361.
-- Refit from measured centers, all corners agreeing within 2.5 m: 14, 22, 27, 37, 184, 204, 248, 311, 324, 339, 346, 352, 369.
+- Refit from measured centers, all corners agreeing: 12, 14, 16, 17, 22, 27, 37, 65, 184, 204, 248, 311, 324, 339, 346, 352, 369. Looked at on the live map: 27, 65, 17, 353/354/361 seams.
 - Confirmed, measured fit within 3 m of what is published: 44 sheets.
-- Measured fit differs 3 m or more but evidence is thinner (fewer corners or looser fit), NOT applied, to review: 10 (3.1 m), 12 (3.4 m), 15 (3.8 m), 16 (3.5 m), 17 (5.4 m), 23 (6.1 m), 30 (3.2 m), 44 (4.1 m), 63 (4.2 m), 65 (7.6 m), 95 (6.1 m), 151 (5.1 m), 165 (5.6 m), 170 (3.7 m), 189 (4.2 m), 217 (3.2 m), 242 (7.6 m), 245 (4.3 m), 246 (3.3 m), 247 (4.3 m), 325 (4.5 m), 343 (5.5 m), 347 (9 m), 349 (5.2 m), 351 (5.1 m), 357 (13 m), 373 (4.8 m), 378 (5.8 m), 382 (7.3 m), 384 (10.3 m).
+- Measured fit differs 3 m or more but evidence is thinner, NOT applied, to review: 10 (3.1 m), 15 (3.8 m), 23 (6.1 m), 30 (3.2 m), 44 (4.1 m), 63 (4.2 m), 95 (6.1 m), 151 (5.1 m), 165 (5.6 m), 170 (3.7 m), 189 (4.2 m), 217 (3.2 m), 242 (7.6 m), 245 (4.3 m), 246 (3.3 m), 247 (4.3 m), 325 (4.5 m), 343 (5.5 m), 347 (9 m), 349 (5.2 m), 351 (5.1 m), 357 (13 m), 373 (4.8 m), 378 (5.8 m), 382 (7.3 m), 384 (10.3 m).
 
 ## Street-name notes
 
