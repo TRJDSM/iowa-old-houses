@@ -258,6 +258,25 @@ Placed from the saved street corners at true scale, then (where enough old lots 
 - Now shown: 175 (E Court, E 14th-15th), 301 (Drake Stadium to 25th, Clark-Forest), 303 (24th-22nd, Forest), 304 (25th-22nd, Carpenter), 305 (22nd-19th, Forest), 322 (24th-22nd, Clark), 331 (23rd-MLK, Lincoln). Confidence B: lot lines agree by eye within about 2-3 m.
 - Tried and still hidden: 38 (Grand/Ingersoll, about 10 m off), 309 (Harrison, corners give a 7 degree tilt). Lot lines could not place 33, 49, 53, 74, 75, 76, 82, 86, 152, 174, 200, 205, 215, 229, 235, 249 (too few surviving lots, tinted scans, or lot-width jumps).
 
+## Status by volume (Dec 12, evening)
+
+| | Vol 1 (1-96) | Vol 2 (151-254) | Vol 3 (301-391) | Total |
+|---|---|---|---|---|
+| A: lot lines within about 1 m | 9 | 15 | 12 | 36 |
+| B: within about 2-3 m | 5 | 12 | 18 | 35 |
+| C: approximate, 5 m or more | 5 | 2 | 0 | 7 |
+| Placed from street corners only | 52 | 51 | 51 | 154 |
+| Hidden | 25 | 24 | 10 | 59 |
+
+Shown: 232 of 291. Still hidden: Vol 1: 1-7, 19, 20, 38, 41, 45, 46, 48, 54, 60, 70, 71, 74, 76, 80-84. Vol 2: 180, 190, 191, 201, 202, 205, 206, 219, 222, 227, 229, 230, 234-238, 240, 241, 249-251, 253, 254. Vol 3: 302, 341, 367, 368, 386-391.
+
+Also shown this afternoon (were hidden): 309, 215, 174 (B); 33, 49, 53, 75, 86, 152, 200 (C).
+
+## Blank paper covering houses (Dec 12)
+
+- Tyler reported 28th-26th, Rollins-Center: page 39 (printed sideways) had its blank paper drawn over page 58. Fixed.
+- Then checked the whole map by computer for the same problem (see work/WHOLE-MAP-CHECKS.md, section 6): 55 pages re-trimmed so the page with drawing is on top. Checked by eye: 26th-24th Rollins-Center, Grand Ave 5th-4th, Locust-Walnut 4th-3rd, Crocker and 6th. Joins can be 3-5 m jagged.
+
 ## Street-name notes
 
 - 1920 E 21st St (NE, Ankeny/Maple/Lyon) = today E 21st Ct; 1920 E 20th St Ct there = today E 21st
