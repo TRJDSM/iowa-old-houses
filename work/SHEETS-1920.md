@@ -1,6 +1,6 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 6:05:19 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 6:19:57 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
@@ -16,7 +16,7 @@ Questionable (12):
 - 65 (max 2 m, 4 corners): 4 corners all on University (within 2 m)
 - 69 (max 0.9 m, 3 corners): 3 corners all on University (within 1 m)
 - 72 (max 1.4 m, 2 corners): only 2 corners on School (1.4 m); tilt matches neighbors
-- 77 (max 0.3 m, 3 corners): 3 corners all on University (0.3 m); Ascension 60 m off (probably renamed)
+- 77 (max 0.3 m, 3 corners): 3 corners all on University (0.3 m); Ascension 60 m off (probably renamed); footprint overlaps Vol 3 sheet 314 by about 60% - check both against each other
 - 85 (max 0.8 m, 3 corners): 3 corners within 1 m (100 ft scale); 44th & University 19 m off
 - 92 (max 2.7 m, 3 corners): curvy Greenwood Park area: only 3 corners (42nd&Tonawanda, 42nd&John Lynde, Greenwood&Tonawanda), 42nd&Greenwood off 8 m
 
@@ -111,10 +111,11 @@ Not tried yet (0): none
 
 ## Volume 3 (sheets 301-391)
 
-Done (15): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 320, 321, 323
+Done (15): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 320, 321, 324
 
-Questionable (1):
+Questionable (2):
 - 317 (max 3 m, 3 corners): 3 corners within 3 m but tilt 2.8 deg vs ~0 next door; 2nd Av corner 73 m off
+- 323 (max 2.8 m, 5 corners): 1920 lower street (2 blocks W of 13th) matched to today 14th St; 13th label confirmed - re-placed after first fit wrongly used 16th-18th (overlapped 324)
 
 Hidden (7):
 - 301: Drake campus edge; 26th gone; Clark jogs at 27th, corners 4-6 m with odd scale
@@ -125,11 +126,11 @@ Hidden (7):
 - 309: near-miss: 14th jogs at Forest; 3 corners 4-8 m
 - 322: near-miss (6 m, 23rd&Clark 15 m): same 22nd-25th spacing issue as 301-305; idea for later: chain off neighbor 321
 
-Not tried yet (68): 324-391
+Not tried yet (67): 325-391
 
 ## Totals
 
-Done 128, questionable 26, hidden 69. A * after a done sheet means fitted but not yet published.
+Done 128, questionable 27, hidden 69. A * after a done sheet means fitted but not yet published.
 
 ## Street-name notes
 
