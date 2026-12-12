@@ -245,6 +245,12 @@ Confidence: **A** = lot lines agree within about 1 m both ways. **B** = agree on
 - Already matched, B: 366, 381
 - Not settled by lot lines: 306, 308, 311, 312, 314, 315, 316, 317, 318, 319, 320, 321, 324, 325, 326, 327, 328, 329, 330, 334, 337, 339, 340, 342, 343, 344, 345, 347, 348, 350, 351, 354, 355, 356, 357, 359, 360, 361, 362, 364, 365, 370, 372, 374, 376, 377, 379, 382, 383, 384, 385
 
+## Eye checks after the lot-line pass (Dec 12)
+
+- Freeway and stretched pages 39, 40, 57, 58, 59, 62, 73: looked at with Lot lines on. Every block that still has houses lines up with today's lots (59 north of Olive within about 2-3 m). No change needed; the empty freeway strip in between does not matter.
+- Neighbour-edge check: flagged 48 edges, but the worst ones checked by eye (362/365 at New York Ave, 14/27 at Walnut and 8th, 35/42 at Woodland and MLK) all line up on the map. The check gives false alarms, so nothing was changed from it.
+- Review list (26 sheets): 95, 151, 189, 349, 373, 378 were moved by the lot-line pass; 63 already matched (A). The rest are not settled by lot lines and keep their street-centre placement.
+
 ## Street-name notes
 
 - 1920 E 21st St (NE, Ankeny/Maple/Lyon) = today E 21st Ct; 1920 E 20th St Ct there = today E 21st
