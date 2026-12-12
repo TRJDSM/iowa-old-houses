@@ -1,6 +1,6 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 5:59:57 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 6:05:19 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
@@ -111,24 +111,25 @@ Not tried yet (0): none
 
 ## Volume 3 (sheets 301-391)
 
-Done (9): 306, 310, 311, 312, 313, 314, 315, 316, 318
+Done (15): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 320, 321, 323
 
 Questionable (1):
 - 317 (max 3 m, 3 corners): 3 corners within 3 m but tilt 2.8 deg vs ~0 next door; 2nd Av corner 73 m off
 
-Hidden (6):
+Hidden (7):
 - 301: Drake campus edge; 26th gone; Clark jogs at 27th, corners 4-6 m with odd scale
 - 302: Drake campus; only 25th & Carpenter still exists
 - 303: Forest corners fit (W 366) but Clark 13 m off at every scale - check Vol 3 scale first
 - 304: near-miss: only Carpenter corners, spacing off (5-10 m) - same 22nd-25th spacing issue as 303
 - 305: 1920 20th = today MLK Pkwy here, but 19th-22nd / Clark-Forest spacing still off 7-10 m
 - 309: near-miss: 14th jogs at Forest; 3 corners 4-8 m
+- 322: near-miss (6 m, 23rd&Clark 15 m): same 22nd-25th spacing issue as 301-305; idea for later: chain off neighbor 321
 
-Not tried yet (75): 307-308, 319-391
+Not tried yet (68): 324-391
 
 ## Totals
 
-Done 122, questionable 26, hidden 68. A * after a done sheet means fitted but not yet published.
+Done 128, questionable 26, hidden 69. A * after a done sheet means fitted but not yet published.
 
 ## Street-name notes
 
