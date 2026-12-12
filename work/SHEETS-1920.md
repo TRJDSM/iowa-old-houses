@@ -1,6 +1,6 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 7:45:20 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 7:47:38 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
@@ -111,14 +111,15 @@ Not tried yet (0): none
 
 ## Volume 3 (sheets 301-391)
 
-Done (42): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 320, 321, 324, 325, 326, 327, 328, 329, 330, 334, 336, 338, 339, 340, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358
+Done (45): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 320, 321, 324, 325, 326, 327, 328, 329, 330, 334, 336, 338, 339, 340, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 361, 362
 
-Questionable (5):
+Questionable (6):
 - 317 (max 3 m, 3 corners): 3 corners within 3 m but tilt 2.8 deg vs ~0 next door; 2nd Av corner 73 m off
 - 323 (max 2.8 m, 5 corners): 1920 lower street (2 blocks W of 13th) matched to today 14th St; 13th label confirmed - re-placed after first fit wrongly used 16th-18th (overlapped 324)
 - 332 (max 0.5 m, 3 corners): 3 corners (21st/22nd & Washington, 21st & Franklin); MLK corners dropped since the 20th St diagonal was rebuilt
 - 337 (max 0.6 m, 3 corners): 3 corners (14th&Jefferson, 14th&Washington, 13th&Mondamin); 13th&Jefferson/Washington off 14-17 m because today those streets bend south at 13th
 - 342 (max 1.7 m, 6 corners): 1920 Bluff St = today 2nd Ave here; top inset (Franklin/Jefferson further NE by river) is drawn separately and will be offset
+- 360 (max 5.2 m, 7 corners): corners only on top half (Ovid + Tiffin rows); lower half extrapolated - check against 364/379
 
 Hidden (11):
 - 301: Drake campus edge; 26th gone; Clark jogs at 27th, corners 4-6 m with odd scale
@@ -133,11 +134,11 @@ Hidden (11):
 - 335: no N-S streets inside; only MLK (old 20th diagonal) corners with Franklin/Jefferson/Washington/Mondamin - one line, and MLK was off 9-13 m on 332. Chain off 336/324/332 later
 - 341: only Oakland&Franklin and Arlington&Franklin survive (Washington/Jefferson east of 6th and Bluff gone today) - 2 corners on one line. Chain off 340/328 later
 
-Not tried yet (33): 359-391
+Not tried yet (29): 363-391
 
 ## Totals
 
-Done 155, questionable 30, hidden 73. A * after a done sheet means fitted but not yet published.
+Done 158, questionable 31, hidden 73. A * after a done sheet means fitted but not yet published.
 
 ## Street-name notes
 
