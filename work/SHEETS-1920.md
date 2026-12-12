@@ -1,6 +1,6 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/12/2026, 1:06:00 AM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/12/2026, 1:34:08 AM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
@@ -132,17 +132,17 @@ Questionable (28):
 - 361 (max 3.1 m, 5 corners): Dec 12: refit at normal scale. The earlier stretch came from street centers clicked a little off (worst at streets cut by the page edge). Street centers are now measured from the scan by computer: 5 corners, worst 3.1 m.
 - 362 (max 2.7 m, 8 corners): Dec 12: placed as 12 separate blocks at true scale. Streets on this page are drawn narrower than real in both directions, so one image could not fit. Street centers were measured from the scan by computer. Blocks should be within about 2 m; the outer edge blocks are the least sure.
 - 364 (max 0.7 m, 4 corners): 4 corners only on left third (1st & Oxford x Corning/New York); east part (Cornell) mostly open land - check scale vs 360/379 | visual check at zoom 18, Dec 11: streets line up with today's map
-- 365 (max 5.4 m, 5 corners): WEAK: Birdland Park area rebuilt - only New York Ave row + 6th&Sheridan survive; fit tilts 1.5 deg (neighbors ~0) - likely a few m off in the south half. Chain off 362/366 later | visual check at zoom 18, Dec 11: streets line up with today's map
+- 365 (max 2 m, 3 corners): REFIT Dec 12 (Tyler said it looked off): the old fit was turned about 2 degrees the wrong way because it followed today's New York Ave, which now curves west of 5th. Now turned to match the page itself, pinned on 6th Ave at Sheridan and on 4th St, with Sheridan level so it meets sheet 366. The park and school rebuilt most of this area, so only 6th, 4th, New York and Sheridan can be checked. 1920 5th St south of New York sits about 6 m west of today's 5th Ave line; not sure if that is real.
 - 366 (max 5.1 m, 4 corners): 4 corners (4th/2nd & New York, 2nd/1st & Sheridan) up to 5 m; west half below New York (Birdland area) has no surviving corners | visual check at zoom 18, Dec 11: streets line up with today's map
 - 370 (max 2 m, 7 corners): Dec 11: placed as 3 block columns (12th-13th, 13th-York, York-14th). On this page the north-south streets are drawn at about half their real width, so one stretched image put buildings near the street up to 5 m off. Each column now sits at true scale between the real street lines (measured from the scan by computer; block widths check within 1 m). The narrow blank strips down 13th and York are the missing street width.
 - 372 (max 3.3 m, 8 corners): Dec 11: placed as 3 block columns (12th-13th, 13th-York, York-14th). On this page the north-south streets are drawn at about half their real width, so one stretched image put buildings near the street up to 5 m off. Each column now sits at true scale between the real street lines (measured from the scan by computer; block widths check within 1 m). The narrow blank strips down 13th and York are the missing street width.
 - 374 (max 3.9 m, 8 corners): Dec 11: placed as 3 block columns (12th-13th, 13th-York, York-14th). On this page the north-south streets are drawn at about half their real width, so one stretched image put buildings near the street up to 5 m off. Each column now sits at true scale between the real street lines (measured from the scan by computer; block widths check within 0.5 m). The narrow blank strips down 13th and York are the missing street width.
-- 376 (max 4 m, 4 corners): Dec 12: placed as 3 block columns like 370-374 (north-south streets drawn half width). Anchored on Garfield Ave and the real E 13th and York lines; Fillmore at E 13th checks within 1 m north-south. Outer edges (E 12th, E 14th sides) may be up to 2 m off. South of Fillmore the page is blank river flats.
+- 376 (max 4 m, 4 corners): Dec 12: placed as 3 block columns like 370-374 (north-south streets drawn half width). Anchored on Garfield Ave and the real E 13th and York lines; Fillmore at E 13th checks within 1 m north-south. Outer edges (E 12th, E 14th sides) may be up to 2 m off. South of Fillmore the page is blank river flats. Dec 12 (Tyler): the blank bottom of this page was covering houses on the page to the south. It is now cut off along the middle of Fillmore, and the south page shows through.
 - 380 (max 4.9 m, 9 corners): 9 corners all 2-5 m (uniform ~4.5 m, possible small shift); corners only in top half, lower half extrapolated | visual check at zoom 18, Dec 11: streets line up with today's map
 - 381 (max 5.5 m, 8 corners): 8 corners up to 5.5 m; 12th/13th & Thompson dropped (today those streets jog ~25 m at Thompson) | visual check at zoom 18, Dec 11: streets line up with today's map
 - 383 (max 4.9 m, 7 corners): 7 of 10 corners up to 5 m; 42nd/43rd & Forest off 13-21 m (Forest jogs here today), tilt 0.8 deg - check against 382 | visual check at zoom 18, Dec 11: streets line up with today's map
 - 384 (max 5.1 m, 6 corners): 6 corners up to 5 m; 39th (left page edge) corners dropped - edge clicks imprecise; Drake/Beaver area | visual check at zoom 18, Dec 11: streets line up with today's map
-- 385 (max 3.8 m, 8 corners): 8 corners up to 3.8 m but tilt 1 deg; University row east of 31st did not match (Drake campus rebuilt) - check against 384 | visual check at zoom 18, Dec 11: streets line up with today's map
+- 385 (max 6.3 m, 9 corners): REFIT Dec 12 (Tyler said 28th and Clark looked off): the old fit left 28th St about 14 m too far west. Street centers were re-measured from the scan and two bad University Ave corners thrown out; 9 corners now, worst 6 m, most within 4 m. This is a 100-ft page and its block widths do not match today's street spacing evenly, so 3 to 4 m is about the best one image can do here. University Ave row (Drake campus rebuilt) is the least sure.
 
 Hidden (17):
 - 301: Drake campus edge; 26th gone; Clark jogs at 27th, corners 4-6 m with odd scale
@@ -209,16 +209,24 @@ Every placed sheet was re-tested from its saved corner points (leave-one-out che
 - 360: affine least-squares refit Dec 11 (audit): 8 corners, max 2.1 m, stretch 6.7% | Dec 12: split into 2 block rows at true scale
 - 361: affine least-squares refit Dec 11 (audit): 7 corners, max 2.6 m, stretch 3.8% | Dec 12: refit from computer-measured street centers, normal scale
 - 362: Dec 12: split into 12 true-scale blocks (auto grid)
+- 365: Dec 12: rotation corrected (was 1.5 deg clockwise, now 0.7 deg counterclockwise), pinned on 6th and Sheridan and 4th St
 - 369: Dec 12: refit from computer-measured street centers (9 corners, worst 1.8 m, moved 3.3 m)
 - 370: Dec 11: split into 3 block columns at true scale
 - 372: Dec 11: split into 3 block columns at true scale
 - 374: Dec 11: split into 3 block columns at true scale
 - 376: Dec 12: split into 3 block columns at true scale
 - 378: affine least-squares refit Dec 11 (audit): 9 corners, max 0.8 m, stretch -0.4%
+- 385: Dec 12: refit and split into 35 blocks | Dec 12: refit from measured street centers (28th St was 14 m west)
+
+## Fixes from Tyler's own checks (Dec 12)
+
+- 376: blank bottom of the page was hiding houses on 223/224 south of Fillmore. Cut off along Fillmore.
+- 365 (below 362): was turned about 2 degrees wrong; re-pinned on 6th and Sheridan and 4th St.
+- 385 (28th and Clark): 28th St was 14 m west; refit, now about 3 m.
 
 ## Visual check at zoom 18 (Dec 11)
 
-Every questionable sheet and every sheet placed from 3 or fewer corners was looked at on the live map at zoom 18 (zoom 17 for the 100-ft sheets). Problems found and fixed: 216 (rotated), 335 (9 m south), 342 (inset in wrong place).
+Every questionable sheet and every sheet placed from 3 or fewer corners was looked at on the live map at zoom 18 (zoom 17 for the 100-ft sheets). Problems found and fixed: 216 (rotated), 335 (9 m south), 342 (inset in wrong place). Lesson from Tyler's finds: that check missed 365 and 385, so it is not proof.
 
 ## Half-width streets: block columns, rows and grids (Dec 11-12)
 
@@ -227,15 +235,12 @@ On some pages the streets running one or both ways are drawn narrower than real 
 - Columns (north-south streets narrow): 370, 372, 374, 376.
 - Rows (east-west streets narrow): 359, 360, 329, 330.
 - Grid of blocks, both ways narrow (auto grid, gridPieces): 362 (12 blocks), 35 (6 blocks).
-- All ten looked at on the live map: block edges hug the streets and today's street sits in the blank strip.
-- Still stretched, not done: 39, 58, 59, 62, 57, 73, 40. These have streets between the saved corners that were never clicked, so the auto grid cannot split them yet; the missing streets must be added first. Not sorted out: 34, 61, 208.
+- Still stretched, not done: 39, 58, 59, 62, 57, 73, 40. These have streets between the saved corners that were never clicked; add them first. Not sorted out: 34, 61, 208.
 
 ## Street centers measured by computer (Dec 12)
 
-The work page finds the two lines of each street in the scan and uses the exact middle instead of a hand click (refineFit, runAud; results in localStorage AUDR).
-
 - Stretch removed, it was click error: 320, 353, 354, 361.
-- Refit from measured centers, all corners agreeing: 12, 14, 16, 17, 22, 27, 37, 65, 184, 204, 248, 311, 324, 339, 346, 352, 369. Looked at on the live map: 27, 65, 17, 353/354/361 seams.
+- Refit from measured centers, all corners agreeing: 12, 14, 16, 17, 22, 27, 37, 65, 184, 204, 248, 311, 324, 339, 346, 352, 369.
 - Confirmed, measured fit within 3 m of what is published: 44 sheets.
 - Measured fit differs 3 m or more but evidence is thinner, NOT applied, to review: 10 (3.1 m), 15 (3.8 m), 23 (6.1 m), 30 (3.2 m), 44 (4.1 m), 63 (4.2 m), 95 (6.1 m), 151 (5.1 m), 165 (5.6 m), 170 (3.7 m), 189 (4.2 m), 217 (3.2 m), 242 (7.6 m), 245 (4.3 m), 246 (3.3 m), 247 (4.3 m), 325 (4.5 m), 343 (5.5 m), 347 (9 m), 349 (5.2 m), 351 (5.1 m), 357 (13 m), 373 (4.8 m), 378 (5.8 m), 382 (7.3 m), 384 (10.3 m).
 
