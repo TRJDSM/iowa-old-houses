@@ -1,6 +1,6 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 9:52:23 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 9:54:29 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
@@ -31,7 +31,7 @@ Hidden (30):
 - 6: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
 - 7: rail area; two Market streets (N/S) on scan, unclear which is today Market
 - 19: rail yard / roundhouse, few streets
-- 20: two separate insets on one page (Grand at Terrace Rd / Grand by Ford Motor bldg) - needs split fit, tool does one per sheet
+- 20: two separate insets on one page (Grand at Terrace Rd / Grand by Ford Motor bldg) - needs split fit, tool does one per sheet | backtrack: piece support exists, but each piece has only 1 surviving corner (Grand&Terrace Rd / Grand&16th) and Vol 1 scale varies - still unplaceable
 - 33: river edge; only 2 corners on W 2nd, tilt 10 vs 13-15 next door
 - 38: near-miss: W 14th & W 15th corners 6-7 m; 14th & Woodland gone | backtrack: stretch fit needs 14% stretch and drops 14th&High (24 m) - rejected
 - 41: Vol 1: only 2 corners match (W 19th/Leyner, W 18th/Crocker); Crocker jogs
@@ -145,7 +145,7 @@ Hidden (17):
 - 322: near-miss (6 m, 23rd&Clark 15 m): same 22nd-25th spacing issue as 301-305; idea for later: chain off neighbor 321 | backtrack: stretch fit and chain-to-321 both fail - on the sheet 22nd-23rd block is ~11% narrower than 23rd-24th, today they are equal; streets here were re-platted
 - 331: near-miss: curvy area at 20th/22nd/23rd & Lincoln (20th diagonal is now MLK); only 4 usable corners, best fit 6 m with 4 deg tilt
 - 341: only Oakland&Franklin and Arlington&Franklin survive (Washington/Jefferson east of 6th and Bluff gone today) - 2 corners on one line. Chain off 340/328 later | backtrack: chain to 340 fails - Oakland and Arlington corners on Franklin disagree by ~18 m
-- 367: split page: left = Pennsylvania/Cherokee/E Washington by the river, right = separate inset (Pennsylvania/Riverview); needs two fits - tool does one per sheet
+- 367: split page: left = Pennsylvania/Cherokee/E Washington by the river, right = separate inset (Pennsylvania/Riverview); needs two fits - tool does one per sheet | backtrack: piece support exists; right piece (Pennsylvania/Riverview) has 1 sure corner, left piece follows old Pennsylvania alignment (gone) - unplaceable
 - 368: river flats east of 6th: Neola/McKee/Parnell and E 7th gone today; only Pennsylvania Ave corners survive (one line)
 - 386: outlying industrial insets (Flint Brick, DM Brick & Tile, coal mines miles outside city) - several separate small maps, no street grid
 - 387: split page: Riverview Amusement Park / ballpark inset (left, Zoo Lake) + 7th-8th & New York strip (right) separated by heavy borders - needs split fit
