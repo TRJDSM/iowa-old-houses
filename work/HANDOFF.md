@@ -322,3 +322,11 @@ KEY FINDING: 1920 street numbers in the NE (around Ankeny/Maple/Lyon) are shifte
 1920 McKinley (sheet 225) = today E 17th Ct.
 Still hidden (reasons in STAT1920): 174, 175 (skewed Walnut/Dean/Court), 180 (blank), 201, 202 (stock yards), 205 and 152 (E 2nd moved), 215, 219, 222, 225 and 235 (near-misses), 227, 229, 230, 240, 241. 206 and 208 images missing.
 Next: 203, 236, 239, 242-254 (south side, need landmarks), then Vol 1 / Vol 3.
+
+
+## Plan after 1920 is finished (Tyler, Dec 11 6:15 PM)
+
+- Go back through every 1884 and 1901 sheet, page by page.
+- Some questionable 1884/1901 sheets were left off and never made it onto any list, so we do not know exactly what is missing.
+- For each year, flag sheets that are missing, questionable or look off, and build a tracker like work/SHEETS-1920.md (done / questionable / hidden, split by volume).
+- Do this only after 1920 is done, including the backtrack of 1920 questionable and hidden sheets.
