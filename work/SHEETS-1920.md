@@ -1,12 +1,12 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 5:56:37 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 5:59:57 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
-Done (47): 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 40, 43, 44, 47, 50, 51, 52, 55, 56, 57, 62, 63, 64, 66, 67, 68, 73, 78, 79, 87, 88, 89, 90
+Done (52): 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 40, 43, 44, 47, 50, 51, 52, 55, 56, 57, 62, 63, 64, 66, 67, 68, 73, 78, 79, 87, 88, 89, 90, 91, 93, 94, 95, 96
 
-Questionable (11):
+Questionable (12):
 - 8 (max 0.9 m, 2 corners): 2 corners on Market (0.9 m); tilt 16 matches downtown 15.5
 - 35 (max 5 m, 4 corners): 1920 W 21st matched to MLK Pkwy (built on old 21st); corners 3.8-5 m
 - 39 (max 1.5 m, 3 corners): 3 corners all on Center (free scale 353)
@@ -18,6 +18,7 @@ Questionable (11):
 - 72 (max 1.4 m, 2 corners): only 2 corners on School (1.4 m); tilt matches neighbors
 - 77 (max 0.3 m, 3 corners): 3 corners all on University (0.3 m); Ascension 60 m off (probably renamed)
 - 85 (max 0.8 m, 3 corners): 3 corners within 1 m (100 ft scale); 44th & University 19 m off
+- 92 (max 2.7 m, 3 corners): curvy Greenwood Park area: only 3 corners (42nd&Tonawanda, 42nd&John Lynde, Greenwood&Tonawanda), 42nd&Greenwood off 8 m
 
 Hidden (32):
 - 1: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
@@ -53,7 +54,7 @@ Hidden (32):
 - 84: 100 ft scale, river flats east of 2nd Ave: only School St at 2nd survives (Ridge, Willow, Short, W 1st gone)
 - 86: 100 ft scale; curved streets (Harwood/Woodland), corners 19-22 m - needs careful label check
 
-Not tried yet (6): 91-96
+Not tried yet (0): none
 
 ## Volume 2 (sheets 151-254)
 
@@ -127,7 +128,7 @@ Not tried yet (75): 307-308, 319-391
 
 ## Totals
 
-Done 117, questionable 25, hidden 68. A * after a done sheet means fitted but not yet published.
+Done 122, questionable 26, hidden 68. A * after a done sheet means fitted but not yet published.
 
 ## Street-name notes
 
