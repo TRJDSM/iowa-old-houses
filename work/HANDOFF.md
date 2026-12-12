@@ -395,3 +395,10 @@ The automatic trimming splits two overlapping pages halfway between their centre
 - Corner flag list: every saved corner that sits 6 to 22 m from where the published placement puts it is saved in localStorage OUTL (70 corners on about 50 sheets). I tested whether the computer-measured refit fixes each one; none passed cleanly, so most are probably bad corners (wrong intersection, rebuilt junction), but they have not been looked at one by one. Worth eyeballing: 24, 34, 47, 50, 56, 67, 87, 88, 153, 208, 216, 233, 244, 316, 356.
 - The seven stretched pages 39, 58, 59, 62, 57, 73, 40: several sit in the I-235 strip where the cross streets no longer exist, so there is nothing today to pin the middle blocks to. Idea not yet built: find every street in the scan, assume each is drawn half width, and spread the measured shortfall between the two known streets in proportion (dead reckoning with a closing check).
 - autoPts/autoGrid (in POST20) try to build corners from the OSM intersection list automatically; the list (localStorage XI) is too thin in these areas to help yet.
+
+
+## Lot-line check (Dec 12)
+
+Best test of a 1920 placement: today's county parcels (the map's Lot lines layer, Iowa_Parcels_2017 FeatureServer). Work-page code in POST20: parcelsFor(n), getMask2(n) (thin dark lines, page-edge borders erased), pfield (per-block profile of drawn lines across each parcel edge), pfCons/pfSolveT (consensus shift), getB + rowTest (drawn lines and coloured houses landing in today's streets), runPT (all pages, results in localStorage PT1, decisions DEC1).
+
+Rules learned: only slide the page (no turn/stretch, those fit to noise). Reject any move of 6 m or more: today's lots are 50 ft wide, so the fit can lock onto the next lot (13-16 m jumps). Accept a 1-6 m move only if fewer drawn lines and fewer houses fall in today's streets; on tinted (brownish) scans the house test is blind, so only small moves there. Old placement kept in STAT[n].aPrevPL. The neighbour-edge check (LMAP2/seam2/seamAll) gave mostly false alarms; do not act on it without looking.
