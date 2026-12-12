@@ -1,18 +1,20 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 8:32:07 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 8:43:21 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
 Done (52): 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 40, 43, 44, 47, 50, 51, 52, 55, 56, 57, 62, 63, 64, 66, 67, 68, 73, 78, 79, 87, 88, 89, 90, 91, 93, 94, 95, 96
 
-Questionable (12):
+Questionable (14):
 - 8 (max 0.9 m, 2 corners): 2 corners on Market (0.9 m); tilt 16 matches downtown 15.5
+- 34 (max 4.9 m, 6 corners): stretch fit: 6 corners within 4.9 m, tilt 14.5 deg (matches neighbors), skew 1.3 deg; 10th & Pleasant dropped (9 m)
 - 35 (max 5 m, 4 corners): 1920 W 21st matched to MLK Pkwy (built on old 21st); corners 3.8-5 m
 - 39 (max 1.5 m, 3 corners): 3 corners all on Center (free scale 353)
 - 42 (max 0.4 m, 3 corners): 3 corners all on Pleasant (0.4 m)
 - 58 (max 5.2 m, 4 corners): 4 corners 2-5 m; School is at the sheet edge
 - 59 (max 0.9 m, 3 corners): 3 corners all on School (within 1 m)
+- 61 (max 2.6 m, 9 corners): stretch fit: 9 corners (28th/29th/31st x University/Brattleboro/Cottage Grove) all within 2.6 m
 - 65 (max 2 m, 4 corners): 4 corners all on University (within 2 m)
 - 69 (max 0.9 m, 3 corners): 3 corners all on University (within 1 m)
 - 72 (max 1.4 m, 2 corners): only 2 corners on School (1.4 m); tilt matches neighbors
@@ -20,7 +22,7 @@ Questionable (12):
 - 85 (max 0.8 m, 3 corners): 3 corners within 1 m (100 ft scale); 44th & University 19 m off
 - 92 (max 2.7 m, 3 corners): curvy Greenwood Park area: only 3 corners (42nd&Tonawanda, 42nd&John Lynde, Greenwood&Tonawanda), 42nd&Greenwood off 8 m
 
-Hidden (32):
+Hidden (30):
 - 1: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
 - 2: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
 - 3: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
@@ -31,8 +33,7 @@ Hidden (32):
 - 19: rail yard / roundhouse, few streets
 - 20: two separate insets on one page (Grand at Terrace Rd / Grand by Ford Motor bldg) - needs split fit, tool does one per sheet
 - 33: river edge; only 2 corners on W 2nd, tilt 10 vs 13-15 next door
-- 34: near-miss: diagonal Pleasant/Woodland corners 4-8 m
-- 38: near-miss: W 14th & W 15th corners 6-7 m; 14th & Woodland gone
+- 38: near-miss: W 14th & W 15th corners 6-7 m; 14th & Woodland gone | backtrack: stretch fit needs 14% stretch and drops 14th&High (24 m) - rejected
 - 41: Vol 1: only 2 corners match (W 19th/Leyner, W 18th/Crocker); Crocker jogs
 - 45: W 13th/14th no longer meet Center/Park (rebuilt)
 - 46: W 12th Pl-14th / Park / Pleasant area rebuilt; few matching corners
@@ -41,12 +42,11 @@ Hidden (32):
 - 53: W 2nd/3rd near School/Crocker do not match today 2nd Ave/3rd St spacing (99 m vs 142 m)
 - 54: only Center & 2nd/3rd survive; Chestnut gone and today Park St cuts a block that was solid in 1920 - 2 corners
 - 60: mostly St Ambrose cemetery; W 22nd/23rd at School/Olive no longer exist (I-235)
-- 61: near-miss: University corners fit but Cottage Grove corners 11-12 m off
 - 70: School/Olive/Atkins near W 18th-21st gone today (I-235); no matching corners
 - 71: mostly park; one strip of houses on W 18th, few corners
 - 74: corners disagree 4-27 m (W 13th-15th School/Day/Crocker partly gone)
-- 75: University corners fit but Laurel corners 15-20 m off at any scale
-- 76: near-miss: only 4 corners exist today, best 3 at ~5 m, one 32 m off
+- 75: University corners fit but Laurel corners 15-20 m off at any scale | backtrack: stretch fit drops all middle (Enos/Ascension) corners 8-15 m and needs 2.6 deg skew - rejected
+- 76: near-miss: only 4 corners exist today, best 3 at ~5 m, one 32 m off | backtrack: Vol 1 photo scale varies per sheet so neighbor-chaining is not valid; still too few corners
 - 80: W 3rd/4th at School/Ridge/Ascension gone today (only 1 corner exists)
 - 81: only University Ave corners (all one street, jog differs from today); Ascension St rerouted today (now angles 190 m)
 - 82: Mercy Hospital area; W 2nd-4th at University/Division inconsistent (46-49 m)
@@ -95,7 +95,7 @@ Hidden (30):
 - 229: Arthur-Milton spacing on scan (~100 m) vs today (128 m); street names may have shifted
 - 230: only one N-S street (E 14th); Thompson/Wilson/Mattern/Jefferson evenly spaced on scan but not today
 - 234: west half street names conflict with modern (32-38 m), retry later
-- 235: near-miss: 3 of 5 corners fit (2.5-6 m), Des Moines/E 29th off 6-9 m; Maple jogs at E 29th
+- 235: near-miss: 3 of 5 corners fit (2.5-6 m), Des Moines/E 29th off 6-9 m; Maple jogs at E 29th | backtrack: sideways 100 ft sheet; stretch fit gives 4 deg skew and drops 8 of 16 corners (half-street courts confuse labels) - needs careful label read
 - 236: half-scale sheet printed sideways, needs corner matching
 - 237: State Fairgrounds, 100 ft scale: only E 30th St corners (Grand, Walnut, Logan) survive - all on one line; fair roads rebuilt
 - 238: State Fairgrounds interior, 100 ft scale: no public street intersections
@@ -158,7 +158,7 @@ Not tried yet (0): none
 
 ## Totals
 
-Done 167, questionable 45, hidden 79. A * after a done sheet means fitted but not yet published.
+Done 167, questionable 47, hidden 77. A * after a done sheet means fitted but not yet published.
 
 ## Street-name notes
 
