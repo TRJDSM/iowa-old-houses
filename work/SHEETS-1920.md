@@ -1,6 +1,6 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 8:29:54 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 8:32:07 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
@@ -113,10 +113,12 @@ Not tried yet (0): none
 
 Done (54): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 320, 321, 324, 325, 326, 327, 328, 329, 330, 334, 336, 338, 339, 340, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 361, 362, 363, 369, 371, 373, 375, 377, 378, 379, 382
 
-Questionable (18):
+Questionable (20):
 - 317 (max 3 m, 3 corners): 3 corners within 3 m but tilt 2.8 deg vs ~0 next door; 2nd Av corner 73 m off
 - 323 (max 2.8 m, 5 corners): 1920 lower street (2 blocks W of 13th) matched to today 14th St; 13th label confirmed - re-placed after first fit wrongly used 16th-18th (overlapped 324)
 - 332 (max 0.5 m, 3 corners): 3 corners (21st/22nd & Washington, 21st & Franklin); MLK corners dropped since the 20th St diagonal was rebuilt
+- 333 (max 5.6 m, 3 corners): chained to 334 (shape/scale borrowed), slid into place on 3 MLK (old 20th diagonal) corners at Francis/Lincoln/Allison, all within 5.6 m
+- 335 (max 3.3 m, 2 corners): WEAK: chained to 336 (shape borrowed), placed on only 2 MLK corners (Franklin, Jefferson) within 3.3 m; MLK south of Jefferson was realigned so lower corners off 17-23 m
 - 337 (max 0.6 m, 3 corners): 3 corners (14th&Jefferson, 14th&Washington, 13th&Mondamin); 13th&Jefferson/Washington off 14-17 m because today those streets bend south at 13th
 - 342 (max 1.7 m, 6 corners): 1920 Bluff St = today 2nd Ave here; top inset (Franklin/Jefferson further NE by river) is drawn separately and will be offset
 - 360 (max 5.2 m, 7 corners): corners only on top half (Ovid + Tiffin rows); lower half extrapolated - check against 364/379
@@ -133,18 +135,16 @@ Questionable (18):
 - 384 (max 5.1 m, 6 corners): 6 corners up to 5 m; 39th (left page edge) corners dropped - edge clicks imprecise; Drake/Beaver area
 - 385 (max 3.8 m, 8 corners): 8 corners up to 3.8 m but tilt 1 deg; University row east of 31st did not match (Drake campus rebuilt) - check against 384
 
-Hidden (19):
+Hidden (17):
 - 301: Drake campus edge; 26th gone; Clark jogs at 27th, corners 4-6 m with odd scale
 - 302: Drake campus; only 25th & Carpenter still exists
 - 303: Forest corners fit (W 366) but Clark 13 m off at every scale - check Vol 3 scale first
 - 304: near-miss: only Carpenter corners, spacing off (5-10 m) - same 22nd-25th spacing issue as 303
 - 305: 1920 20th = today MLK Pkwy here, but 19th-22nd / Clark-Forest spacing still off 7-10 m
 - 309: near-miss: 14th jogs at Forest; 3 corners 4-8 m
-- 322: near-miss (6 m, 23rd&Clark 15 m): same 22nd-25th spacing issue as 301-305; idea for later: chain off neighbor 321
+- 322: near-miss (6 m, 23rd&Clark 15 m): same 22nd-25th spacing issue as 301-305; idea for later: chain off neighbor 321 | backtrack: stretch fit and chain-to-321 both fail - on the sheet 22nd-23rd block is ~11% narrower than 23rd-24th, today they are equal; streets here were re-platted
 - 331: near-miss: curvy area at 20th/22nd/23rd & Lincoln (20th diagonal is now MLK); only 4 usable corners, best fit 6 m with 4 deg tilt
-- 333: only MLK (old 20th diagonal) corners with Francis/Lincoln/Allison survive - all on one line; east-edge street gone today. Candidate for chaining off neighbors
-- 335: no N-S streets inside; only MLK (old 20th diagonal) corners with Franklin/Jefferson/Washington/Mondamin - one line, and MLK was off 9-13 m on 332. Chain off 336/324/332 later
-- 341: only Oakland&Franklin and Arlington&Franklin survive (Washington/Jefferson east of 6th and Bluff gone today) - 2 corners on one line. Chain off 340/328 later
+- 341: only Oakland&Franklin and Arlington&Franklin survive (Washington/Jefferson east of 6th and Bluff gone today) - 2 corners on one line. Chain off 340/328 later | backtrack: chain to 340 fails - Oakland and Arlington corners on Franklin disagree by ~18 m
 - 367: split page: left = Pennsylvania/Cherokee/E Washington by the river, right = separate inset (Pennsylvania/Riverview); needs two fits - tool does one per sheet
 - 368: river flats east of 6th: Neola/McKee/Parnell and E 7th gone today; only Pennsylvania Ave corners survive (one line)
 - 386: outlying industrial insets (Flint Brick, DM Brick & Tile, coal mines miles outside city) - several separate small maps, no street grid
@@ -158,7 +158,7 @@ Not tried yet (0): none
 
 ## Totals
 
-Done 167, questionable 43, hidden 81. A * after a done sheet means fitted but not yet published.
+Done 167, questionable 45, hidden 79. A * after a done sheet means fitted but not yet published.
 
 ## Street-name notes
 
