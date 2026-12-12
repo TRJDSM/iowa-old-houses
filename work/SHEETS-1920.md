@@ -1,15 +1,16 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 10:02:47 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 10:57:10 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
-Done (52): 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 40, 43, 44, 47, 50, 51, 52, 55, 56, 57, 62, 63, 64, 66, 67, 68, 73, 78, 79, 87, 88, 89, 90, 91, 93, 94, 95, 96
+Done (51): 9, 10, 11, 12, 13, 14, 15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 40, 43, 44, 47, 50, 51, 52, 55, 56, 57, 62, 63, 64, 66, 67, 68, 73, 78, 79, 87, 88, 89, 90, 91, 93, 94, 95, 96
 
-Questionable (14):
+Questionable (15):
 - 8 (max 0.9 m, 2 corners): 2 corners on Market (0.9 m); tilt 16 matches downtown 15.5 | visual check Dec 11: streets line up with today's map at zoom 17
+- 18 (max 0.7 m, 4 corners): refit Dec 11 from all corners, checked on live map
 - 34 (max 4.9 m, 6 corners): stretch fit: 6 corners within 4.9 m, tilt 14.5 deg (matches neighbors), skew 1.3 deg; 10th & Pleasant dropped (9 m) | visual check Dec 11: streets line up with today's map at zoom 17
-- 35 (max 5 m, 4 corners): 1920 W 21st matched to MLK Pkwy (built on old 21st); corners 3.8-5 m
+- 35 (max 1.9 m, 5 corners): 1920 W 21st matched to MLK Pkwy (built on old 21st); corners 3.8-5 m; refit Dec 11 from all corners, checked on live map
 - 39 (max 1.5 m, 3 corners): 3 corners all on Center (free scale 353) | visual check Dec 11: streets line up with today's map at zoom 17
 - 42 (max 0.4 m, 3 corners): 3 corners all on Pleasant (0.4 m)
 - 58 (max 5.2 m, 4 corners): 4 corners 2-5 m; School is at the sheet edge | visual check Dec 11: streets line up with today's map at zoom 17
@@ -65,7 +66,7 @@ Questionable (14):
 - 199 (max 3.9 m, 3 corners): 1920 SE 15th Ct = today SE 15th; 1920 Astor = today SE 15th Ct | visual check Dec 11: streets line up with today's map at zoom 17
 - 208 (max 5.9 m, 4 corners): rotated sheet (15 deg, matches its north arrow); 4 corners within 6 m but E9th&Des Moines (14 m) and E10th&Lyon (9 m) dropped - check | visual check Dec 11: streets line up with today's map at zoom 17
 - 211 (max 0.1 m, 2 corners): only Walker corners exist today (0.4 m); tilt 14.7 matches 223/224
-- 216 (max 6.6 m, 3 corners): 2 crisp corners on E 19th 1-2 m apart; Hubbell/Lyon 6.6 m (fuzzy corner)
+- 216 (max 3.3 m, 4 corners): REFIT Dec 11 (was rotated ~3 deg, Lyon 7-9 m off): 4 spread corners within 3.3 m (Maple x E18th, Maple x E19th, Des Moines x E19th, Burson x Hubbell), W 327; Hubbell x Lyon/E19th plaza corners 7-9 m (wide irregular junction); previewed on live map - Lyon, Burson, Hubbell line up
 - 217 (max 3.6 m, 4 corners): 1920 E 21st = today E 21st Ct; 1920 E 20th Ct = today E 21st | visual check Dec 11: streets line up with today's map at zoom 17
 - 218 (max 1.8 m, 4 corners): 1920 E 21st = today E 21st Ct | visual check Dec 11: streets line up with today's map at zoom 17
 - 224 (max 0.1 m, 2 corners): 2 corners on E 14th (0.1 m) + rotation matches 223; E 15th not in OSM
@@ -121,7 +122,7 @@ Questionable (20):
 - 335 (max 3.3 m, 2 corners): WEAK: chained to 336 (shape borrowed), placed on only 2 MLK corners (Franklin, Jefferson) within 3.3 m; MLK south of Jefferson was realigned so lower corners off 17-23 m | visual check Dec 11: streets line up with today's map at zoom 17
 - 337 (max 0.6 m, 3 corners): 3 corners (14th&Jefferson, 14th&Washington, 13th&Mondamin); 13th&Jefferson/Washington off 14-17 m because today those streets bend south at 13th
 - 342 (max 1.7 m, 6 corners): 1920 Bluff St = today 2nd Ave here; top inset (Franklin/Jefferson further NE by river) is drawn separately and will be offset
-- 360 (max 5.2 m, 7 corners): corners only on top half (Ovid + Tiffin rows); lower half extrapolated - check against 364/379 | visual check Dec 11: streets line up with today's map at zoom 17
+- 360 (max 2.1 m, 8 corners): corners only on top half (Ovid + Tiffin rows); lower half extrapolated - check against 364/379 | visual check Dec 11: streets line up with today's map at zoom 17; affine refit checked on live map Dec 11
 - 364 (max 0.7 m, 4 corners): 4 corners only on left third (1st & Oxford x Corning/New York); east part (Cornell) mostly open land - check scale vs 360/379 | visual check Dec 11: streets line up with today's map at zoom 17
 - 365 (max 5.4 m, 5 corners): WEAK: Birdland Park area rebuilt - only New York Ave row + 6th&Sheridan survive; fit tilts 1.5 deg (neighbors ~0) - likely a few m off in the south half. Chain off 362/366 later | visual check Dec 11: streets line up with today's map at zoom 17
 - 366 (max 5.1 m, 4 corners): 4 corners (4th/2nd & New York, 2nd/1st & Sheridan) up to 5 m; west half below New York (Birdland area) has no surviving corners
@@ -158,7 +159,31 @@ Not tried yet (0): none
 
 ## Totals
 
-Done 167, questionable 48, hidden 76. A * after a done sheet means fitted but not yet published.
+Done 166, questionable 49, hidden 76. A * after a done sheet means fitted but not yet published.
+
+## Accuracy audit refits (Dec 11)
+
+Every placed sheet was re-tested from its saved corner points (leave-one-out check). These were re-fitted because the test showed a better position; several were then checked on the live map at zoom 18.
+
+- 18: similarity least-squares refit Dec 11 (audit): 4 corners, max 0.7 m
+- 35: similarity least-squares refit Dec 11 (audit): 5 corners, max 1.9 m
+- 66: affine least-squares refit Dec 11 (audit): 6 corners, max 0.4 m, stretch -1.9%
+- 167: affine least-squares refit Dec 11 (audit): 6 corners, max 0.5 m, stretch 1.1%
+- 170: affine least-squares refit Dec 11 (audit): 6 corners, max 1.2 m, stretch -2.4%
+- 182: affine least-squares refit Dec 11 (audit): 6 corners, max 0.2 m, stretch 1.7%
+- 183: affine least-squares refit Dec 11 (audit): 6 corners, max 0.5 m, stretch -0.8%
+- 184: affine least-squares refit Dec 11 (audit): 6 corners, max 0.4 m, stretch 2.0%
+- 242: affine least-squares refit Dec 11 (audit): 7 corners, max 1.1 m, stretch 1.4%
+- 311: affine least-squares refit Dec 11 (audit): 6 corners, max 0.6 m, stretch 2.0%
+- 320: affine least-squares refit Dec 11 (audit): 6 corners, max 2.4 m, stretch 7.2%
+- 329: affine least-squares refit Dec 11 (audit): 8 corners, max 1.4 m, stretch 5.6%
+- 330: affine least-squares refit Dec 11 (audit): 7 corners, max 0.5 m, stretch 5.4%
+- 346: affine least-squares refit Dec 11 (audit): 7 corners, max 1.4 m, stretch -2.3%
+- 354: affine least-squares refit Dec 11 (audit): 7 corners, max 2.2 m, stretch -5.2%
+- 359: affine least-squares refit Dec 11 (audit): 10 corners, max 2.4 m, stretch 5.4%
+- 360: affine least-squares refit Dec 11 (audit): 8 corners, max 2.1 m, stretch 6.7%
+- 361: affine least-squares refit Dec 11 (audit): 7 corners, max 2.6 m, stretch 3.8%
+- 378: affine least-squares refit Dec 11 (audit): 9 corners, max 0.8 m, stretch -0.4%
 
 ## Street-name notes
 
