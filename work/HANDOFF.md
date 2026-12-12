@@ -365,3 +365,13 @@ On many pages the streets running one direction are drawn at about half their re
 
 ### Still to do with this method
 Pages that fitted 3 to 8 percent large or stretched: 354, 361, 34, 61, 39, 58, 59, 62, 35, 57, 73, 40, 208, 353, 362. Check each with vlines/hlines first; some may just be click errors like 320.
+
+### Street centers measured by computer (added later on Dec 12)
+Hand clicks on street centers were the main error source, worst at streets cut by the page edge. Several apparent stretches (320, 353, 354, 361) were only click error.
+- refineFit(n): for every saved corner it finds the street's two lines in the scan (pairs 6 to 28 m apart that contain the click) and moves the corner to the exact middle; edge corners with only one line are dropped; then it fits again. Result in RF[n].
+- runAud(): runs refineFit on every placed sheet in the background and saves to localStorage AUDR (shift in metres, scale, corners used, worst miss, new corners). Takes about 2 minutes; poll AUDR, do not wait in one long batch (the tool times out near 60 s).
+- Rule used to apply without looking: all corners kept, 5 or more corners, worst miss 2.5 m or less, scale within 2 percent of normal, shift 3 to 10 m. 13 sheets passed and were applied; old placement kept in STAT[n].aPrevR. Refined corners are saved in localStorage CPVR.
+- The rest of the differing sheets are listed in SHEETS-1920.md under 'to review'. Look at each on the live map (pv preview) before applying.
+- It does not work when the page image itself is tilted a lot or the streets are diagonal (208, 61 gave nonsense). Check the scale it reports; if it is far from 331 (or 662 for 100-ft sheets), do not trust it.
+- Row pieces: use the street widths printed on the page (for example Euclid 80 ft, Tiffin 50 ft) to set how far each block edge sits from today's centerline, and take the page scale from the block itself.
+- Screenshots only work on a tab made with tabs_create in the same step sequence; tabs that Chrome has thrown away and reloaded often cannot be captured.
