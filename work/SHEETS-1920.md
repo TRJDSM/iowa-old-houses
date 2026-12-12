@@ -1,6 +1,6 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 8:43:21 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 9:52:23 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
@@ -60,7 +60,7 @@ Not tried yet (0): none
 
 Done (61): 151, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 166, 167, 168, 169, 170, 171, 172, 173, 176, 177, 178, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 192, 193, 194, 195, 196, 197, 198, 203, 204, 207, 209, 210, 212, 213, 214, 220, 221, 223, 228, 231, 232, 242, 243, 245, 246, 247, 248
 
-Questionable (13):
+Questionable (14):
 - 165 (max 3.4 m, 4 corners): E 22nd & Des Moines also within 1 m
 - 199 (max 3.9 m, 3 corners): 1920 SE 15th Ct = today SE 15th; 1920 Astor = today SE 15th Ct
 - 208 (max 5.9 m, 4 corners): rotated sheet (15 deg, matches its north arrow); 4 corners within 6 m but E9th&Des Moines (14 m) and E10th&Lyon (9 m) dropped - check
@@ -69,14 +69,15 @@ Questionable (13):
 - 217 (max 3.6 m, 4 corners): 1920 E 21st = today E 21st Ct; 1920 E 20th Ct = today E 21st
 - 218 (max 1.8 m, 4 corners): 1920 E 21st = today E 21st Ct
 - 224 (max 0.1 m, 2 corners): 2 corners on E 14th (0.1 m) + rotation matches 223; E 15th not in OSM
+- 225 (max 6 m, 3 corners): chained to 226 (same orientation, directly south); 3 corners Walker&E17th, Walker&McKinley(=E17th Ct), Buchanan&E17th within 6 m; Walker&Dixon off 12 m
 - 226 (max 2.7 m, 2 corners): 2 corners on E 16th (2.7 m); rotation -74.7 agrees with 225 (-74.3) found independently
 - 233 (max 1.9 m, 3 corners): 3 corners along Cleveland; Easton corner 9 m off (Easton reworked)
 - 239 (max 1.5 m, 3 corners): 3 corners all on E 32nd (0.6-1.5 m); E 31st gone today
 - 244 (max 1.1 m, 3 corners): Granger/SE 5th 11.5 m off, dropped
 - 252 (max 1.3 m, 3 corners): 3 corners all on Lacona (within 1.3 m); Davis not in OSM there
 
-Hidden (30):
-- 152: 1920 E 2nd to E 4th spacing 30 m shorter than today; cannot match both
+Hidden (29):
+- 152: 1920 E 2nd to E 4th spacing 30 m shorter than today; cannot match both | backtrack: stretch fit only works at 18% larger scale than every other Vol 2 sheet (fake fit); neighbor chain keeps only E 2nd corners - E 3rd/E 4th off 7-17 m. Rejected
 - 174: E 12th-13th, Walnut-Court: grid rotated ~30-40 deg; Walnut-Court spacing 136 m on scan vs 153 m today
 - 175: skewed E 14th-15th Walnut/Dean/Court block; corners disagree 7-17 m, Court jogs at E 14th on scan
 - 180: almost blank (Walnut to Dean, E 20th-22nd); dashed lines do not match street spacing
@@ -90,16 +91,15 @@ Hidden (30):
 - 215: sideways sheet; E 18th/University on scan do not match today (University now Easton Blvd); Claypool/Hubbell corners 11-13 m
 - 219: industrial river edge (Iowa Pipe & Tile); Hays/Algona gone; needs landmarks
 - 222: Fillmore/Buchanan do not meet E 12th today; Fremont jogs at E 9th on scan
-- 225: near-miss: 3 corners on Walker only, 4-9 m; McKinley is today E 17th Ct. Needs a corner off Walker
 - 227: river edge; Fillmore gone, 1920 E 6th seems to be today E 7th; only 1 usable corner
 - 229: Arthur-Milton spacing on scan (~100 m) vs today (128 m); street names may have shifted
-- 230: only one N-S street (E 14th); Thompson/Wilson/Mattern/Jefferson evenly spaced on scan but not today
+- 230: only one N-S street (E 14th); Thompson/Wilson/Mattern/Jefferson evenly spaced on scan but not today | backtrack: 100 ft scale; 5 cross streets on E 14th give 6-30 m errors in a straight-line fit - 1920 spacing differs from today
 - 234: west half street names conflict with modern (32-38 m), retry later
 - 235: near-miss: 3 of 5 corners fit (2.5-6 m), Des Moines/E 29th off 6-9 m; Maple jogs at E 29th | backtrack: sideways 100 ft sheet; stretch fit gives 4 deg skew and drops 8 of 16 corners (half-street courts confuse labels) - needs careful label read
 - 236: half-scale sheet printed sideways, needs corner matching
 - 237: State Fairgrounds, 100 ft scale: only E 30th St corners (Grand, Walnut, Logan) survive - all on one line; fair roads rebuilt
 - 238: State Fairgrounds interior, 100 ft scale: no public street intersections
-- 240: normal scale (not half). Only E 18th crosses Court and Vine; needs a 3rd landmark
+- 240: normal scale (not half). Only E 18th crosses Court and Vine; needs a 3rd landmark | backtrack: only 1 matching corner (E 18th & Court); E Vine gone - needs landmark
 - 241: Clay and Monroe Av no longer exist (south of Raccoon River)
 - 249: Hillside-Fulton on SW 1st is 203 m on scan vs 236 m today; Hartford gone; Indianola Rd re-routed
 - 250: only Indianola Rd (re-routed) crosses named streets; Hartford gone
@@ -158,7 +158,7 @@ Not tried yet (0): none
 
 ## Totals
 
-Done 167, questionable 47, hidden 77. A * after a done sheet means fitted but not yet published.
+Done 167, questionable 48, hidden 76. A * after a done sheet means fitted but not yet published.
 
 ## Street-name notes
 
