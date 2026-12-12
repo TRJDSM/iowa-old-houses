@@ -1,6 +1,6 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 7:53:41 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 7:55:53 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
@@ -111,7 +111,7 @@ Not tried yet (0): none
 
 ## Volume 3 (sheets 301-391)
 
-Done (47): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 320, 321, 324, 325, 326, 327, 328, 329, 330, 334, 336, 338, 339, 340, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 361, 362, 363, 369
+Done (49): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 320, 321, 324, 325, 326, 327, 328, 329, 330, 334, 336, 338, 339, 340, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 361, 362, 363, 369, 371, 373
 
 Questionable (10):
 - 317 (max 3 m, 3 corners): 3 corners within 3 m but tilt 2.8 deg vs ~0 next door; 2nd Av corner 73 m off
@@ -125,7 +125,7 @@ Questionable (10):
 - 366 (max 5.1 m, 4 corners): 4 corners (4th/2nd & New York, 2nd/1st & Sheridan) up to 5 m; west half below New York (Birdland area) has no surviving corners
 - 370 (max 5.6 m, 6 corners): fit tilts 1.5 deg with up to 5.6 m (neighbor 369 fits at 0.15 deg/1 m) - right-edge street read as E 14th; check label and chain to 369
 
-Hidden (13):
+Hidden (14):
 - 301: Drake campus edge; 26th gone; Clark jogs at 27th, corners 4-6 m with odd scale
 - 302: Drake campus; only 25th & Carpenter still exists
 - 303: Forest corners fit (W 366) but Clark 13 m off at every scale - check Vol 3 scale first
@@ -139,12 +139,13 @@ Hidden (13):
 - 341: only Oakland&Franklin and Arlington&Franklin survive (Washington/Jefferson east of 6th and Bluff gone today) - 2 corners on one line. Chain off 340/328 later
 - 367: split page: left = Pennsylvania/Cherokee/E Washington by the river, right = separate inset (Pennsylvania/Riverview); needs two fits - tool does one per sheet
 - 368: river flats east of 6th: Neola/McKee/Parnell and E 7th gone today; only Pennsylvania Ave corners survive (one line)
+- 372: near-miss: 12th-13th-York-14th spacing on sheet does not match today (12th and 14th corners off 13-21 m when 13th/York fit) - same problem as 370; check street labels/OSM before retry
 
-Not tried yet (21): 371-391
+Not tried yet (18): 374-391
 
 ## Totals
 
-Done 160, questionable 35, hidden 75. A * after a done sheet means fitted but not yet published.
+Done 162, questionable 35, hidden 76. A * after a done sheet means fitted but not yet published.
 
 ## Street-name notes
 
