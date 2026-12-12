@@ -375,3 +375,10 @@ Hand clicks on street centers were the main error source, worst at streets cut b
 - It does not work when the page image itself is tilted a lot or the streets are diagonal (208, 61 gave nonsense). Check the scale it reports; if it is far from 331 (or 662 for 100-ft sheets), do not trust it.
 - Row pieces: use the street widths printed on the page (for example Euclid 80 ft, Tiffin 50 ft) to set how far each block edge sits from today's centerline, and take the page scale from the block itself.
 - Screenshots only work on a tab made with tabs_create in the same step sequence; tabs that Chrome has thrown away and reloaded often cannot be captured.
+
+### Auto grid of blocks (added Dec 12, 1 AM)
+gridPieces(n, 331.5) does the block splitting by itself: it refines the saved corners (refineFit), groups them into north-south and east-west streets, measures how much each gap between streets falls short of today's spacing at true scale (the deficit, printed as defU and defV), and cuts the page into one piece per block wherever a deficit is 2.5 m or more. Each block is centred between today's street lines; edge blocks borrow the deficit of the block next to them. Axes come from the stretch fit, so a small skew is allowed.
+- Used on 362 (12 blocks) and 35 (6 blocks); both looked right on the live map.
+- Tested against the hand-made columns on 370: full-page corners differ 3 to 4 m, inside the blocks about 1 to 2 m. The difference is the rotation, which the auto version takes from only a few street corners. Hand columns with a long-baseline rotation are better when there is time.
+- It needs every street between the saved corners to have a corner. If a deficit comes out huge (17 to 27 m on 57, 58, 62) there are streets in between that were never clicked. Add those corners first (find them with hlines/vlines and the OSM intersection list xq), then run it.
+- Do not use it on 100-ft sheets without changing the scale to about 663.
