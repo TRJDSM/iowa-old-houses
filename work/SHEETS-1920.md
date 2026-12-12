@@ -1,6 +1,6 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 8:08:09 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 8:13:21 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
@@ -111,9 +111,9 @@ Not tried yet (0): none
 
 ## Volume 3 (sheets 301-391)
 
-Done (53): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 320, 321, 324, 325, 326, 327, 328, 329, 330, 334, 336, 338, 339, 340, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 361, 362, 363, 369, 371, 373, 375, 377, 378, 379
+Done (54): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 320, 321, 324, 325, 326, 327, 328, 329, 330, 334, 336, 338, 339, 340, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 361, 362, 363, 369, 371, 373, 375, 377, 378, 379, 382
 
-Questionable (10):
+Questionable (15):
 - 317 (max 3 m, 3 corners): 3 corners within 3 m but tilt 2.8 deg vs ~0 next door; 2nd Av corner 73 m off
 - 323 (max 2.8 m, 5 corners): 1920 lower street (2 blocks W of 13th) matched to today 14th St; 13th label confirmed - re-placed after first fit wrongly used 16th-18th (overlapped 324)
 - 332 (max 0.5 m, 3 corners): 3 corners (21st/22nd & Washington, 21st & Franklin); MLK corners dropped since the 20th St diagonal was rebuilt
@@ -124,8 +124,13 @@ Questionable (10):
 - 365 (max 5.4 m, 5 corners): WEAK: Birdland Park area rebuilt - only New York Ave row + 6th&Sheridan survive; fit tilts 1.5 deg (neighbors ~0) - likely a few m off in the south half. Chain off 362/366 later
 - 366 (max 5.1 m, 4 corners): 4 corners (4th/2nd & New York, 2nd/1st & Sheridan) up to 5 m; west half below New York (Birdland area) has no surviving corners
 - 370 (max 5.6 m, 6 corners): fit tilts 1.5 deg with up to 5.6 m (neighbor 369 fits at 0.15 deg/1 m) - right-edge street read as E 14th; check label and chain to 369
+- 380 (max 4.9 m, 9 corners): 9 corners all 2-5 m (uniform ~4.5 m, possible small shift); corners only in top half, lower half extrapolated
+- 381 (max 5.5 m, 8 corners): 8 corners up to 5.5 m; 12th/13th & Thompson dropped (today those streets jog ~25 m at Thompson)
+- 383 (max 4.9 m, 7 corners): 7 of 10 corners up to 5 m; 42nd/43rd & Forest off 13-21 m (Forest jogs here today), tilt 0.8 deg - check against 382
+- 384 (max 5.1 m, 6 corners): 6 corners up to 5 m; 39th (left page edge) corners dropped - edge clicks imprecise; Drake/Beaver area
+- 385 (max 3.8 m, 8 corners): 8 corners up to 3.8 m but tilt 1 deg; University row east of 31st did not match (Drake campus rebuilt) - check against 384
 
-Hidden (16):
+Hidden (22):
 - 301: Drake campus edge; 26th gone; Clark jogs at 27th, corners 4-6 m with odd scale
 - 302: Drake campus; only 25th & Carpenter still exists
 - 303: Forest corners fit (W 366) but Clark 13 m off at every scale - check Vol 3 scale first
@@ -142,12 +147,18 @@ Hidden (16):
 - 372: near-miss: 12th-13th-York-14th spacing on sheet does not match today (12th and 14th corners off 13-21 m when 13th/York fit) - same problem as 370; check street labels/OSM before retry
 - 374: near-miss, same as 372: 13th/York fit at 3 m but 12th and 14th columns off 11-20 m outward (sheet looks squeezed east-west - needs a stretch-allowing fit, not just scale/rotate). Fix 370/372/374 together
 - 376: same 12th-13th-York-14th squeeze as 370/372/374 (only Garfield row usable, 9-14 m off). Fix whole group together later
+- 386: outlying industrial insets (Flint Brick, DM Brick & Tile, coal mines miles outside city) - several separate small maps, no street grid
+- 387: split page: Riverview Amusement Park / ballpark inset (left, Zoo Lake) + 7th-8th & New York strip (right) separated by heavy borders - needs split fit
+- 388: page of many small outlying insets (separate plants/properties) - no single street grid
+- 389: page of several small outlying insets - no single street grid
+- 390: split page: outlying insets + small grid panel on right - needs split fit
+- 391: single outlying industrial plant inset (no city streets to anchor)
 
-Not tried yet (12): 380-391
+Not tried yet (0): none
 
 ## Totals
 
-Done 166, questionable 35, hidden 78. A * after a done sheet means fitted but not yet published.
+Done 167, questionable 40, hidden 84. A * after a done sheet means fitted but not yet published.
 
 ## Street-name notes
 
