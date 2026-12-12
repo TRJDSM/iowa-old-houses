@@ -1,6 +1,6 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 7:42:41 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 7:45:20 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
@@ -111,7 +111,7 @@ Not tried yet (0): none
 
 ## Volume 3 (sheets 301-391)
 
-Done (38): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 320, 321, 324, 325, 326, 327, 328, 329, 330, 334, 336, 338, 339, 340, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354
+Done (42): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 320, 321, 324, 325, 326, 327, 328, 329, 330, 334, 336, 338, 339, 340, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358
 
 Questionable (5):
 - 317 (max 3 m, 3 corners): 3 corners within 3 m but tilt 2.8 deg vs ~0 next door; 2nd Av corner 73 m off
@@ -133,11 +133,11 @@ Hidden (11):
 - 335: no N-S streets inside; only MLK (old 20th diagonal) corners with Franklin/Jefferson/Washington/Mondamin - one line, and MLK was off 9-13 m on 332. Chain off 336/324/332 later
 - 341: only Oakland&Franklin and Arlington&Franklin survive (Washington/Jefferson east of 6th and Bluff gone today) - 2 corners on one line. Chain off 340/328 later
 
-Not tried yet (37): 355-391
+Not tried yet (33): 359-391
 
 ## Totals
 
-Done 151, questionable 30, hidden 73. A * after a done sheet means fitted but not yet published.
+Done 155, questionable 30, hidden 73. A * after a done sheet means fitted but not yet published.
 
 ## Street-name notes
 
