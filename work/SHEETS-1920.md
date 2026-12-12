@@ -1,26 +1,26 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 9:54:29 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 10:02:47 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
 Done (52): 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 40, 43, 44, 47, 50, 51, 52, 55, 56, 57, 62, 63, 64, 66, 67, 68, 73, 78, 79, 87, 88, 89, 90, 91, 93, 94, 95, 96
 
 Questionable (14):
-- 8 (max 0.9 m, 2 corners): 2 corners on Market (0.9 m); tilt 16 matches downtown 15.5
-- 34 (max 4.9 m, 6 corners): stretch fit: 6 corners within 4.9 m, tilt 14.5 deg (matches neighbors), skew 1.3 deg; 10th & Pleasant dropped (9 m)
+- 8 (max 0.9 m, 2 corners): 2 corners on Market (0.9 m); tilt 16 matches downtown 15.5 | visual check Dec 11: streets line up with today's map at zoom 17
+- 34 (max 4.9 m, 6 corners): stretch fit: 6 corners within 4.9 m, tilt 14.5 deg (matches neighbors), skew 1.3 deg; 10th & Pleasant dropped (9 m) | visual check Dec 11: streets line up with today's map at zoom 17
 - 35 (max 5 m, 4 corners): 1920 W 21st matched to MLK Pkwy (built on old 21st); corners 3.8-5 m
-- 39 (max 1.5 m, 3 corners): 3 corners all on Center (free scale 353)
+- 39 (max 1.5 m, 3 corners): 3 corners all on Center (free scale 353) | visual check Dec 11: streets line up with today's map at zoom 17
 - 42 (max 0.4 m, 3 corners): 3 corners all on Pleasant (0.4 m)
-- 58 (max 5.2 m, 4 corners): 4 corners 2-5 m; School is at the sheet edge
-- 59 (max 0.9 m, 3 corners): 3 corners all on School (within 1 m)
-- 61 (max 2.6 m, 9 corners): stretch fit: 9 corners (28th/29th/31st x University/Brattleboro/Cottage Grove) all within 2.6 m
+- 58 (max 5.2 m, 4 corners): 4 corners 2-5 m; School is at the sheet edge | visual check Dec 11: streets line up with today's map at zoom 17
+- 59 (max 0.9 m, 3 corners): 3 corners all on School (within 1 m) | visual check Dec 11: streets line up with today's map at zoom 17
+- 61 (max 2.6 m, 9 corners): stretch fit: 9 corners (28th/29th/31st x University/Brattleboro/Cottage Grove) all within 2.6 m | visual check Dec 11: streets line up with today's map at zoom 17
 - 65 (max 2 m, 4 corners): 4 corners all on University (within 2 m)
 - 69 (max 0.9 m, 3 corners): 3 corners all on University (within 1 m)
 - 72 (max 1.4 m, 2 corners): only 2 corners on School (1.4 m); tilt matches neighbors
-- 77 (max 0.3 m, 3 corners): 3 corners all on University (0.3 m); Ascension 60 m off (probably renamed); footprint overlaps Vol 3 sheet 314 by about 60% - check both against each other
-- 85 (max 0.8 m, 3 corners): 3 corners within 1 m (100 ft scale); 44th & University 19 m off
-- 92 (max 2.7 m, 3 corners): curvy Greenwood Park area: only 3 corners (42nd&Tonawanda, 42nd&John Lynde, Greenwood&Tonawanda), 42nd&Greenwood off 8 m
+- 77 (max 0.3 m, 3 corners): 3 corners all on University (0.3 m); Ascension 60 m off (probably renamed); footprint overlaps Vol 3 sheet 314 by about 60% - check both against each other | visual check Dec 11: streets line up with today's map at zoom 17
+- 85 (max 0.8 m, 3 corners): 3 corners within 1 m (100 ft scale); 44th & University 19 m off | visual check Dec 11: streets line up with today's map at zoom 17
+- 92 (max 2.7 m, 3 corners): curvy Greenwood Park area: only 3 corners (42nd&Tonawanda, 42nd&John Lynde, Greenwood&Tonawanda), 42nd&Greenwood off 8 m | visual check Dec 11: streets line up with today's map at zoom 17
 
 Hidden (30):
 - 1: Vol 1 south of Cherry: rail yards/industry, streets rebuilt (MLK Pkwy); few corners
@@ -62,19 +62,19 @@ Done (61): 151, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 166,
 
 Questionable (14):
 - 165 (max 3.4 m, 4 corners): E 22nd & Des Moines also within 1 m
-- 199 (max 3.9 m, 3 corners): 1920 SE 15th Ct = today SE 15th; 1920 Astor = today SE 15th Ct
-- 208 (max 5.9 m, 4 corners): rotated sheet (15 deg, matches its north arrow); 4 corners within 6 m but E9th&Des Moines (14 m) and E10th&Lyon (9 m) dropped - check
+- 199 (max 3.9 m, 3 corners): 1920 SE 15th Ct = today SE 15th; 1920 Astor = today SE 15th Ct | visual check Dec 11: streets line up with today's map at zoom 17
+- 208 (max 5.9 m, 4 corners): rotated sheet (15 deg, matches its north arrow); 4 corners within 6 m but E9th&Des Moines (14 m) and E10th&Lyon (9 m) dropped - check | visual check Dec 11: streets line up with today's map at zoom 17
 - 211 (max 0.1 m, 2 corners): only Walker corners exist today (0.4 m); tilt 14.7 matches 223/224
 - 216 (max 6.6 m, 3 corners): 2 crisp corners on E 19th 1-2 m apart; Hubbell/Lyon 6.6 m (fuzzy corner)
-- 217 (max 3.6 m, 4 corners): 1920 E 21st = today E 21st Ct; 1920 E 20th Ct = today E 21st
-- 218 (max 1.8 m, 4 corners): 1920 E 21st = today E 21st Ct
+- 217 (max 3.6 m, 4 corners): 1920 E 21st = today E 21st Ct; 1920 E 20th Ct = today E 21st | visual check Dec 11: streets line up with today's map at zoom 17
+- 218 (max 1.8 m, 4 corners): 1920 E 21st = today E 21st Ct | visual check Dec 11: streets line up with today's map at zoom 17
 - 224 (max 0.1 m, 2 corners): 2 corners on E 14th (0.1 m) + rotation matches 223; E 15th not in OSM
-- 225 (max 6 m, 3 corners): chained to 226 (same orientation, directly south); 3 corners Walker&E17th, Walker&McKinley(=E17th Ct), Buchanan&E17th within 6 m; Walker&Dixon off 12 m
+- 225 (max 6 m, 3 corners): chained to 226 (same orientation, directly south); 3 corners Walker&E17th, Walker&McKinley(=E17th Ct), Buchanan&E17th within 6 m; Walker&Dixon off 12 m | visual check Dec 11: streets line up with today's map at zoom 17
 - 226 (max 2.7 m, 2 corners): 2 corners on E 16th (2.7 m); rotation -74.7 agrees with 225 (-74.3) found independently
 - 233 (max 1.9 m, 3 corners): 3 corners along Cleveland; Easton corner 9 m off (Easton reworked)
 - 239 (max 1.5 m, 3 corners): 3 corners all on E 32nd (0.6-1.5 m); E 31st gone today
-- 244 (max 1.1 m, 3 corners): Granger/SE 5th 11.5 m off, dropped
-- 252 (max 1.3 m, 3 corners): 3 corners all on Lacona (within 1.3 m); Davis not in OSM there
+- 244 (max 1.1 m, 3 corners): Granger/SE 5th 11.5 m off, dropped | visual check Dec 11: streets line up with today's map at zoom 17
+- 252 (max 1.3 m, 3 corners): 3 corners all on Lacona (within 1.3 m); Davis not in OSM there | visual check Dec 11: streets line up with today's map at zoom 17
 
 Hidden (29):
 - 152: 1920 E 2nd to E 4th spacing 30 m shorter than today; cannot match both | backtrack: stretch fit only works at 18% larger scale than every other Vol 2 sheet (fake fit); neighbor chain keeps only E 2nd corners - E 3rd/E 4th off 7-17 m. Rejected
@@ -117,23 +117,23 @@ Questionable (20):
 - 317 (max 3 m, 3 corners): 3 corners within 3 m but tilt 2.8 deg vs ~0 next door; 2nd Av corner 73 m off
 - 323 (max 2.8 m, 5 corners): 1920 lower street (2 blocks W of 13th) matched to today 14th St; 13th label confirmed - re-placed after first fit wrongly used 16th-18th (overlapped 324)
 - 332 (max 0.5 m, 3 corners): 3 corners (21st/22nd & Washington, 21st & Franklin); MLK corners dropped since the 20th St diagonal was rebuilt
-- 333 (max 5.6 m, 3 corners): chained to 334 (shape/scale borrowed), slid into place on 3 MLK (old 20th diagonal) corners at Francis/Lincoln/Allison, all within 5.6 m
-- 335 (max 3.3 m, 2 corners): WEAK: chained to 336 (shape borrowed), placed on only 2 MLK corners (Franklin, Jefferson) within 3.3 m; MLK south of Jefferson was realigned so lower corners off 17-23 m
+- 333 (max 5.6 m, 3 corners): chained to 334 (shape/scale borrowed), slid into place on 3 MLK (old 20th diagonal) corners at Francis/Lincoln/Allison, all within 5.6 m | visual check Dec 11: streets line up with today's map at zoom 17
+- 335 (max 3.3 m, 2 corners): WEAK: chained to 336 (shape borrowed), placed on only 2 MLK corners (Franklin, Jefferson) within 3.3 m; MLK south of Jefferson was realigned so lower corners off 17-23 m | visual check Dec 11: streets line up with today's map at zoom 17
 - 337 (max 0.6 m, 3 corners): 3 corners (14th&Jefferson, 14th&Washington, 13th&Mondamin); 13th&Jefferson/Washington off 14-17 m because today those streets bend south at 13th
 - 342 (max 1.7 m, 6 corners): 1920 Bluff St = today 2nd Ave here; top inset (Franklin/Jefferson further NE by river) is drawn separately and will be offset
-- 360 (max 5.2 m, 7 corners): corners only on top half (Ovid + Tiffin rows); lower half extrapolated - check against 364/379
-- 364 (max 0.7 m, 4 corners): 4 corners only on left third (1st & Oxford x Corning/New York); east part (Cornell) mostly open land - check scale vs 360/379
-- 365 (max 5.4 m, 5 corners): WEAK: Birdland Park area rebuilt - only New York Ave row + 6th&Sheridan survive; fit tilts 1.5 deg (neighbors ~0) - likely a few m off in the south half. Chain off 362/366 later
+- 360 (max 5.2 m, 7 corners): corners only on top half (Ovid + Tiffin rows); lower half extrapolated - check against 364/379 | visual check Dec 11: streets line up with today's map at zoom 17
+- 364 (max 0.7 m, 4 corners): 4 corners only on left third (1st & Oxford x Corning/New York); east part (Cornell) mostly open land - check scale vs 360/379 | visual check Dec 11: streets line up with today's map at zoom 17
+- 365 (max 5.4 m, 5 corners): WEAK: Birdland Park area rebuilt - only New York Ave row + 6th&Sheridan survive; fit tilts 1.5 deg (neighbors ~0) - likely a few m off in the south half. Chain off 362/366 later | visual check Dec 11: streets line up with today's map at zoom 17
 - 366 (max 5.1 m, 4 corners): 4 corners (4th/2nd & New York, 2nd/1st & Sheridan) up to 5 m; west half below New York (Birdland area) has no surviving corners
-- 370 (max 2 m, 7 corners): affine (stretch) fit: H/W 1.104, skew 0.04 deg, 7 corners
-- 372 (max 3.3 m, 8 corners): affine (stretch) fit: H/W 1.06, skew 0.39 deg, 8 corners
-- 374 (max 3.9 m, 8 corners): affine (stretch) fit: H/W 1.075, skew 0.41 deg, 8 corners
-- 376 (max 4 m, 4 corners): chained to 374: shape/scale/angle borrowed from 374 (same columns, directly north); slid into place using 4 Garfield Ave corners (all within 4 m). Only one surviving row, so north-south position rests on 374
+- 370 (max 2 m, 7 corners): affine (stretch) fit: H/W 1.104, skew 0.04 deg, 7 corners | visual check Dec 11: streets line up with today's map at zoom 17
+- 372 (max 3.3 m, 8 corners): affine (stretch) fit: H/W 1.06, skew 0.39 deg, 8 corners | visual check Dec 11: streets line up with today's map at zoom 17
+- 374 (max 3.9 m, 8 corners): affine (stretch) fit: H/W 1.075, skew 0.41 deg, 8 corners | visual check Dec 11: streets line up with today's map at zoom 17
+- 376 (max 4 m, 4 corners): chained to 374: shape/scale/angle borrowed from 374 (same columns, directly north); slid into place using 4 Garfield Ave corners (all within 4 m). Only one surviving row, so north-south position rests on 374 | visual check Dec 11: streets line up with today's map at zoom 17
 - 380 (max 4.9 m, 9 corners): 9 corners all 2-5 m (uniform ~4.5 m, possible small shift); corners only in top half, lower half extrapolated
 - 381 (max 5.5 m, 8 corners): 8 corners up to 5.5 m; 12th/13th & Thompson dropped (today those streets jog ~25 m at Thompson)
-- 383 (max 4.9 m, 7 corners): 7 of 10 corners up to 5 m; 42nd/43rd & Forest off 13-21 m (Forest jogs here today), tilt 0.8 deg - check against 382
-- 384 (max 5.1 m, 6 corners): 6 corners up to 5 m; 39th (left page edge) corners dropped - edge clicks imprecise; Drake/Beaver area
-- 385 (max 3.8 m, 8 corners): 8 corners up to 3.8 m but tilt 1 deg; University row east of 31st did not match (Drake campus rebuilt) - check against 384
+- 383 (max 4.9 m, 7 corners): 7 of 10 corners up to 5 m; 42nd/43rd & Forest off 13-21 m (Forest jogs here today), tilt 0.8 deg - check against 382 | visual check Dec 11: streets line up with today's map at zoom 17
+- 384 (max 5.1 m, 6 corners): 6 corners up to 5 m; 39th (left page edge) corners dropped - edge clicks imprecise; Drake/Beaver area | visual check Dec 11: streets line up with today's map at zoom 17
+- 385 (max 3.8 m, 8 corners): 8 corners up to 3.8 m but tilt 1 deg; University row east of 31st did not match (Drake campus rebuilt) - check against 384 | visual check Dec 11: streets line up with today's map at zoom 17
 
 Hidden (17):
 - 301: Drake campus edge; 26th gone; Clark jogs at 27th, corners 4-6 m with odd scale
