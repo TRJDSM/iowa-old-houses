@@ -382,3 +382,9 @@ gridPieces(n, 331.5) does the block splitting by itself: it refines the saved co
 - Tested against the hand-made columns on 370: full-page corners differ 3 to 4 m, inside the blocks about 1 to 2 m. The difference is the rotation, which the auto version takes from only a few street corners. Hand columns with a long-baseline rotation are better when there is time.
 - It needs every street between the saved corners to have a corner. If a deficit comes out huge (17 to 27 m on 57, 58, 62) there are streets in between that were never clicked. Add those corners first (find them with hlines/vlines and the OSM intersection list xq), then run it.
 - Do not use it on 100-ft sheets without changing the scale to about 663.
+
+### Blank part of a page hiding the next page's houses (Tyler found this on 376, Dec 12)
+The automatic trimming splits two overlapping pages halfway between their centres. If one page is blank where the other has houses (376 is blank south of Fillmore), the blank paper wins and hides them.
+- Fix: give that page's pieces their own cut-out shape k that stops at the real edge of its content (for 376, a slanted line down the middle of Fillmore) and set nb:1 on each piece. nb means: do not trim this piece against neighbours and do not trim neighbours against it. Pieces are drawn after whole sheets, so the piece sits on top where it has content and the neighbour shows everywhere else.
+- voro() and buildPub() were patched for nb. After the change 223 and 224 show their houses up to Fillmore.
+- Worth looking for the same thing wherever a page has a large blank area next to a page edge (river flats, rail yards, page corners).
