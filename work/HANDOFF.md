@@ -330,3 +330,38 @@ Next: 203, 236, 239, 242-254 (south side, need landmarks), then Vol 1 / Vol 3.
 - Some questionable 1884/1901 sheets were left off and never made it onto any list, so we do not know exactly what is missing.
 - For each year, flag sheets that are missing, questionable or look off, and build a tracker like work/SHEETS-1920.md (done / questionable / hidden, split by volume).
 - Do this only after 1920 is done, including the backtrack of 1920 questionable and hidden sheets.
+
+
+## 1920 placement methods (written Dec 12, after the accuracy pass)
+
+Tyler asked that these be remembered. Read this before touching the 1920 sheets again.
+
+### Running the work page
+- The work tab gets thrown away by Chrome within a minute when it is in the background. Do every step as ONE batch: navigate to work/blank.html, run the boot line, wait 10 s, then the work. Everything that matters is saved in localStorage (STAT1920, POST20, SP370 etc.), so nothing is lost.
+- Publish: saveAll(), put CPTXT in textarea #cpta, select, cmd+c; in the GitHub editor paste into a scratch textarea, check prefix and length, then replace through document.querySelector('.cm-content').cmTile.view. Wait until .cm-content exists (can take 10 s).
+- GitHub Pages takes 1 to 2 minutes to show a commit. Check SHEETS20_.length on the live page before judging a change.
+
+### Checks that found real errors
+1. Leave-one-out re-test of every placed sheet from its saved corner points (FT, pts4, applyFit in POST20). Found 17 sheets that needed a stretch fit and 2 plain refits.
+2. Eye check on the live map at zoom 18 with markers hidden (helpers saved in localStorage LMH: go, g2, pv, mark). Compare the printed 1920 street name with today's label. Catches about 4 m and up. Found 216 (rotated), 335 (9 m south), 342 (inset).
+3. Seam check: streets and alleys must run straight into the next sheet. This is how 335 was proven wrong.
+
+### Lessons
+- Never pin a sheet on a junction with a rebuilt road (MLK, I-235, widened University Ave). The junction node sits 6 to 24 m off the old street line. Use the street's line a block away, or the seam with the next sheet.
+- A street at the page edge is cut by the border; its centerline is at or off the edge, not in the middle of the visible strip.
+- A stretch in one direction is not always real. On 320 it came from clicking University Ave in the wrong place. Measure the street's two lines first.
+- Streets can jog between sheets for real (Francis, Lincoln, Allison at 333/334). Check today's map before calling it an error.
+- Insets: cut the inset out as its own piece and move it (342). STAT[n].pieces = [{a, k, cs}] where k is the clip polygon in page fractions.
+
+### Half-width streets (the big find)
+On many pages the streets running one direction are drawn at about half their real width, while blocks are true scale. One image cannot fit; buildings near the street end up 3 to 5 m off.
+- How to see it: getPix(n), then vlines(P,0,1,v0,v1,0.4) and hlines(P,0,1,u0,u1,0.4) list the strong straight lines in the scan. A street shows as two lines. Width in metres = gap x 331.5 (across) or x 393 (down). If a street labeled 60 ft is 9 m wide, it is half-width.
+- Proof on 370: E 13th labeled 60 ft, drawn 8.8 m. Block widths times 331.5 m match today's street spacing minus the real street widths within 0.5 m.
+- Fix when north-south streets are narrow: colPieces(n, spec). Cut down the middle of each street, place each block column at true scale so its block edges land on (street centerline plus or minus half the labeled width). Specs saved as SP370, SP372, SP374, SP376.
+- Fix when east-west streets are narrow: rowPieces(n, H0, rows). Same idea in rows; east-west position stays from the sheet's fit. Used on 359, 360, 329, 330.
+- Scale: about 331.5 m per page width for the 50-ft sheets; page height 389 to 394 m. Street widths seen: E 12th 50 ft north of Washington and 80 ft south, E 13th 60, York 50 north of Washington and 60 south, E 14th 70 to 80.
+- voro() was patched so pieces of one sheet do not trim each other and neighbours are trimmed from the whole sheet's centre (flag cs:1). Without that, splitting a sheet cut 25 m off its neighbour.
+- After publishing, look at the live map: lot lines on both sides of the street should be the labeled width apart with today's street centered in the blank strip.
+
+### Still to do with this method
+Pages that fitted 3 to 8 percent large or stretched: 354, 361, 34, 61, 39, 58, 59, 62, 35, 57, 73, 40, 208, 353, 362. Check each with vlines/hlines first; some may just be click errors like 320.
