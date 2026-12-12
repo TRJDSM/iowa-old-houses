@@ -1,6 +1,6 @@
 # 1920 Sanborn sheet tracker
 
-Updated 12/11/2026, 7:51:13 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
+Updated 12/11/2026, 7:53:41 PM. Lists are split by volume. Done = 3+ corners within 6 m, spread across the sheet. Questionable = live on the map but needs a second look. Hidden = not on the map.
 
 ## Volume 1 (sheets 1-96, downtown/near west/north)
 
@@ -111,9 +111,9 @@ Not tried yet (0): none
 
 ## Volume 3 (sheets 301-391)
 
-Done (46): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 320, 321, 324, 325, 326, 327, 328, 329, 330, 334, 336, 338, 339, 340, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 361, 362, 363
+Done (47): 306, 307, 308, 310, 311, 312, 313, 314, 315, 316, 318, 319, 320, 321, 324, 325, 326, 327, 328, 329, 330, 334, 336, 338, 339, 340, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 361, 362, 363, 369
 
-Questionable (9):
+Questionable (10):
 - 317 (max 3 m, 3 corners): 3 corners within 3 m but tilt 2.8 deg vs ~0 next door; 2nd Av corner 73 m off
 - 323 (max 2.8 m, 5 corners): 1920 lower street (2 blocks W of 13th) matched to today 14th St; 13th label confirmed - re-placed after first fit wrongly used 16th-18th (overlapped 324)
 - 332 (max 0.5 m, 3 corners): 3 corners (21st/22nd & Washington, 21st & Franklin); MLK corners dropped since the 20th St diagonal was rebuilt
@@ -123,8 +123,9 @@ Questionable (9):
 - 364 (max 0.7 m, 4 corners): 4 corners only on left third (1st & Oxford x Corning/New York); east part (Cornell) mostly open land - check scale vs 360/379
 - 365 (max 5.4 m, 5 corners): WEAK: Birdland Park area rebuilt - only New York Ave row + 6th&Sheridan survive; fit tilts 1.5 deg (neighbors ~0) - likely a few m off in the south half. Chain off 362/366 later
 - 366 (max 5.1 m, 4 corners): 4 corners (4th/2nd & New York, 2nd/1st & Sheridan) up to 5 m; west half below New York (Birdland area) has no surviving corners
+- 370 (max 5.6 m, 6 corners): fit tilts 1.5 deg with up to 5.6 m (neighbor 369 fits at 0.15 deg/1 m) - right-edge street read as E 14th; check label and chain to 369
 
-Hidden (11):
+Hidden (13):
 - 301: Drake campus edge; 26th gone; Clark jogs at 27th, corners 4-6 m with odd scale
 - 302: Drake campus; only 25th & Carpenter still exists
 - 303: Forest corners fit (W 366) but Clark 13 m off at every scale - check Vol 3 scale first
@@ -136,12 +137,14 @@ Hidden (11):
 - 333: only MLK (old 20th diagonal) corners with Francis/Lincoln/Allison survive - all on one line; east-edge street gone today. Candidate for chaining off neighbors
 - 335: no N-S streets inside; only MLK (old 20th diagonal) corners with Franklin/Jefferson/Washington/Mondamin - one line, and MLK was off 9-13 m on 332. Chain off 336/324/332 later
 - 341: only Oakland&Franklin and Arlington&Franklin survive (Washington/Jefferson east of 6th and Bluff gone today) - 2 corners on one line. Chain off 340/328 later
+- 367: split page: left = Pennsylvania/Cherokee/E Washington by the river, right = separate inset (Pennsylvania/Riverview); needs two fits - tool does one per sheet
+- 368: river flats east of 6th: Neola/McKee/Parnell and E 7th gone today; only Pennsylvania Ave corners survive (one line)
 
-Not tried yet (25): 367-391
+Not tried yet (21): 371-391
 
 ## Totals
 
-Done 159, questionable 34, hidden 73. A * after a done sheet means fitted but not yet published.
+Done 160, questionable 35, hidden 75. A * after a done sheet means fitted but not yet published.
 
 ## Street-name notes
 
