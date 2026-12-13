@@ -347,3 +347,20 @@ Next up: 5, 6, 7 (same rail-yard method as 1-4), 237/238 fairgrounds (100 ft), t
 ### Status (Dec 12, late night)
 
 271 of 291 shown. Still hidden (20): 76; 180, 190, 191, 201, 202, 241, 249, 250, 251, 253, 254; 367, 368, 386-391 (mostly outlying insets, rail/stock yards, river flats south of the Raccoon).
+
+
+## Hidden sheets brought back (Dec 12, after 10 pm)
+
+| Sheet | Area | Conf | Notes |
+|---|---|---|---|
+| 241 | Clay / Livingston, SW 2nd-SE 1st | C | 5 corners within 8 m, grid turned 17 deg; shows the new 1914 Raccoon channel; Jackson Av inset cut off |
+| 249 | Hillside-Olinda, SW 1st-Indianola | B | 5 corners within 4.3 m (Fulton jogs at Union; the old note mixed up its two halves) |
+| 250 | Hillside-Fulton at Indianola Rd | C | top panel chained to 249, slid 20 m so Indianola meets Hartford/E Fulton; bottom panel cut off |
+| 251 | Hartford, SE 5th-8th | C | Hartford still exists; 3 corners within 5 m |
+| 191 | E Raccoon / Dean / Allen | C | Allen x SE 2nd, turned like 187/188; E Raccoon within 3 m; Shaw inset cut off |
+| 190 | E Vine-E Raccoon, SE 8th-10th | B | Raccoon corners within 0.5 m; Elm and Market check within 2 and 8 m |
+| 180 | Walnut-Dean (almost blank) | C | rows on today's lines, centred between 179 and 181 |
+| 201 | Scott-Maury at SE 18th (packing plant) | C | SE 18th at Scott and Maury; east-west may be off up to 40 m |
+| 202 | stock yards | C | Maury x SE 21st only |
+
+280 of 291 shown. Still hidden (11): 76 (too few corners, earlier fit 32 m off), 253, 254, 367, 368, 386-391 (pages of separate small outlying maps; each small map needs its own placement).
