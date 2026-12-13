@@ -83,3 +83,14 @@ These are the checks run across every page of the 1920 Sanborn set, and what fix
 
 - Code: `lmap2One`/`runLmap2` (lines per edge band, LMAP2), `seam2`, `seamAll`.
 - Compares printed lines along the shared edge of two neighbouring pages. On 1920 the worst flags all looked fine on the map: it gives false alarms. Use only to pick places to look.
+
+
+## Hidden-page tricks added Dec 12 (evening)
+
+- **100 ft to the inch pages** (outlying sheets): check the scale note in the header. Fit them at double width (663 m instead of 331.5 m). In the work page: WOV[n]=663 before cpvSim(n) (patch is in POST20).
+- **Sideways pages**: no special handling, the similarity fit finds the ~90 deg turn by itself. Read street centres from a zoomed IIIF crop (pct:x,y,w,h) - misreading a street by 7 px on the 700 px view gave 6 m errors.
+- **Only one street left today**: fit1(n, uv, ll, rot, scale) fits with a fixed turn (copied from the neighbour sheets) and fixed or free scale, so one or two corners are enough.
+- **1920 spacing differs from today along one street**: split the page into pieces (STAT[n].pieces, each {a, k crop polygon in page units, nb:1}) and fit each piece to its own streets.
+- **Boxed insets on a page**: cut them off with a crop polygon on a single piece so they don't sit on the wrong ground.
+- **Blank lower half** (e.g. sheet 1): crop it off so the next sheet shows.
+- Pages whose streets were renamed and rebuilt (riverfront 205/206) stay hidden.
