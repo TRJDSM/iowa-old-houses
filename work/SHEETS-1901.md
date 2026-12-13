@@ -103,3 +103,13 @@ Worst = biggest corner error the audit measured, in feet.
 3. Lot-line slide pass (refuse 6 m or more; 1-6 m only if fewer lines AND fewer houses fall in the streets of today).
 4. Place 218, 233, 234, 235.
 5. Final count with a confidence rating per sheet, like SHEETS-1920.md.
+
+
+## Dec 13 (late) progress
+
+- **235 placed** (Polk County Poor Farm & Hospital for the Insane, NE 14th / NE 60th). Aligned to the 1920 sheet 389 buildings (hospital main block and the small pink building agree within ~4 m). The 1901 Poor Farm Road is drawn ~11 m east of the 1920 road, so the road edge is the weak spot. Crop drops the coal-mine insets on the left. Confidence: medium.
+- **218 placed** (State Fairgrounds east half, *100 ft to the inch*, fit at 663 m wide). Exposition Building cross and Agricultural Hall match the 1920 Exposition Building and Poultry Building within ~5 m. Confidence: medium-high.
+- **217 re-fit**: it is also a 100 ft-to-the-inch page but had been placed at the 50 ft size (everything half size). Re-fit at 663 m on E 30th, E Grand, Capitol, Des Moines St and E Walnut; the main gate wedge lands on E Grand and the cattle ring now joins 218 cleanly. Only neighbour touched is 216 (same overlap strip as before). Before = half-size, so this is strictly better.
+- **New audit item**: check every placed 1901 page header for "Scale 100 feet to an inch". Any such page fit at 331 m is half-size. (Same trick as the 1920 map: WOV 663.)
+- Still missing: 233 (brick and coal insets, no streets) and 234 (Youngstown, Carbondale, Rising Sun villages and coal mines). Each is a page of separate miles-out insets; needs per-inset pieces.
+- 0019/0020 seam: still unresolved, left as is (no move passed every check).
