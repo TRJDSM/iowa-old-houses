@@ -289,3 +289,38 @@ Also shown this afternoon (were hidden): 309, 215, 174 (B); 33, 49, 53, 75, 86, 
 
 - 204 was live one block (170 m) too far east. Refit Dec 11 with 6 corners within 4.5 m.
 - 199 refit with corners on two streets.
+
+
+## Hidden sheets brought back (Dec 12, late evening)
+
+Method: street corners read off the scan, fitted to today's intersections (similarity fit; 100 ft pages fitted at double width), checked by eye on the live map. Confidence: B = corners within about 3 m and lot lines agree by eye; C = approximate (streets rebuilt, gone, or 5-10 m off in places).
+
+| Sheet | Area | Conf | Notes |
+|---|---|---|---|
+| 48 | First Methodist / Iowa Methodist Hospital | B | |
+| 46 | Park-Woodland, 12th Pl-15th | B | old W 14th/15th numbering |
+| 45, 41, 38, 70 | west of downtown | B | corners 1-3 m |
+| 74 | | C | corners up to 6 m |
+| 302 | Drake | C | N-S by lot lines, E-W about 5 m |
+| 341 | Franklin / Arlington | B | lot-slid, eye-checked |
+| 222 | E 11th-12th, Fremont-Walker | B | grid turned 15 deg, corners within 2.4 m |
+| 229 | E 14th-16th, Royer-Guthrie (100 ft) | B | corners within 2.6 m, lot lines match |
+| 230 | E 14th, Nelson-Washington (100 ft) | C | 3 pieces along E 14th (1920 spacing differs from today) |
+| 234 | Searle-E 24th, Easton-University (100 ft) | B | corners within 3.2 m |
+| 235 | Maple-Des Moines, E 26th-29th (sideways 100 ft) | C | 9 of 11 corners within 3 m; University side about 10 m off |
+| 236 | Maple-Des Moines, E 22nd-25th (sideways 100 ft) | B | 12 corners within 2.6 m |
+| 240 | E 18th at E Court (industrial) | C | true scale from one corner, turned to match 177/178; 4 boxed insets cut off |
+| 1, 2, 3, 4 | rail yards south of downtown (Tuttle, Murphy, Morgan, SW 5th-11th) | C | within 1-7 m on the streets that survive; sheet 1 blank lower half cut off |
+
+Also fixed: sheet 34 stretched 6.4% N-S (Pleasant St now meets), sheet 49 split at Pleasant.
+
+Tried and left hidden: 205 (riverfront, streets renamed/rebuilt, fit 15-35 m off).
+
+### Status by volume (Dec 12, 7:40 pm)
+
+- Vol 1: 82 shown, 14 hidden (5, 6, 7, 19, 20, 54, 60, 71, 76, 80-84)
+- Vol 2: 87 shown, 17 hidden (180, 190, 191, 201, 202, 205, 206, 219, 227, 237, 238, 241, 249, 250, 251, 253, 254)
+- Vol 3: 83 shown, 8 hidden (367, 368, 386-391; mostly outlying insets)
+- Total: 252 of 291 shown.
+
+Next up: 5, 6, 7 (same rail-yard method as 1-4), 237/238 fairgrounds (100 ft), then inset pages placed one inset at a time.
