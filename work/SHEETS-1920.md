@@ -364,3 +364,40 @@ Next up: 5, 6, 7 (same rail-yard method as 1-4), 237/238 fairgrounds (100 ft), t
 | 202 | stock yards | C | Maury x SE 21st only |
 
 280 of 291 shown. Still hidden (11): 76 (too few corners, earlier fit 32 m off), 253, 254, 367, 368, 386-391 (pages of separate small outlying maps; each small map needs its own placement).
+
+
+## Overnight Dec 12-13
+
+**Status: 284 of 291 sheets shown.** Vol 1: 96 of 96. Vol 2: 102 of 104. Vol 3: 86 of 91.
+
+Confidence of shown sheets: 222 good (A/B, never flagged), 23 B, 39 C (C = usable but may be off 5-10 m in spots).
+
+### Brought back tonight
+
+| Sheet | Where | How | Conf |
+|---|---|---|---|
+| 76 | W 10th-W 13th, Crocker to Laurel (Sherman Hill east, under I-235) | 1920 W 12th and W 10th at School and Crocker matched to sheet 78 and today's 10th/12th; free scale, 1 m fit; top meets 75, left meets 74. Note: 1920 W 12th and W 11th were 1901's 11th and Oak (numbering shifted) | B |
+| 367 | Cherokee / Pennsylvania / E Washington by the river, plus Riverview strip | split page, two pieces. Left from Saylor Rd x Cherokee, Penn bend, E Washington x Penn (3-6 m); strip from Pennsylvania x Riverview at true scale | C |
+| 368 | Riverview to E University along Pennsylvania (river flats) | Pennsylvania x Riverview and x Neola at true scale; E University lands within 2 m | B |
+| 387 | Riverview Amusement Park + 7th-8th, Corning to New York | 7th x Corning and 7th x New York, free scale matched true width; park part is the same frame (Zoo Lake = today's Riverview Lake). Ballpark inset in top corner left out | C |
+
+### Black scan edges trimmed
+
+Vol 1 scans have a thin dark border (about 2% of the page). On 30 sheets the crop reached into it, so a dark sliver could show at the edge. Crops now stop at the paper edge (only where the overrun was 0.6-3%, so real map is never cut): 8, 11, 12, 13, 21, 23, 25, 26, 27, 36, 40, 42, 43, 44, 62, 69, 72, 73, 85, 87, 88, 89, 92, 93, 95, 96, 308, 310, 318, 320. This runs automatically now on every publish (clampPB in POST20).
+
+### Lot-line slides published tonight
+
+45 (2.3 m), 70 (1.1 m), 190 (2.4 m), 222 (2.5 m), 229 (4.2 m), 236 (2.5 m).
+
+### Still hidden (7) - all outlying insets with no street grid
+
+| Sheet | What's on it | Why not placed |
+|---|---|---|
+| 253 | Capitol Clay Co, CGW roundhouse, Des Moines Concrete Brick, greenhouses, Gray Place strip | each inset is miles out with only 'located X miles SW of P.O.'; no surviving streets to pin |
+| 254 | schools, tire company insets | same |
+| 386 | Flint Brick, DM Brick and Tile, coal mines | same |
+| 388, 389 | many small outlying plants | same |
+| 390 | Cement / Portland / Park Av company town, 4 mi SW | streets gone; Park Ave alone isn't enough |
+| 391 | Hawkeye Portland Cement plant, 4 mi SW | no streets |
+
+These could be placed later by matching buildings in the 1930s aerial, one inset at a time.
