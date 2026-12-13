@@ -124,3 +124,25 @@ Worst = biggest corner error the audit measured, in feet.
 - **0160b:** lot lines say +2 m N, seams with 0187 and 0188 say south. Conflicting, left as is.
 - **0060w/0045 (University Ave x 22nd):** both sheets sit on the modern lot lines on their own sides; the 3.1 m seam reading comes from margin junk (LOC stamp in 0060 margin). No move.
 - **233 and 234:** separate miles-out insets (brick yards, coal mines, Youngstown/Carbondale/Rising Sun villages) with only "located X miles" notes and no surviving streets. Same call as the 1920 map: left off rather than guessed. Status: 182 of 184 images placed (missing 233, 234).
+
+
+## FINAL STATUS 1901 (Dec 13, afternoon)
+
+**Placed: 182 of 184 page images (227 map pieces).** Not placed: 233 and 234 (miles-out brick/coal insets and the Youngstown, Carbondale, Rising Sun villages; only "located X miles" notes, no surviving streets; the 1920 map left the same insets off on its page 389).
+
+### Confidence
+
+| Rating | Sheets | Meaning |
+|---|---|---|
+| Good | every placed sheet not listed below (~150) | sits on today's lot lines and its neighbours; no flags |
+| Medium (1-5 m possible) | 0002, 0019, 0020, 0022, 0033, 0042, 0044, 0045, 0047, 0048, 0053, 0055, 0057a/b, 0058a/b, 0059b, 0060w/e, 0062n, 0064n/s, 0070b, 0071b, 0075, 0082, 0086, 0091, 0092, 0159, 0160b, 0186, 0187, 0188, 0192, 0193, 0194, 0196, 0197a, 0202, 0203, 0214, 0215, 0217, 0218, 0224, 0225, 0230b, 0240 | seam scan or corner audit shows a few metres somewhere, or the fit rests on a building/one street; eye checks look right |
+| Approximate (area rebuilt, few or no streets left) | 0001, 0003, 0004, 0015, 0018, 0023, 0030, 0035, 0036, 0058c, 0085, 0164, 0167, 0168, 0170a, 0177a, 0213a, 0228, 0235 | placed by the streets/buildings that remain; can be off more where the old street grid is gone |
+
+### Checks done today
+- 0071b ("needs manual look" in the audit): eye check at z19 with lot lines on 6th/5th/4th between Forest and Indiana; lot lines agree within ~1 m and the 71a/71b seam is continuous. No change.
+- 0224 ("20-60 ft" audit flag, South DM): compared to the 1920 map; streets line up (S 6th = Granger, S Madison = SW 1st), one building ~5 m off, likely rebuilt. No change.
+- Outer-edge band trim for 42 more sheets was tested on the live map: no visible difference (the map already hides those thin edges), so not published. Only 0194 needed it.
+
+### Left as is on purpose (never-worse rule)
+- 0019/0020 seam (about 2 m): no move improves it without breaking 0020/0022.
+- 0159, 0160b: lot-line fit and neighbours disagree on direction.
