@@ -113,3 +113,14 @@ Worst = biggest corner error the audit measured, in feet.
 - **New audit item**: check every placed 1901 page header for "Scale 100 feet to an inch". Any such page fit at 331 m is half-size. (Same trick as the 1920 map: WOV 663.)
 - Still missing: 233 (brick and coal insets, no streets) and 234 (Youngstown, Carbondale, Rising Sun villages and coal mines). Each is a page of separate miles-out insets; needs per-inset pieces.
 - 0019/0020 seam: still unresolved, left as is (no move passed every check).
+
+
+## Dec 13 (later)
+
+- **0194 black band trimmed** (right edge, k u<=0.955). Only basemap and blank margin were under it; checked at z17 and z19 before/after, nothing else moved. Published.
+- **Safe-trim rule learned:** a black border can be trimmed without a seam check only when nothing but basemap lies under it (an outer edge of the coverage). Test: sample the band midline, map to lat/lon, and check no other sheet (with its crop) covers any sample.
+- **Edge-band scan (all 227 entries, 300 px images, band = columns/rows darker than 75% of paper):** 45 sheets have at least one dark edge on the outside of the coverage. Most are 1-1.7% (thin scan border); bigger ones: 0229p3 B 4.5%, 0213c B 3.9%, 0213d B 2.9%, 0238d R 2.7%, 0170b B 2.4%, 0221a T 2.2%. Spot check of 0213c/d: the bottom strip is page margin with the scale bar, not black scan. Not trimmed yet: each one wants a quick eye check first. Plan is saved in the work page storage (BANDPLAN).
+- **0159 lot-line refit tested and rejected:** whole-sheet score 0.33 -> 0.39, seams mixed, and at z21 the Capitol Ave frontage looked ~1 m worse after. Left as is.
+- **0160b:** lot lines say +2 m N, seams with 0187 and 0188 say south. Conflicting, left as is.
+- **0060w/0045 (University Ave x 22nd):** both sheets sit on the modern lot lines on their own sides; the 3.1 m seam reading comes from margin junk (LOC stamp in 0060 margin). No move.
+- **233 and 234:** separate miles-out insets (brick yards, coal mines, Youngstown/Carbondale/Rising Sun villages) with only "located X miles" notes and no surviving streets. Same call as the 1920 map: left off rather than guessed. Status: 182 of 184 images placed (missing 233, 234).
