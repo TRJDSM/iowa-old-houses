@@ -324,3 +324,26 @@ Tried and left hidden: 205 (riverfront, streets renamed/rebuilt, fit 15-35 m off
 - Total: 252 of 291 shown.
 
 Next up: 5, 6, 7 (same rail-yard method as 1-4), 237/238 fairgrounds (100 ft), then inset pages placed one inset at a time.
+
+
+## More hidden sheets brought back (Dec 12, night)
+
+| Sheet | Area | Conf | Notes |
+|---|---|---|---|
+| 5, 6, 7 | rail yards, Vine-Tuttle, SW 12th-SW 3rd | C | Tuttle/Elm corners within 1-9 m; Market and Vine west of SW 5th rebuilt |
+| 237 | State Fairgrounds west (100 ft) | B | E 30th x Grand/Walnut/Logan within 1.4 m; Machinery Bldg on Varied Industries, grandstand on grandstand |
+| 238 | State Fairgrounds east (100 ft) | C | chained to 237 by the stock pavilion and cattle barn; swine pavilion inset cut off |
+| 19 | Mulberry-Cherry, 13th-12th | B | 3 corners within 2.6 m |
+| 20 | two panels on Grand | B | top: Grand at Terrace Rd (lot lines match); bottom: Grand at W 18th (Ford Motor Co on 1800 Grand, Homestead Bldg) |
+| 54 | Center St by the river (sideways) | C | Center x 2nd/3rd; river bank by eye |
+| 60 | Olive / Cottage Grove, W 22nd-23rd | C | slid 11 m north onto Olive lot lines |
+| 71 | Goods Park, W 18th-15th | C | University x 18th/17th; edges agree with 69/70/72/73 |
+| 80-84 | School to University, W 7th-river | C | 80 from 3rd x School (top edge equal to 79); 81-84 chained; University lands within 6-7 m; 1920 W 2nd/W 4th north of Center are gone |
+| 219, 227 | east bank, Hays / Fremont | C | 219 chained to 220; 227 from E University x E 6th (1920 E 6th is today's E 6th, not E 7th as noted before) |
+| 206 | Lyon / Des Moines St, E 4th-6th | B | 4 corners within 0.9 m, grid turned 15 deg |
+| 205 | riverfront, E 1st-E 4th | C | chained to 206, slid 24 m to meet E 1st/E 2nd at Des Moines St |
+| 4 | | | boxed inset cut off |
+
+### Status (Dec 12, late night)
+
+271 of 291 shown. Still hidden (20): 76; 180, 190, 191, 201, 202, 241, 249, 250, 251, 253, 254; 367, 368, 386-391 (mostly outlying insets, rail/stock yards, river flats south of the Raccoon).
