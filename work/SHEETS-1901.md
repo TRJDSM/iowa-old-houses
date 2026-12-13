@@ -1,0 +1,105 @@
+# 1901 Sanborn - sheet tracker
+
+Started Dec 13, 2026 (overnight scan). Same process as the 1920 tracker.
+
+## Status
+
+**180 of 184 pages on the map.** Vol 1: 94 of 94. Vol 2: 86 of 90 (sheets 151-240).
+
+Not on the map: **218, 233, 234, 235** (vol 2). Next step: look at each and place it like the 1920 hidden sheets (neighbors, surviving corners, 1930s aerial for outlying ones).
+
+## What changed tonight
+
+Nothing. The Sherman Hill crop changes from just after midnight Dec 13 were rolled back at about 3:45 am. Cutting the black scan border moved the sheet 19/20 seam into the overlap and exposed a 2-3 m mismatch (alleys and lot lines jump at the seam, user screenshots). The 1901 sheet list is byte-for-byte what it was before (checked against commit 7ead739d).
+
+## Confirmed problems
+
+- **0019 / 0020** (19th-20th, Center to Pleasant): sheets disagree by about 2.1 m E and 1.8 m S (seam check), as the user saw. The black band at the bottom of 0019 is still showing (it hides the mismatch). Fix: line 0020 up with 0019, re-check every seam of 0020 and its lot-line score, THEN trim the black band. Never trim first.
+- Black scan borders exist on many vol 1 sheets (Sherman Hill sample: 29 sheets). Each trim moves a seam, so each one needs a seam check first.
+
+## Seam scan (work/seam.js, every overlapping pair)
+
+Pairs: 524. Measurable: 489. Clear enough to trust (score 0.3+): 29. Of those, 5 line up within 2 m. Most 1901 overlaps are thin margins or blank paper, so the scan cannot judge them; they need an eye check.
+
+### Seams off by 2-5.5 m (strongest evidence first)
+
+| Sheets (part) | Offset | Score now → best |
+|---|---|---|
+| 0060(w) / 0045 | 3.1 m (E -2.5, N -1.9) | -2 → 0.629 |
+| 0075 / 0082 | 3 m (E 0, N 3) | 0.088 → 0.395 |
+| 0057(a) / 0058(a) | 2.4 m (E -2, N 1.2) | 0.205 → 0.39 |
+| 0059(b) / 0060(e) | 2.3 m (E -1.5, N 1.8) | 0.154 → 0.378 |
+| 0057(b) / 0058(b) | 2 m (E -0.8, N 1.8) | 0.244 → 0.364 |
+| 0202 / 0203 | 2.5 m (E -2.4, N 0.6) | 0.143 → 0.355 |
+| 0187 / 0160(b) | 3.9 m (E -3.6, N -1.5) | -0.038 → 0.355 |
+| 0062(n) / 0064(s) | 4.9 m (E 4.9, N 0) | 0.015 → 0.354 |
+| 0062(n) / 0064(n) | 3.6 m (E -3, N -2) | -0.059 → 0.351 |
+| 0159 / 0188 | 5.1 m (E 4.8, N 1.8) | -0.021 → 0.35 |
+| 0091 / 0092 | 3.7 m (E -1.8, N 3.2) | 0.132 → 0.331 |
+| 0214 / 0215 | 3.8 m (E 3, N -2.4) | 0.135 → 0.32 |
+| 0044 / 0058(a) | 2 m (E -0.7, N 1.8) | -2 → 0.308 |
+| 0019 / 0022 | 3.7 m (E -0.6, N -3.6) | -0.042 → 0.306 |
+
+### Flagged at the edge of the search (5.5 m or more, maybe false)
+
+0062(n) / 0063 (5.7 m), 0060(e) / 0045 (6.5 m), 0069 / 0064(n) (8.1 m), 0186 / 0194 (8.9 m), 0048 / 0049 (6.2 m), 0015 / 0092 (5.5 m), 0173 / 0170(a) (6.6 m), 0027 / 0030 (6.5 m), 0018 / 0093 (5.7 m), 0041 / 0049 (8.2 m)
+
+## Questionable placements (from the earlier street-corner audit)
+
+Worst = biggest corner error the audit measured, in feet.
+
+| Sheet | Worst (ft) | Note |
+|---|---|---|
+| 0001 |  | only Tuttle x SW 9th/SW 11th exist today |
+| 0002 | 13 | only 2 pts (Elm x SW6/SW7), 4-13ft ok |
+| 0003 | 153 | skip: rail area, Market/SW4th vacated or realigned; inconsistent |
+| 0004 | 81 | skip: modern Market/SW 2nd realigned, inconsistent |
+| 0192 | 20 | ok: 4-10ft on E 11th/12th grid (Filmore 20); E 9th diagonal unreliable |
+| 0070b | 17 | ok 4-17ft; 8th jog at Forest ambiguous |
+| 0168 | 25 | 2 pts inconsistent (13-25ft); area redeveloped |
+| 0071b | 44 | SKIPPED: panels offset; Indiana pts 40ft off - needs manual look |
+| 0160b | 44 | skip: only collinear E18th pts; middle 4-13ft ok |
+| 0225 | 189 | visual OK vs parcels; street renames irregular |
+| 0240 | 9 | Valley Jct 3rd-5th x Elm/Maple (Railroad Ave realigned, skipped) |
+| 0047 | 471 | visual OK; modern 11th-13th dont reach Laurel/Day |
+| 0193 | 38 | ok at E13th/York (2-11ft); modern E12th centerline sits ~20-35ft W of 1901 street - not used |
+| 0086 | 264 | 19th x College/Clark 4-6ft ok; west streets renamed |
+| 0196 | 27 | Penn Ave realigned; pts inconsistent 12-27ft, not refit |
+| 0033 | 25 | pts inconsistent (Kingman realigned); 3-25ft |
+| 0048 | 332 | few modern pts; 10th x Enos 6ft, 9th x Day 13ft |
+| 0188 | 342 | E17th pts 2-3ft already good |
+| 0058c |  | strip; cross street unlabeled |
+| 0213a |  | skipped (diagonal, 1 intersection in view) |
+| 0079 | 3 | 13th pts 1-3ft already |
+| 0230b | 22 | modern streets irregular; 5-22ft |
+| 0167 | 323 | capitol area redeveloped; 11-15ft at E15th |
+| 0035 |  | streets gone (I-235/MLK) |
+| 0085 |  | diagonal 20th now MLK; skipped |
+| 0224 | 62 | FLAG: 20-60ft disagreement, area rebuilt; needs manual look |
+| 0177a | 29 | 3 pts inconsistent 9-29ft |
+| 0197a | 22 | 1 pt only |
+| 0015 | 88 | only 19th line usable, inconsistent |
+| 0091 | 31 | 2 pts inconsistent |
+| 0058b | 18 | 23rd pts 6-9ft, 24th edge pts 16-18ft opposite; inconsistent, not applied |
+| 0059b | 18 | 20th=MLK 3-9ft ok; 21st at crop edge 13-18ft; not applied |
+| 0036 |  | area now I-235; 19th/Atkins [[63],{"cur":[63],"aff":null,"ratio":null},[[-41,-47]]] |
+| 0228 | 112 | South DM renames irregular; 22-112ft vs SE1st/2nd/3rd guesses, aff 3-9; not applied |
+| 0060e | 55 | MLK Pkwy/Keosauqua replaced old 20th/19th; modern centerlines unreliable; scale verified 0.164 ft/px; not applied |
+| 0170a |  | streets gone (MLK/river); SE 4th line u matches within ~3ft |
+| 0164 |  | only E 9th/Walnut usable (47 ft); grid redeveloped; left |
+| 0053 | 233 | Drake campus: modern 28th/29th/30th centerlines rerouted; visual check vs parcels looks aligned; left as is |
+| 0055 | 8 | 27th/Clark & 27th/Forest check only (26th St gone) |
+| 0057b | 11 | 23rd centerline says +10 ft, but lot lines (OFF01, and 58b at ~0 ft) say aligned; modern 23rd centerline offset; left as is |
+| 0092 |  | only Grand/Ingersoll, no cross streets; not checked |
+| 0018 | 15 | 8-15 ft but points disagree (one-way pairs Locust/Walnut); left |
+| 0042 | 75 | 6th Ave pts 4-9 ft; 5th Ave modern rerouted |
+| 0030 |  | 4th St pts only (5th Ave modern realigned) |
+| 0023 | 216 | Center/12th-15th inconsistent 41-216 ft; area rebuilt (Methodist/I-235) |
+
+## To do (same order as the 1920 map)
+
+1. Fix the confirmed seams worst-first: 0019/0020, then the table above. Each move: seam check on every pair that sheet is in + lot-line score + look at it at zoom 19-21. Publish only if nothing got worse.
+2. Then trim black borders, one sheet at a time, with a seam check before and after.
+3. Lot-line slide pass (refuse 6 m or more; 1-6 m only if fewer lines AND fewer houses fall in the streets of today).
+4. Place 218, 233, 234, 235.
+5. Final count with a confidence rating per sheet, like SHEETS-1920.md.
