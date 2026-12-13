@@ -127,3 +127,11 @@ These are the checks run across every page of the 1920 Sanborn set, and what fix
 - Then find the plant in the 1930s Aerial layer: roundhouses, kiln rows, long sheds, an E-shaped hospital are easy to spot. Match one feature for position, a second (or the direction of the tracks) for rotation, and use the page scale bar for size (150 ft = 512 px on a 3714 px page = 331 m page width).
 - Insets can be rotated (253's roundhouse inset is turned 19 deg so the tracks run across the page).
 - Previewing before publishing: push a temporary tile {u,c,k,bb,fr:'1',want:0,img:null} into the 1920 layer's _S list, then _up() and _draw().
+
+
+## Checks added Dec 13 (late, from the 1901 work)
+
+- **Scale check on every page header.** 1901 sheet 217 said "Scale 100 feet to an inch" but had been fit at the 50 ft size, so the whole page was half size. Contact-sheet check (all pages as thumbnails side by side) shows 100 ft pages at a glance: blocks look half as big. On 1901 only 217 and 218 are 100 ft pages.
+- **Use the same building on two years.** For pages with no surviving streets (fairgrounds, county farm), line the page up on a building that stands on both years (1901 Exposition Building = 1920 Exposition Building; 1901 Agricultural Hall = 1920 Poultry Building; county hospital on 1901 235 = 1920 389).
+- **Safe black-border trim:** only when nothing but basemap lies under the band (sample the band midline and check no other sheet covers it). Anywhere else, a trim needs the full seam check first (Sherman Hill lesson).
+- **Seam tool limits:** with a very thin overlap (under ~40 px) or margin text/stamps in the overlap, seam.js gives confident but wrong offsets (217/218 read 8.9 m but lines up within ~2 m at z19). Trust the eye check there.
