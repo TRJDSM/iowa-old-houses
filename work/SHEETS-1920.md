@@ -401,3 +401,11 @@ Vol 1 scans have a thin dark border (about 2% of the page). On 30 sheets the cro
 | 391 | Hawkeye Portland Cement plant, 4 mi SW | no streets |
 
 These could be placed later by matching buildings in the 1930s aerial, one inset at a time.
+
+
+### Later Dec 13: sheet 254 partly placed (now 285 of 291 shown)
+
+- Park Ave Public Schools + Bloomfield Place inset: SW 9th x Boulder, SW 9th x Park, SW 8th x Park, 1-4 m. School lands on today's Park Avenue School. This inset is drawn smaller (page width ~390 m). Conf B.
+- Wood Bros Thresher inset: Delaware x E Washington, standard scale; fills the blank '254' hole on sheet 233 (cropped to the main works). Conf C.
+- Not placed: Iowa Cord Tire (SE 24th), Jefferson School (SW 30th x Park - no check available), Phillips School (Clay St), Howe School (Indianola Rd runs the wrong way for today's Indianola).
+- Sheet 7 eye-check: lot-line test wanted 23 m north, but 1920 W Elm lands on today's Elm St - test was fooled by rail parcels. Left as is.
