@@ -409,3 +409,13 @@ These could be placed later by matching buildings in the 1930s aerial, one inset
 - Wood Bros Thresher inset: Delaware x E Washington, standard scale; fills the blank '254' hole on sheet 233 (cropped to the main works). Conf C.
 - Not placed: Iowa Cord Tire (SE 24th), Jefferson School (SW 30th x Park - no check available), Phillips School (Clay St), Howe School (Indianola Rd runs the wrong way for today's Indianola).
 - Sheet 7 eye-check: lot-line test wanted 23 m north, but 1920 W Elm lands on today's Elm St - test was fooled by rail parcels. Left as is.
+
+
+### Sheet 388 partly placed (now 286 of 291 shown)
+
+- Page scale bar read: 150 ft = 512 px at 3714 px page width, so 331 m - standard. Use this for one-point inset fits on vol 3 inset pages.
+- David G. Perkins School: College x 43rd (43rd is the short stub south of College today). 1920 school sits on today's Perkins Elementary. Conf B.
+- Iltis Lumber / Beaver Glen: Beaver x Sheridan, east leg (Sheridan jogs ~30 m at Beaver today). Checked with the 'Electric Av right of way' = today's Urbandale Ave diagonal. Conf C.
+- Not placed on 388: Byron Rice and James Whitcomb Riley schools, Beaver Av Floral, Power and Boat Club, coal mines.
+
+Still fully hidden: 253, 386, 389, 390, 391.
