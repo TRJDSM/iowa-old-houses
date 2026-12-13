@@ -104,3 +104,26 @@ These are the checks run across every page of the 1920 Sanborn set, and what fix
 - **Split pages.** Place each part as its own piece with its own fit; cut the overlap where one part repeats ground the other already shows.
 - **Pages with a park/lake part.** Check whether the 'inset' is really the same frame (lake or river continues across the heavy border). If so, one fit covers it.
 - **Today's road jogs.** If one control point throws a 20 m residual and the others agree, check whether today's street was realigned (Pennsylvania jogs west south of Roosevelt) and use only its other coordinate.
+
+
+## Rules learned Dec 13 (read these first)
+
+1. **Never publish a change that makes any part of the map look worse.** Before publishing, compare before and after at every seam the changed sheet touches, at zoom 19-21, with and without lot lines. If anything got worse, don't publish. If something slips through, roll back to the last good commit right away (index.html history on GitHub), then fix it properly.
+2. **Cropping can expose misalignment.** Where two sheets overlap, whichever one sits on top hides any mismatch between them. Moving a seam (crop, border trim) puts the mismatch in plain sight. This is what went wrong on 1901 Sherman Hill: cutting the black scan border moved the 19/20 seam into the overlap and the alleys jumped 2-3 m. Measure the seam (seam check below) BEFORE moving where it falls.
+3. **Only additions are safe to publish without a seam check.** Before every publish, diff the new list against the live index.html: the only entries that should differ are the sheets you meant to change.
+
+## Seam check (work/seam.js)
+
+- For every pair of overlapping sheets, it resamples both scans onto the same ground grid (0.6 m) where they overlap and slides one against the other (+/-6 m). It reports the current match (s0), the best match (s) and the offset (dE, dN, d in metres).
+- Only trust results with s >= 0.3 that are clearly better than s0. Low scores mean the overlap is blank paper or margin. Shifts of 6-7 m are at the edge of the search window, so the real offset may be bigger.
+- Validated on 1901 sheets 19/20: it found 2.1 m E, 1.8 m S, which is the jump visible on the map.
+- Run it in batches with a pause between pairs; each scan is loaded at 800 px and cached. On 1901 pass the r region (parts of a page) to the image loader.
+- Running two heavy jobs in tabs on the same site freezes both. Run the second job in a tab on a different site (e.g. a tile.loc.gov page) - it gets its own process.
+- Fixing a flagged seam: move the weaker sheet (lower confidence) by the measured offset, re-run the seam check on ALL its pairs, and run the lot-line score. Publish only if this seam improved and none of the others got worse.
+
+## Placing outlying insets (no streets)
+
+- Read the inset's 'Located X miles DIR of P.O.' and its names, then look them up: old city directories (ldsgenealogy.com hosts 1907-1920 Des Moines directories), USGS place names (topoquest.com), county history pages.
+- Then find the plant in the 1930s Aerial layer: roundhouses, kiln rows, long sheds, an E-shaped hospital are easy to spot. Match one feature for position, a second (or the direction of the tracks) for rotation, and use the page scale bar for size (150 ft = 512 px on a 3714 px page = 331 m page width).
+- Insets can be rotated (253's roundhouse inset is turned 19 deg so the tracks run across the page).
+- Previewing before publishing: push a temporary tile {u,c,k,bb,fr:'1',want:0,img:null} into the 1920 layer's _S list, then _up() and _draw().
