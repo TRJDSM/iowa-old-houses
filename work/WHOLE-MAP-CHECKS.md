@@ -94,3 +94,13 @@ These are the checks run across every page of the 1920 Sanborn set, and what fix
 - **Boxed insets on a page**: cut them off with a crop polygon on a single piece so they don't sit on the wrong ground.
 - **Blank lower half** (e.g. sheet 1): crop it off so the next sheet shows.
 - Pages whose streets were renamed and rebuilt (riverfront 205/206) stay hidden.
+
+
+## Added Dec 13 (overnight)
+
+- **Black scan edge check.** Load each page small (500 px) with rowkit F.img and read R.ink[key].pb (paper bounds). Compare with the crop. Only trust overruns of 0.6-3% of the page; bigger 'bounds' are the detector getting fooled by blank or tinted paper (checked by eye on 8 and 93 - full paper). Store bounds in localStorage PB20; clampPB() runs after voro() on every publish. Run it in batches of 40-80 or the tab freezes.
+- **Street numbering changed.** When today's streets don't line up with the page, check the 1901 layer at the same spot. Sherman Hill east: 1920 W 12th / W 11th = 1901 11th / Oak. Match by position, not by name.
+- **Neighbor labels pin the page.** The small sheet numbers printed around the edges ('75', '369', '371') must land inside those sheets once placed. Quick sanity test for scale and position.
+- **Split pages.** Place each part as its own piece with its own fit; cut the overlap where one part repeats ground the other already shows.
+- **Pages with a park/lake part.** Check whether the 'inset' is really the same frame (lake or river continues across the heavy border). If so, one fit covers it.
+- **Today's road jogs.** If one control point throws a 20 m residual and the others agree, check whether today's street was realigned (Pennsylvania jogs west south of Roosevelt) and use only its other coordinate.
