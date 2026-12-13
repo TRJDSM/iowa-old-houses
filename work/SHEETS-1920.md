@@ -419,3 +419,72 @@ These could be placed later by matching buildings in the 1930s aerial, one inset
 - Not placed on 388: Byron Rice and James Whitcomb Riley schools, Beaver Av Floral, Power and Boat Club, coal mines.
 
 Still fully hidden: 253, 386, 389, 390, 391.
+
+
+## FINAL STATUS (Dec 13, ~5 am): 291 of 291 sheets shown
+
+Vol 1: 96 of 96. Vol 2: 104 of 104. Vol 3: 91 of 91. Every 1920 page now has at least its main part on the map.
+
+### Last five placed (outlying insets, approximate)
+
+| Sheet | What | How | Conf |
+|---|---|---|---|
+| 391 | Hawkeye Portland Cement plant, Park Ave near SW 52nd | 1930s aerial has HAWKEYE written on the site; the long clinker shed matched to the shed/rail strip in the aerial | C |
+| 390 | Cement / Portland company town north of Park Ave | same railroad crossing Park Ave as 391, same scale | C |
+| 253 | CGW roundhouse inset (Gray's Lake / Thomas Beck Rd yard) | roundhouse and turntable visible in the 1930s aerial; turned 19 deg to match the tracks; size then matches at standard scale. Other insets on 253 not placed | C |
+| 389 | Polk County Poor Farm and Hospital for the Insane | Poor Farm Rd (continuation of E 14th) = NE 14th / Hwy 69, Road to Saylorville = NE 60th; USGS has Polk County Home at 41.6703,-93.6002. Coal and ice insets not placed | D |
+| 386 | Flint Brick Co | 1920 directory: Flint Valley, foot of Douglas Av, on the interurban; plant matched to the brickyard in the 1930s aerial west of 16th and Madison. Other insets not placed | D |
+
+D = right spot but could be off by 20-40 m.
+
+### Still not on the map (insets on pages that are otherwise up)
+
+- 253: Capitol Clay Co, DM Concrete Brick, greenhouses, Gray Place strip, Rising Sun school
+- 254: Iowa Cord Tire, Jefferson, Phillips and Howe schools
+- 386: DM Brick and Tile, DM Clay plant 2, coal mines
+- 388: Byron Rice and James Whitcomb Riley schools, floral co, boat club, coal mines
+- 389: Economy, Bloomfield and Maple Block coal, DM Ice and Fuel
+- 390: coal co insets on the left
+
+### 1901 note
+
+Tonight's 1901 Sherman Hill crop changes were rolled back (commit: revert to the Dec 12 state). Cutting the scan border moved the 19/20 seam into the overlap and exposed a 2-3 m mismatch. The 1901 map is exactly as it was before tonight.
+
+
+## Final seam scan, Dec 13 early morning (work/seam.js)
+
+Every pair of overlapping 1920 sheets: 874. Measurable: 776. Clear enough to trust (match score 0.3 or better): 45. The rest overlap only on blank paper or margins, so the scan cannot tell.
+
+Of the trusted ones, 9 line up within 2 m.
+
+### Seams to eye-check (2-5.5 m off, strongest first)
+
+| Sheets | Offset | Score now → best |
+|---|---|---|
+| 0304 / 0065 | 5.4 m (E 2.5, N 4.8) | 0.208 → 0.633 |
+| 0316 / 0317 | 3 m (E 1.8, N 2.4) | -0.001 → 0.575 |
+| 0324 / 0305 | 3.9 m (E 2.4, N 3) | 0.085 → 0.559 |
+| 0326 / 0338 | 3.1 m (E -3.1, N 0.6) | -0.085 → 0.468 |
+| 0363 / 0365 | 4.7 m (E 3.7, N 3) | -0.013 → 0.452 |
+| 0355 / 0361 | 5.4 m (E -2.4, N 4.9) | 0.008 → 0.441 |
+| 0178 / 0177 | 4.8 m (E -4.8, N 0) | 0.212 → 0.43 |
+| 0327 / 0340 | 4.8 m (E 0, N -4.8) | 0.211 → 0.417 |
+| 0311 / 0312 | 3.9 m (E 2.4, N 3) | 0.083 → 0.395 |
+| 0184 / 0185 | 3 m (E -1.8, N 2.4) | 0.215 → 0.393 |
+| 0042 / 0035 | 3.5 m (E 1.9, N 3) | -0.109 → 0.383 |
+| 0239 / 0235 | 4.4 m (E 1.2, N -4.2) | -0.026 → 0.357 |
+| 0312 / 0309 | 4.9 m (E -2.4, N -4.3) | 0.061 → 0.344 |
+| 0335 / 0331 | 2.2 m (E 1.2, N 1.8) | -0.012 → 0.337 |
+| 0013 / 0010 | 4.9 m (E -4.2, N -2.4) | -2 → 0.328 |
+| 0338 / 0339 | 3.7 m (E -1.8, N -3.3) | 0.035 → 0.327 |
+| 0212 / 0224 | 2.1 m (E 1.8, N 1.1) | 0.144 → 0.319 |
+| 0242 / 0248 | 2.4 m (E 0, N -2.4) | 0.001 → 0.304 |
+| 0327 / 0341 | 4.7 m (E -3, N 3.6) | -0.046 → 0.301 |
+
+### Flagged at the edge of the search (5.5 m or more) - probably false
+
+These hit the edge of the +/-6 m search. Usually the scan latched onto a repeating pattern (lot lines, hatching). I checked 0160/0211 (E 15th and Des Moines St) and 0304/0065 (University and 25th) by eye: both line up within about 1-2 m. Listed so they can be checked:
+
+0153/0151 (7.2 m), 0156/0173 (5.5 m), 0160/0211 (6.7 m), 0210/0222 (6.7 m), 0179/0180 (6 m), 0243/0247 (6.7 m), 0245/0004 (6.3 m), 0036/0035 (6.1 m), 0043/0070 (6.3 m), 0311/0323 (6.4 m), 0087/0090 (6.1 m), 0325/0339 (6.1 m), 0336/0337 (7.1 m), 0345/0352 (9.1 m), 0352/0353 (7.5 m), 0070/0071 (5.8 m), 0006/0016 (6.3 m)
+
+No 1920 sheet was moved because of this scan. A move only goes in after its other seams and the lot-line score are checked (see WHOLE-MAP-CHECKS rules).
