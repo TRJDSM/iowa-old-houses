@@ -146,3 +146,32 @@ Worst = biggest corner error the audit measured, in feet.
 ### Left as is on purpose (never-worse rule)
 - 0019/0020 seam (about 2 m): no move improves it without breaking 0020/0022.
 - 0159, 0160b: lot-line fit and neighbours disagree on direction.
+
+
+## Sheets 233 and 234 placed (Dec 13, afternoon) - 1901 now 184 of 184
+
+Each page is a set of small separate maps miles outside the city. Each small map is its own piece (part a-i on 233, a-h on 234), cropped to its own box, at the normal 50 ft scale.
+
+Mine locations come from the Iowa DNR "Abandoned Underground Coal Mines of Des Moines" (Tech. Paper 8, 1989) table (section/township/range), turned into lat/lon with the BLM PLSS service, then lined up on the old rail lines where the page shows one.
+
+| Piece | What | How it was placed | Confidence |
+|---|---|---|---|
+| 233a | Elko Coal Mining Co. mine (2.5 mi SE) | DNR: NE NW NE NE 14-78-24; tracks laid on the old C.R.I.&P. line by Hartford Ave | good (~20 m) |
+| 233b | Christy Coal Co. (5 mi E) | DNR: SW NW SE NE 5-78-23; west track on the old Rock Island main (now Iowa Interstate) at Pleasant Hill | good (~30 m); 2nd line spacing doesn't match today's |
+| 233c | Minear Bros. brick yard (2.5 mi SE) | curve of the old C.R.I.&P. line where it bends to join the UP by SE 22nd | medium (could slide along the curve) |
+| 233d | Glenwood No. 2, Jones Coal Co. (4 mi E) | DNR: NE SW SE SW 32-79-23 | medium (~50 m, no roads on page) |
+| 233e | Star brick yard, Tom Houghton (2.5 mi SW) | distance and direction only | rough |
+| 233f | Fred Regill brick yard (3.5 mi SE) | distance and direction only | rough |
+| 233g | Gutman rendering works (2.5 mi SE) | distance and direction only | rough |
+| 233h | Dale Brick Co. (4.5 mi SE) | distance and direction only (IGS 1903 only says "southeast Des Moines") | rough |
+| 233i | W. H. Brereton brick yard, on 30th St / Eastern Ave (3.5 mi SE) | west side of SE 30th, north of E Watrous | rough |
+| 234a | Village of Youngstown, Rising Sun Road (6 mi E) | old Rising Sun Road = E Oakwood Dr; crossroad at NE 56th | medium |
+| 234b | Village of Carbondale, Carbondale Road (7 mi E) | Carbondale (SE 6th Ave); Carbondale Road on SE 55th | medium |
+| 234c | Youngstown District School, Rising Sun Road | road band laid on the diagonal part of E Oakwood Dr | medium |
+| 234d | Maple Grove Coal Mining Co. (4.5 mi NE, C.G.W. siding) | DNR: Maple Grove shaft 1, NW SW 30-79-23 | medium (~100 m) |
+| 234e | Carbondale Coal Mining Co. mine No. 3 (7 mi E) | DNR: NE NW 9-78-23; siding on the old N-S spur line | good-medium |
+| 234f | Carbondale Coal Co. mine No. 2 (8 mi E) | on the old Rock Island (now Norfolk Southern) line along Vandalia, by the spur | medium |
+| 234g | Hyde Park Sanitarium (4 mi NE) | distance and direction only | rough |
+| 234h | Great Western Coal Mine, N. M. Smith (4.5 mi NE) | DNR: Union (Great Western) mine, SE SW 30-79-23 | medium |
+
+These are additions only: no other 1901 sheet overlaps any of them (checked bounding boxes).
