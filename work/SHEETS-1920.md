@@ -524,3 +524,17 @@ Still left off on 386: Des Moines Brick & Tile, Des Moines Clay Co Plant 2 (Acme
 Found while doing this: the 1901 Hyde Park Sanitarium (sheet 234g) was sitting about 2.6 km north of where it belongs. Moved it to E 33rd & Garfield. The other 1901 sheet-234 insets were placed with the same 'miles from P.O.' guessing and should be rechecked.
 
 Still left off: 253 (Capitol Clay, Enamel Concrete Brick, Youngstown school, Sestier greenhouses, Gray Place strip), 240 (Goodwin, Star and James Maine brick yards), 254, 250, 386 brick/clay plants, 388 floral/Riley school/boat club - no location source yet for these.
+
+### More (Dec 14, 3-4 am)
+
+| Sheet | What | Anchor | Confidence |
+|---|---|---|---|
+| 253 | Youngstown District School (Rising Sun Rd) | Same school as 1901 sheet 234 part c; copied its position | medium |
+| 254 | Jefferson School | SW 30th St & Park Ave corner (named on inset; school history says 30th & Park) | medium-high |
+| 254 | Phillips School | Lay St (named on inset); today's Phillips Elementary at 1701 Lay St, built 1914 | medium |
+| 254 | Howe School | Indianola Rd (named); today's Howe Elementary 2900 Indianola, built 1919 | medium |
+| 250 | Bottom strip: Hartford Place lots 8 and up, east to SE 5th St | Lined up to the main piece by lot numbers (main ends at lot 7). Checked live: houses sit on the right side of Hartford Ave next to today's 339-431 house markers. East end is about 25 m short of SE 5th. | medium-high |
+
+Checked and left alone: 1901 sheet 234 Maple Grove and Great Western/Union mines match DNR records; Carbondale No. 3 matches DNR; Carbondale No. 2 is on the Rock Island tracks as the sheet shows, about 700 m south of the DNR spot (DNR's map for it is dated 1938, may be a later shaft).
+
+Capitol Clay Co (253) vs 1901 Capitol City Brick (232a): railroad direction drawn very differently on the two sheets, so not matched yet.
