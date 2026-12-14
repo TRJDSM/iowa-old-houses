@@ -512,3 +512,15 @@ All additions only. 50 ft/in scale (W 331.3 m). Mine spots from Iowa DNR Tech Pa
 | 389 | Maple Block Coal Co | DNR Maple Block No. 1 NE NW SE 28-79-23 | low |
 
 Still left off on 386: Des Moines Brick & Tile, Des Moines Clay Co Plant 2 (Acme station) - no location source yet. On 388: Beaver Ave Floral, Byron Rice School, James Whitcomb Riley School, DM Power & Boat Club - next.
+
+### More (Dec 14)
+
+| Sheet | What | Anchor | Confidence |
+|---|---|---|---|
+| 388 | Byron Rice School | Beaver Ave & Adams Ave (school history says that corner); building east of Beaver | medium |
+| 240 | Harriet B. Stowe School | East side of E 33rd St, at today's Stowe Elementary grounds | medium-low (north-south spot along E 33rd is a guess) |
+| 240 | Hyde Park Sanitarium (vacated) | E 33rd St & Garfield, both named on the inset | medium |
+
+Found while doing this: the 1901 Hyde Park Sanitarium (sheet 234g) was sitting about 2.6 km north of where it belongs. Moved it to E 33rd & Garfield. The other 1901 sheet-234 insets were placed with the same 'miles from P.O.' guessing and should be rechecked.
+
+Still left off: 253 (Capitol Clay, Enamel Concrete Brick, Youngstown school, Sestier greenhouses, Gray Place strip), 240 (Goodwin, Star and James Maine brick yards), 254, 250, 386 brick/clay plants, 388 floral/Riley school/boat club - no location source yet for these.
