@@ -175,3 +175,14 @@ Mine locations come from the Iowa DNR "Abandoned Underground Coal Mines of Des M
 | 234h | Great Western Coal Mine, N. M. Smith (4.5 mi NE) | DNR: Union (Great Western) mine, SE SW 30-79-23 | medium |
 
 These are additions only: no other 1901 sheet overlaps any of them (checked bounding boxes).
+
+
+## LEFT-OFF AUDIT (Dec 13 evening) - both maps
+
+"All pages placed" counted pages, not everything on each page. New check: sample a 30x36 grid on every page image; a spot is LEFT OFF if it has ink (buildings/lines), is outside that page's own crop, and no other page of the same year covers that ground. Results saved in work-page storage AUDLOST.
+
+**Pages with real left-off content (biggest first):**
+- 1901: **232** (only top-left quarter placed; 5+ insets missing), **236** (only top-right part placed; most insets missing), **235** (left coal-mine insets cut off), **237** (top-right quarter not placed), 195, 213, 177, 219, 170, 198 (smaller slivers - to eye-check). 233/234 hits are mostly the box borders/headers between insets (fine).
+- 1920: **253**, **388**, **386**, **389** (inset pages; most insets left off), **240**, **254**, **250**, 088, 191, 096, 003, 004, 020, 073, 238, 002, 074, 036, 390, 357, 219, 053, 208, 342, 209, 387 (smaller - to eye-check; many may be crop slivers at page edges).
+
+**Plan:** place every missing inset the same way as 233/234 (DNR mine table + BLM PLSS, rail lines, roads; distance-from-P.O. only as last resort), then eye-check the small-sliver pages and widen crops where real content was clipped (only where nothing else covers that ground).
