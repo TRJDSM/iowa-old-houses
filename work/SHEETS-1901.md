@@ -186,3 +186,23 @@ These are additions only: no other 1901 sheet overlaps any of them (checked boun
 - 1920: **253**, **388**, **386**, **389** (inset pages; most insets left off), **240**, **254**, **250**, 088, 191, 096, 003, 004, 020, 073, 238, 002, 074, 036, 390, 357, 219, 053, 208, 342, 209, 387 (smaller - to eye-check; many may be crop slivers at page edges).
 
 **Plan:** place every missing inset the same way as 233/234 (DNR mine table + BLM PLSS, rail lines, roads; distance-from-P.O. only as last resort), then eye-check the small-sliver pages and widen crops where real content was clipped (only where nothing else covers that ground).
+
+
+## Left-off insets placed (Dec 13, night)
+
+All additions only; nothing existing changed. Scale assumed 50 ft/in (W 331.3 m). Mine spots from Iowa DNR Tech Paper 8 legal descriptions, converted with BLM PLSS section bounds.
+
+| Sheet/part | What | Anchor | Confidence |
+|---|---|---|---|
+| 232b | Proctor Coal & Mining | DNR #146 SW SE 16-78-24 | medium-low |
+| 232c | Des Moines Co-operative Brick | 1¾ mi S of P.O., beside slough; no exact source | low |
+| 232d | Merrill Brick Co | ~½ mi SW of Capitol City Brick, CGW line | low |
+| 232e | Clifton Heights Coal | DNR #90 SW NW NW 16-78-24 | medium-low |
+| 232f | Midway Coal Mining | DNR #150 NE NE 19-78-24 | medium-low |
+| 232g | Park Ave public school | SW 9th St & Park Ave corner | medium-high |
+| 236a | Saylor Coal Co + village of Saylorville (north arrow points left, deg -90) | DNR #10 NW SW 11-79-24 | low |
+| 236b | Flint Brick Co / Flint Valley mine | DNR #25 SW NE SE SE 21-79-24; river on west edge lines up | medium-low |
+| 236c | Oak Park Coal Mining Co | DNR #26 SE SE NE SE 21-79-24 (¼ mi N of Flint Brick per sheet) | medium-low |
+| 236d | Miners' Co-operative / Lake Park mine | DNR #38 NW SW 27-79-24 | low |
+
+Still to do: 235 left coal insets, 237 top-right, then 1920 pages 253, 386, 388, 389, 240, 254, 250 and the small slivers.
