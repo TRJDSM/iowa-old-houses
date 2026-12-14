@@ -220,3 +220,11 @@ Still to do: 235 left coal insets, 237 top-right, then 1920 pages 253, 386, 388,
 | 237c | Strip of map around the Valley Junction key map (the key map itself is an index, left off on purpose) | Continues part b's fit | high |
 
 Left off on purpose: 235's small Des Moines Coal air-shaft triangle (no location source), 237's key map.
+
+
+### Dec 14 early morning
+
+- 234g Hyde Park Sanitarium MOVED about 2.6 km south to E 33rd St & Garfield. The 1920 sheet (240) shows the same building and names both streets. Old spot was a guess from "4 miles NE of P.O.".
+- Rechecked other 234 pieces against DNR mine records: Maple Grove, Great Western/Union, Carbondale No. 3 all match. Carbondale No. 2 kept on the Rock Island tracks as drawn (DNR spot is ~700 m north, from a 1938 map).
+- 195: two ice-house insets (Lake View Ice Houses / Wise Ice Co, and Diamond Ice Co) have no location on the sheet and nothing found online. Left off.
+- 213: middle/lower section (Montgomery, Wilbur, Easton Blvd, a public school and M.E. church) is left off. It is east of the Searle section, likely today's E 23rd/E 24th area, but street spacing doesn't match cleanly yet.
