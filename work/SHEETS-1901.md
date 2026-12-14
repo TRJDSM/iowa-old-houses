@@ -228,3 +228,21 @@ Left off on purpose: 235's small Des Moines Coal air-shaft triangle (no location
 - Rechecked other 234 pieces against DNR mine records: Maple Grove, Great Western/Union, Carbondale No. 3 all match. Carbondale No. 2 kept on the Rock Island tracks as drawn (DNR spot is ~700 m north, from a 1938 map).
 - 195: two ice-house insets (Lake View Ice Houses / Wise Ice Co, and Diamond Ice Co) have no location on the sheet and nothing found online. Left off.
 - 213: middle/lower section (Montgomery, Wilbur, Easton Blvd, a public school and M.E. church) is left off. It is east of the Searle section, likely today's E 23rd/E 24th area, but street spacing doesn't match cleanly yet.
+
+
+## Dec 14 midday: East Village refit (user said the area was a mess - he was right)
+
+New method: control points = street intersections, modern coords from Iowa DOT MyStreet urban centerlines (geo.dot.gov/server/rest/services/MyStreet/Iowa_Urban/MapServer/1, CORS ok from github.io). Pick each intersection on the sheet image, pick the matching DOT intersection nearest the current placement, least-squares affine. A good fit has errors under ~5 m and a page width near 331 m.
+
+| Sheet | Points used | Fit error | Moved by |
+|---|---|---|---|
+| 151 | Des Moines/Grand/Locust x E1st/E2nd (+ lower section) | <1 m | already right after the 6 deg turn (within 3 m) |
+| 179 | Des Moines x E1st, E2nd + roundhouse turntable shared with 180 | 2-6 m | ~26 m (whole sheet was shifted) |
+| 180 | Lyon, Des Moines x E5th, E6th | <1 m | 11-20 m |
+| 181 | Lyon, Des Moines x E6th, E7th, Pennsylvania | 1-4 m | 6-11 m |
+| 152 | Des Moines/Grand/Locust x E2nd, E5th | <1 m | 2-8 m |
+| 153 | Des Moines/Grand/Locust/Walnut x E6th (+E5th, E7th) | 1-6 m | up to 13 m |
+
+Notes: E 2nd St north of Des Moines St jogs east today; 1901 E 2nd ran straight, so the west (south-side) E 2nd point is used for 179. Maple, Shepard, Center north of Des Moines are not in DOT data (vacated/changed).
+
+Still to do with this method: every other East Village sheet (154-157, 161-166, 171-172, 182-185, 189-196). Library of Congress image server went down (503) midday, so it stopped here.
