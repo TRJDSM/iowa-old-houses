@@ -206,3 +206,17 @@ All additions only; nothing existing changed. Scale assumed 50 ft/in (W 331.3 m)
 | 236d | Miners' Co-operative / Lake Park mine | DNR #38 NW SW 27-79-24 | low |
 
 Still to do: 235 left coal insets, 237 top-right, then 1920 pages 253, 386, 388, 389, 240, 254, 250 and the small slivers.
+
+
+### More placed (235, 237)
+
+| Sheet/part | What | Anchor | Confidence |
+|---|---|---|---|
+| 235b | Des Moines Coal Mining Co (Marquisville mine), along Poor Farm Rd | DNR #11 NW SE NW NW 13-79-24 | medium-low |
+| 235c | O.K. Coal Mining Co | DNR #27 NE NE 21-79-24 (DNR years 1903-06) | low |
+| 235d | Gee Whizz Washing Machine Co, 1415-1417 E 18th St | Address matched to today's 1410/1413/1419 E 18th numbering; street lines up | high |
+| 235e | Gibson Coal Mine ("3 mi E of P.O.") | DNR #69 Gibson No. 2, SW NE NE 5-78-23; distance on sheet doesn't match well | low |
+| 235f | Klondyke Coal Co (north arrow tilted ~35 deg) | DNR #17 Klondike / Norwood-White No. 1, NW NE SE 18-79-23 | low |
+| 237c | Strip of map around the Valley Junction key map (the key map itself is an index, left off on purpose) | Continues part b's fit | high |
+
+Left off on purpose: 235's small Des Moines Coal air-shaft triangle (no location source), 237's key map.
