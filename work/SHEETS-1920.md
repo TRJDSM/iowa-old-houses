@@ -488,3 +488,27 @@ These hit the edge of the +/-6 m search. Usually the scan latched onto a repeati
 0153/0151 (7.2 m), 0156/0173 (5.5 m), 0160/0211 (6.7 m), 0210/0222 (6.7 m), 0179/0180 (6 m), 0243/0247 (6.7 m), 0245/0004 (6.3 m), 0036/0035 (6.1 m), 0043/0070 (6.3 m), 0311/0323 (6.4 m), 0087/0090 (6.1 m), 0325/0339 (6.1 m), 0336/0337 (7.1 m), 0345/0352 (9.1 m), 0352/0353 (7.5 m), 0070/0071 (5.8 m), 0006/0016 (6.3 m)
 
 No 1920 sheet was moved because of this scan. A move only goes in after its other seams and the lot-line score are checked (see WHOLE-MAP-CHECKS rules).
+
+
+## Left-off insets placed (Dec 14, early morning)
+
+All additions only. 50 ft/in scale (W 331.3 m). Mine spots from Iowa DNR Tech Paper 8 legal descriptions, converted with BLM PLSS section bounds. No overlap with any existing 1920 sheet (bounding-box check).
+
+| Sheet | What | Anchor | Confidence |
+|---|---|---|---|
+| 386 | Norwood-White No. 3 (3/4 mi SE of county hospital) | DNR SE SE 12-79-24 | medium-low |
+| 386 | Norwood-White No. 6 | DNR SE SE NW NE 19-79-23 | low |
+| 386 | Norwood-White No. 5 | DNR NW SE SW 5-79-23 | low |
+| 386 | Liberty Coal Mining Co | DNR Flint Coal No. 4/Liberty NE NW NW 21-79-24 | low |
+| 386 | Saylor Coal Co Mine No. 2 | DNR NE SW SW 36-80-24 | medium-low |
+| 388 | West Side Coal Co | DNR NW NW NW 2-78-25 | medium-low |
+| 388 | Acme Coal (ex-Ray) | DNR NE SW NE NE 19-78-24 | medium-low |
+| 388 | Bennett Bros No. 2 | DNR SW SE SW 17-78-24, Park Ave on the inset lined up to real Park Ave | medium |
+| 388 | South Des Moines Coal Co | DNR NE SE NW SE 21-78-24 | medium-low |
+| 388 | Keystone Coal Mining Co | DNR NE NW 11-78-25 | low |
+| 389 | DM Ice & Fuel Interurban mine | DNR SE NE SE SE 16-79-23 | medium-low |
+| 389 | Economy Coal Co | DNR Economy No. 1 SW SW NE SE 33-79-23 (sheet note about University Av doesn't quite match) | low |
+| 389 | Bloomfield Coal & Mining (N of county farm) | DNR SE SW SW 1-79-24 | medium-low |
+| 389 | Maple Block Coal Co | DNR Maple Block No. 1 NE NW SE 28-79-23 | low |
+
+Still left off on 386: Des Moines Brick & Tile, Des Moines Clay Co Plant 2 (Acme station) - no location source yet. On 388: Beaver Ave Floral, Byron Rice School, James Whitcomb Riley School, DM Power & Boat Club - next.
