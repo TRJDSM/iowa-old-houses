@@ -223,9 +223,40 @@ document.head.append(overlayStyle);
 const retryOverlay=document.createElement("button");
 retryOverlay.textContent="Retry";
 retryOverlay.onclick=()=>set(cur);
-let showBusy;
+let showBusy,checkTimer,cancelProbe;
+function checkOverlay(layer){
+  // Request a fresh image from the selected service, outside Leaflet's tile queue.
+  const tile=Object.values(layer._tiles).find(t=>!t.loaded && t.current);
+  if(!tile)return;
+  const url=new URL(layer.getTileUrl(tile.coords),location.href);
+  url.searchParams.set("overlayCheck",Date.now());
+  overlayStatus.textContent="Still loading. Checking the imagery service…";
+  const probe=new Image();
+  probe.fetchPriority="high";
+  const timeout=setTimeout(()=>report(false),15000);
+  cancelProbe=()=>{
+    clearTimeout(timeout);
+    probe.onload=probe.onerror=null;
+    probe.removeAttribute("src");
+    cancelProbe=null;
+  };
+  function report(ok){
+    cancelProbe();
+    if(ok){
+      overlayStatus.textContent="The imagery service is responding. Please keep waiting while the map loads.";
+    }else{
+      overlayStatus.className="";
+      overlayStatus.replaceChildren("The test image didn’t load. You can retry now or wait a little longer.",retryOverlay);
+    }
+  }
+  probe.onload=()=>report(probe.naturalWidth>0);
+  probe.onerror=()=>report(false);
+  probe.src=url.href;
+}
 function clearStatus(){
   clearTimeout(showBusy);
+  clearTimeout(checkTimer);
+  cancelProbe?.();
   overlayStatus.hidden=true;
   overlayStatus.replaceChildren();
 }
@@ -241,7 +272,7 @@ function requestTile(coords,done){
     attempt++;
     img.onload=()=>{stop();done(null,img)};
     img.onerror=fail;
-    timer=setTimeout(fail,20000);
+    timer=setTimeout(fail,attempt===1?90000:30000);
     img.src=url;
   }
   function fail(){
@@ -270,6 +301,7 @@ for(const [key,layer] of Object.entries(LY)){
     loading(){
       if(cur!==key)return;
       clearStatus();
+      checkTimer=setTimeout(()=>checkOverlay(layer),60000);
       showBusy=setTimeout(()=>{
         overlayStatus.className="busy";
         overlayStatus.textContent="Loading "+D.querySelector('[data-k="'+key+'"]').textContent+"…";
@@ -282,7 +314,7 @@ for(const [key,layer] of Object.entries(LY)){
       if(failed.delete(e.tile)&&!layer.isLoading())finish();
     },
     load:finish,
-    remove(){failed.clear();clearStatus()}
+    remove(){layer._loading=false;failed.clear();clearStatus()}
   });
 }
 function set(k){try{localStorage.setItem("OIH_ov",k)}catch(e){}if(LY[cur])M.removeLayer(LY[cur]);cur=k;if(LY[k])LY[k].addTo(M);P.style.mixBlendMode="normal";P.style.opacity=f.value/100;D.querySelectorAll(".bt button").forEach(b=>b.classList.toggle("on",b.dataset.k===k));D.querySelector(".om").classList.toggle("on",k!=="none");nt.textContent=NOTE[k];if(k==="key1901"&&(!indexBounds.contains(M.getCenter())||M.getZoom()<14))M.setView([41.593,-93.621],14,{animate:false});if(k==="s1957"&&(M.getZoom()<14||!extent1957.contains(M.getCenter())))M.setView([41.5889,-93.62045],16,{animate:false});if(k==="s1891"&&(M.getZoom()<14||!bounds1891.contains(M.getCenter())))M.setView([41.5889,-93.62045],16,{animate:false});if(k==="s1901"||k==="s1901review"){const SB2=L.latLngBounds((k==="s1901review"?REVIEWED1901:SHEETS).flatMap(s=>s.a||s.b));if(!M.getBounds().intersects(SB2)||M.getZoom()<14)M.setView(SB2.getCenter(),Math.max(15,M.getBoundsZoom(SB2)),{animate:false})}}
