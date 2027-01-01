@@ -55,7 +55,7 @@ const sum=L.tileLayer("https://clarity.maptiles.arcgis.com/arcgis/rest/services/
 const lab=L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}",{maxZoom:20,maxNativeZoom:19});
 const lab2=L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{maxZoom:20,maxNativeZoom:19});
 const street=L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:20,maxNativeZoom:19,attribution:"&copy; OpenStreetMap contributors"});
-const hybrid=L.layerGroup([sat,lab,lab2]);
+lab.setZIndex(5);lab2.setZIndex(6);const hybrid=L.layerGroup([sat,lab,lab2]);
 const M=L.map("map",{zoomControl:false,layers:[hybrid]}).setView([41.66,-93.62],12);try{const v=JSON.parse(localStorage.getItem("OIH_view")||"null");if(v&&v.z)M.setView([v.la,v.lo],v.z,{animate:false})}catch(e){}M.on("moveend",()=>{try{const c=M.getCenter();localStorage.setItem("OIH_view",JSON.stringify({la:c.lat,lo:c.lng,z:M.getZoom()}))}catch(e){}});
 const hybridS=L.layerGroup([sum,lab,lab2]);const hybridN=L.layerGroup([ISL("naip_2025_nc",{maxNativeZoom:18}),lab,lab2]);const hybridM=L.layerGroup([ISL("naip_2023_nc",{maxNativeZoom:19}),lab,lab2]);L.control.layers({"Winter Photo":hybrid,"Summer Photo":hybridS,"Street Map":street},null,{position:"bottomleft"}).addTo(M);
 const CL=L.markerClusterGroup({disableClusteringAtZoom:17,maxClusterRadius:z=>z>=15?16:40,spiderfyOnMaxZoom:true,showCoverageOnHover:false,chunkedLoading:true});
