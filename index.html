@@ -13,7 +13,7 @@
 :root{--bg:#fff;--fg:#1c1c1c;--mut:#666;--ln:#ddd;--ac:#1f3864}
 *{box-sizing:border-box}html,body{margin:0;height:100%;font:15px/1.35 -apple-system,Helvetica,Arial,sans-serif;color:var(--fg)}
 #map{position:absolute;inset:0}
-#bar{position:absolute;z-index:1000;top:calc(10px + env(safe-area-inset-top));left:56px;right:10px;display:flex;flex-direction:column;gap:6px;pointer-events:none}
+#bar{position:absolute;z-index:1000;top:calc(10px + env(safe-area-inset-top));left:10px;right:10px;display:flex;flex-direction:column;gap:6px;pointer-events:none}#bar .row{width:calc(100% - 96px);margin:0 auto}#dec{display:none}body.houses #dec{display:flex}
 #bar>*{pointer-events:auto}
 .row{display:flex;gap:6px;flex-wrap:wrap}
 #q{flex:1;min-width:0;font:inherit;font-size:16px;padding:9px 11px;border:1px solid var(--ln);border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.2)}
@@ -30,7 +30,7 @@ select,.btn{font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--
 .pop .lk{display:flex;gap:6px;flex-wrap:wrap}.pop .lk a{flex:1;text-align:center;padding:8px 6px;border-radius:8px;background:var(--ac);color:#fff;text-decoration:none;font-weight:600;font-size:13px;white-space:nowrap}
 .pop .note{background:#fff3c4;color:#5a4500;border-radius:6px;padding:5px 7px;font-size:12.5px;margin-top:6px}
 .marker-cluster div{font-weight:700}
-#loc{position:absolute;z-index:1000;right:10px;bottom:calc(30px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;border:0;background:#fff;box-shadow:0 1px 5px rgba(0,0,0,.35);font-size:20px}
+#loc{position:absolute;z-index:1000;right:10px;bottom:calc(30px + env(safe-area-inset-bottom));}.ib{width:64px;height:52px;border-radius:12px;border:0;background:#fff;box-shadow:0 1px 5px rgba(0,0,0,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:0;cursor:pointer;color:#1c1c1c}.ib svg{width:24px;height:24px}.ib span{font:600 10px/1 system-ui;white-space:nowrap}
 @media (max-width:600px){.yr{font-size:10px;padding:1px 4px;border-width:1.5px}#q{font-size:16px}.dec button{font-size:12px;padding:6px 8px}select,.btn{font-size:13px;padding:7px 8px}#bar .row{flex-wrap:nowrap}#q{min-width:0}}</style>
 <style>.tb-r{display:none!important}</style></head>
 <body>
@@ -42,7 +42,7 @@ select,.btn{font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--
   <div class="dec" id="dec"></div>
   <div id="cnt"></div>
 </div>
-<button id="loc" title="My location">◎</button>
+<button id="loc" class="ib" title="Show where I am" aria-label="Show where I am"><svg viewBox="0 0 24 24"><path d="M12 2.5c-3.9 0-7 3-7 6.9 0 5 7 12.1 7 12.1s7-7.1 7-12.1c0-3.9-3.1-6.9-7-6.9z" fill="#ea4335" stroke="#b3261e" stroke-width="1"/><circle cx="12" cy="9.4" r="2.6" fill="#fff"/></svg><span>Locate me</span></button>
 <script>
 const COL={p:"#1f7f95",6:"#c2410c",7:"#d97706",8:"#a39212",9:"#3f8f4f",e:"#6b7280"};
 const DEC=[["p","Pre-1860"],["6","1860s"],["7","1870s"],["8","1880s"],["9","1890s"],["e","1900 (year unknown)"]];
@@ -56,9 +56,9 @@ const lab=L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Refe
 const lab2=L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{maxZoom:20,maxNativeZoom:19});
 const street=L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:20,maxNativeZoom:19,attribution:"&copy; OpenStreetMap contributors"});
 const hybrid=L.layerGroup([sat,lab,lab2]);
-const M=L.map("map",{zoomControl:true,layers:[hybrid]}).setView([41.66,-93.62],12);try{const v=JSON.parse(localStorage.getItem("OIH_view")||"null");if(v&&v.z)M.setView([v.la,v.lo],v.z,{animate:false})}catch(e){}M.on("moveend",()=>{try{const c=M.getCenter();localStorage.setItem("OIH_view",JSON.stringify({la:c.lat,lo:c.lng,z:M.getZoom()}))}catch(e){}});
+const M=L.map("map",{zoomControl:false,layers:[hybrid]}).setView([41.66,-93.62],12);try{const v=JSON.parse(localStorage.getItem("OIH_view")||"null");if(v&&v.z)M.setView([v.la,v.lo],v.z,{animate:false})}catch(e){}M.on("moveend",()=>{try{const c=M.getCenter();localStorage.setItem("OIH_view",JSON.stringify({la:c.lat,lo:c.lng,z:M.getZoom()}))}catch(e){}});
 const hybridS=L.layerGroup([sum,lab,lab2]);const hybridN=L.layerGroup([ISL("naip_2025_nc",{maxNativeZoom:18}),lab,lab2]);const hybridM=L.layerGroup([ISL("naip_2023_nc",{maxNativeZoom:19}),lab,lab2]);L.control.layers({"Winter Photo":hybrid,"Summer Photo":hybridS,"Street Map":street},null,{position:"bottomleft"}).addTo(M);
-const CL=L.markerClusterGroup({disableClusteringAtZoom:17,maxClusterRadius:z=>z>=15?16:40,spiderfyOnMaxZoom:true,showCoverageOnHover:false,chunkedLoading:true});M.addLayer(CL);
+const CL=L.markerClusterGroup({disableClusteringAtZoom:17,maxClusterRadius:z=>z>=15?16:40,spiderfyOnMaxZoom:true,showCoverageOnHover:false,chunkedLoading:true});
 let on=new Set(DEC.map(d=>d[0]));
 $=id=>document.getElementById(id);
 $("dec").innerHTML=DEC.map(([k,l])=>`<button class="on" data-k="${k}" style="background:${COL[k]}">${l}</button>`).join("");
@@ -78,8 +78,12 @@ function draw(){const q=(/^(?:sheet|page|pg|p|s|#)\s*#?\s*\d{1,3}$/i.test($("q")
   const k=dk(h[2]);const m=L.marker([h[0],h[1]],{icon:L.divIcon({className:"",html:`<span class="yr${k==="e"?" est":""}" style="background:${COL[k]}">${h[2]}</span>`,iconSize:[0,0]})});
   m.bindPopup(()=>pop(h),{maxWidth:300});ms.push(m)}
  window.__MS=ms;CL.clearLayers();CL.addLayers(ms);$("cnt").textContent=`${ms.length.toLocaleString()} buildings shown`;return ms}
-(function(){var C=M.getContainer();C.addEventListener("click",function(ev){var t=ev.target;if(t.closest&&(t.closest(".marker-cluster,.leaflet-popup,.leaflet-control,.leaflet-tooltip")||(t.closest(".leaflet-marker-icon")&&!t.closest(".leaflet-marker-icon").querySelector(".yr,.hnl"))))return;var tight=!!(t.closest&&t.closest(".leaflet-marker-icon")&&t.closest(".leaflet-marker-icon").querySelector(".hnl")),px=tight?3:10,py=tight?4:12;var P=M.mouseEventToContainerPoint(ev),best=null,bd=1e9;(window.__MS||[]).forEach(function(k){var ic=k._icon;if(!ic||!ic.isConnected||!ic.firstChild)return;var p=M.latLngToContainerPoint(k.getLatLng()),dx=Math.abs(p.x-P.x),dy=Math.abs(p.y-P.y),rx=(ic.firstChild.offsetWidth||34)/2+px,ry=(ic.firstChild.offsetHeight||18)/2+py;if(dx>rx||dy>ry)return;var d=Math.hypot(dx/rx,dy/ry);if(d<bd){bd=d;best=k}});if(best){ev.stopImmediatePropagation();ev.preventDefault();best.openPopup()}},true)})();
-let t;$("q").addEventListener("input",()=>{clearTimeout(t);t=setTimeout(()=>{const ms=draw();if(ms.length&&ms.length<2000)M.fitBounds(L.featureGroup(ms).getBounds(),{padding:[40,40],maxZoom:17})},300)});
+(function(){var C=M.getContainer();C.addEventListener("click",function(ev){if(window.LOTMODE)return;var t=ev.target;if(t.closest&&(t.closest(".marker-cluster,.leaflet-popup,.leaflet-control,.leaflet-tooltip")||(t.closest(".leaflet-marker-icon")&&!t.closest(".leaflet-marker-icon").querySelector(".yr,.hnl"))))return;var tight=!!(t.closest&&t.closest(".leaflet-marker-icon")&&t.closest(".leaflet-marker-icon").querySelector(".hnl")),px=tight?3:10,py=tight?4:12;var P=M.mouseEventToContainerPoint(ev),best=null,bd=1e9;(window.__MS||[]).forEach(function(k){var ic=k._icon;if(!ic||!ic.isConnected||!ic.firstChild)return;var p=M.latLngToContainerPoint(k.getLatLng()),dx=Math.abs(p.x-P.x),dy=Math.abs(p.y-P.y),rx=(ic.firstChild.offsetWidth||34)/2+px,ry=(ic.firstChild.offsetHeight||18)/2+py;if(dx>rx||dy>ry)return;var d=Math.hypot(dx/rx,dy/ry);if(d<bd){bd=d;best=k}});if(best){ev.stopImmediatePropagation();ev.preventDefault();best.openPopup()}},true)})();
+// Old houses start hidden. A search that finds houses shows just the matches until the search is cleared.
+let hOn=false,hAuto=false;
+function houses(){const v=hOn||hAuto;window.HOUSES_AUTO=hAuto&&!hOn;if(v!==M.hasLayer(CL))v?M.addLayer(CL):M.removeLayer(CL);document.body.classList.toggle("houses",v);window.dispatchEvent(new Event("houseschange"))}
+window.HOUSES_UI={get on(){return hOn||hAuto},set(v){hOn=!!v;hAuto=false;if(!v){on=new Set(DEC.map(d=>d[0]));document.querySelectorAll("#dec button").forEach(x=>x.classList.add("on"))}houses();draw()}};
+let t;$("q").addEventListener("input",()=>{clearTimeout(t);t=setTimeout(()=>{const v=$("q").value.trim(),md=v.length>1&&!/^(?:sheet|page|pg|p|s|#)\s*#?\s*\d{1,3}[a-z]?$/i.test(v)&&window.SQMODE?SQMODE():"none";hAuto=!hOn&&md!=="none";houses();const ms=draw();if(ms.length&&ms.length<2000&&!(hAuto&&md==="addr"))M.fitBounds(L.featureGroup(ms).getBounds(),{padding:[40,40],maxZoom:17})},300)});
 $("cty").onchange=()=>{const ms=draw();if(ms.length)M.fitBounds(L.featureGroup(ms).getBounds(),{padding:[40,40]})};$("typ").onchange=draw;
 $("loc").onclick=()=>M.locate({setView:true,maxZoom:17});M.on("locationfound",e=>L.circleMarker(e.latlng,{radius:8,color:"#fff",weight:3,fillColor:"#2563eb",fillOpacity:1}).addTo(M));
 draw();
@@ -203,9 +207,11 @@ const polk1950=L.tileLayer("https://tiles.arcgis.com/tiles/zv5PbHd04c1UNAiH/arcg
   pane:"old",minNativeZoom:10,maxNativeZoom:15,maxZoom:20,
   bounds:[[41.42,-93.87],[41.93,-93.30]],attribution:"1950s aerials &copy; Polk County, Iowa"
 });
-const LY={polk1950,key1901,s1957:san1957,s1891:san1891,a1875:ISL("andreas",{pane:"old"}),o1930:ISL("ortho_1930",{pane:"old"}),o1950:ISL("ortho_1950",{pane:"old"}),o1960:ISL("ortho_1960",{pane:"old"}),o1970:ISL("ortho_1970",{pane:"old"}),o1980:ISL("ortho_1980_bw",{pane:"old"}),o1990:ISL("ortho_1990",{pane:"old"}),lid:ISL("lidar_2020_hillshade",{pane:"old"}),lidc:ISL("lidar_2020_color_hillshade",{pane:"old"}),lids:ISL("lidar_2020_dsm_hillshade",{pane:"old"}),glo:ISL("glo_orig_survey",{pane:"old"}),topo:ISL("drg24",{pane:"old"}),dot:ISL("idot_historical_maps",{pane:"old"}),road:MSL("Iowa_Historical_Road_Maps","1",{pane:"old"}),rail:MSL("Iowa_Railroads","",{pane:"old"}),s1901:san,s1901review:sanReviewed,s1884:san84,s1920:san20};
+// Old aerials: two state servers carry the same decades. Each tile tries the Iowa DNR first, then Iowa State.
+const DNR=yr=>{const l=ISL("ortho_"+yr,{pane:"old",attribution:"Aerials &copy; Iowa DNR / Iowa State Univ. GIS Facility"}),isu=l.getTileUrl;l.altUrl=c=>isu.call(l,c);l.getTileUrl=c=>isu.call(l,c).replace(/^.*?\/exportImage\?/,"https://programs.iowadnr.gov/geospatial/rest/services/reference/imagery"+yr+"x/MapServer/export?");return l};
+const LY={polk1950,key1901,s1957:san1957,s1891:san1891,a1875:ISL("andreas",{pane:"old"}),o1930:DNR("1930"),o1950:DNR("1950"),o1960:DNR("1960"),o1970:DNR("1970"),o1980:ISL("ortho_1980_bw",{pane:"old"}),o1990:ISL("ortho_1990",{pane:"old"}),lid:ISL("lidar_2020_hillshade",{pane:"old"}),lidc:ISL("lidar_2020_color_hillshade",{pane:"old"}),lids:ISL("lidar_2020_dsm_hillshade",{pane:"old"}),glo:ISL("glo_orig_survey",{pane:"old"}),topo:ISL("drg24",{pane:"old"}),dot:ISL("idot_historical_maps",{pane:"old"}),road:MSL("Iowa_Historical_Road_Maps","1",{pane:"old"}),rail:MSL("Iowa_Railroads","",{pane:"old"}),s1901:san,s1901review:sanReviewed,s1884:san84,s1920:san20};
 const NOTE={polk1950:"1950s backup · Polk County only. Zoom in to see more detail.",s1901review:"90 approved placements. Sheets 2, 3, 5, 6, 7, 8, 11, 12, 13, 26a, 27, 30, 36, 38, 40, 41, 42, 46, 49, 53, 59a, 59b, 59c, 61a, 61b, 62n, 67, 70a, 71b, 73, 80, 85, 86, 88, 89, 152, 154, 160a, 160b, 161, 162, 163, 166, 170a, 170b, 171, 180, 181, 182, 184, 190, 196, 199, and 227 await human review. Choose 1901 Full Map to compare their originals. 22 provisional unchanged placements await human review: 9, 17, 29, 35, 45, 47, 48, 57a, 60e, 60w, 66, 70b, 74, 75, 76, 78, 82, 83, 84a, 169, 201, and 221a. No coordinate changes; preliminary review is not certification. Small Street alignment remains uncertain near Pennsylvania and E 9th on Sheets 182 and 183.",key1901:"Approximate index for both 1901 volumes. Use printed numbers to find sheets. Positions can be off by a block or more.",s1957:"1957 Des Moines Sanborn • Volumes 1, 1a, 2, 3 and 4. Coverage varies by block.",s1891:"1891 Des Moines Sanborn • OldInsuranceMaps. Partial coverage. Check alignment against lot lines.",s1920:"1920 Sanborn fire maps (Library of Congress). East side, north side and downtown east sheets so far; more being added.",s1884:"1884 Sanborn fire maps: downtown, East Village and nearby (Library of Congress). Positions about ±25 ft.",none:"Pick an old map, then slide to fade. Lot Lines shows property lines (zoom in).",a1875:"1875 Andreas atlas (all of Iowa).",o1930:"1930s aerial photos (all of Iowa).",o1950:"1950s aerial photos (Iowa State Univ. GIS Facility).",o1960:"1960s aerial photos.",o1970:"1970s aerial photos.",o1980:"1980s aerial photos.",o1990:"1990s aerial photos.",lid:"LiDAR 2020 bare-earth hillshade: ground shape with buildings and trees removed. Low spots, old foundations and filled pits can show up.",lidc:"LiDAR 2020 color hillshade: bare-earth ground colored by elevation.",lids:"LiDAR 2020 surface hillshade: includes buildings and trees.",glo:"Original 1840s-50s government land survey plats (GLO).",topo:"USGS topographic maps (7.5 minute).",dot:"Old Iowa DOT county highway maps.",road:"1920 Iowa road map.",rail:"Railroads: active, abandoned and historical lines.",s1901:"1901 Sanborn fire insurance maps (Library of Congress). More areas being added. Lot Lines turned on to compare."};
-const C=L.control({position:"bottomleft"});C.onAdd=function(){const d=L.DomUtil.create("div","omc");d.innerHTML='<div class="pn"><button class="omx" title="Hide" onclick="this.parentNode.parentNode.classList.remove(`open`)">▾</button><div class="bt"><button data-k="none" class="on">Off</button><button data-k="s1957">1957 Sanborn</button><button data-k="s1920">1920 Sanborn</button><button data-k="s1901review">1901 Revised</button><button data-k="s1901">1901 Sanborn</button><button data-k="key1901">1901 Index · Approx.</button><button data-k="s1891">1891 Sanborn</button><button data-k="s1884">1884 Sanborn</button><button data-k="a1875">1875 Atlas</button><button data-k="o1930">1930s Aerial</button><button data-k="o1950">1950s Aerial</button><button data-k="polk1950">1950s Polk backup</button><button data-k="o1960">1960s Aerial</button><button data-k="o1970">1970s Aerial</button><button data-k="o1980">1980s Aerial</button><button data-k="o1990">1990s Aerial</button><button data-k="lid">LiDAR</button><button data-k="lidc">LiDAR Color</button><button data-k="lids">LiDAR Buildings</button><button data-k="glo">1840s Survey</button><button data-k="topo">USGS Topo</button><button data-k="dot">DOT Maps</button><button data-k="road">1920 Roads</button><button data-k="rail">Railroads</button></div><div class="sl"><span>Today</span><input class="omf" type="range" min="0" max="100" value="70"><span>Old</span></div><label style="display:block!important"><input type="checkbox" class="omg"> Lot Lines</label><div class="nt"></div></div><div class="row"><button class="tg om">Overlays</button></div>';L.DomEvent.disableClickPropagation(d);L.DomEvent.disableScrollPropagation(d);return d};M.attributionControl.setPrefix('Research &amp; mapping &copy; 2026 Tyler R. Johnston &middot; Data: Polk County Assessor &middot; <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');C.addTo(M);
+const C=L.control({position:"bottomleft"});C.onAdd=function(){const d=L.DomUtil.create("div","omc");d.innerHTML='<div class="pn"><button class="omx" title="Hide" onclick="this.parentNode.parentNode.classList.remove(`open`)">▾</button><div class="bt"><button data-k="none" class="on">Off</button><button data-k="s1957">1957 Sanborn</button><button data-k="s1920">1920 Sanborn</button><button data-k="s1901review">1901 Revised</button><button data-k="s1901">1901 Sanborn</button><button data-k="key1901">1901 Index</button><button data-k="s1891">1891 Sanborn</button><button data-k="s1884">1884 Sanborn</button><button data-k="a1875">1875 Atlas</button><button data-k="o1930">1930s Aerial</button><button data-k="o1950">1950s Aerial</button><button data-k="polk1950">1950s Aerial (Polk)</button><button data-k="o1960">1960s Aerial</button><button data-k="o1970">1970s Aerial</button><button data-k="o1980">1980s Aerial</button><button data-k="o1990">1990s Aerial</button><button data-k="lid">LiDAR</button><button data-k="lidc">LiDAR Color</button><button data-k="lids">LiDAR Buildings</button><button data-k="glo">1840s Survey</button><button data-k="topo">USGS Topo</button><button data-k="rail">Railroads</button></div><div class="sl"><span>Today</span><input class="omf" type="range" min="0" max="100" value="70"><span>Old</span></div><label style="display:block!important"><input type="checkbox" class="omg"> Lot Lines</label><div class="nt"></div></div><div class="row"><button class="tg om">Overlays</button></div>';L.DomEvent.disableClickPropagation(d);L.DomEvent.disableScrollPropagation(d);return d};M.attributionControl.setPrefix('Research &amp; mapping &copy; 2026 Tyler R. Johnston &middot; Data: Polk County Assessor &middot; <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');C.addTo(M);
 const D=document.querySelector(".omc"),f=D.querySelector(".omf"),nt=D.querySelector(".nt"),lb=D.querySelector("label"),gc=D.querySelector(".omg");nt.textContent=NOTE.none;
 let cur="none";M.createPane("lots");M.getPane("lots").style.zIndex=350;M.getPane("lots").style.pointerEvents="none";const LG=L.layerGroup().addTo(M),SEEN={};let lotOn=false;const PU="https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query";
 let LQ=0;async function lotLoad(){if(!lotOn||M.getZoom()<16)return;const myq=++LQ;const b=M.getBounds();const q=new URLSearchParams({geometry:[b.getWest(),b.getSouth(),b.getEast(),b.getNorth()].join(","),geometryType:"esriGeometryEnvelope",inSR:4326,spatialRel:"esriSpatialRelIntersects",outFields:"OBJECTID",outSR:4326,geometryPrecision:6,returnGeometry:true,f:"json",resultRecordCount:2000});try{const j=await (await fetch(PU,{method:"POST",body:q})).json();if(myq!==LQ)return;const keep=M.getBounds().pad(0.5);LG.eachLayer(l=>{if(!keep.intersects(l.getBounds())){LG.removeLayer(l);delete SEEN[l._oid]}});for(const f of j.features||[]){const id=f.attributes.OBJECTID;if(SEEN[id])continue;SEEN[id]=1;const pg=L.polygon(f.geometry.rings.map(r=>r.map(p=>[p[1],p[0]])),{pane:"lots",color:"#00e5ff",weight:1.6,fill:false,interactive:false});pg._oid=id;pg.addTo(LG)}}catch(e){}}
@@ -219,7 +225,7 @@ overlayStatus.hidden=true;
 document.body.append(overlayStatus);
 const overlayStyle=document.createElement("style");
 overlayStyle.textContent=`
-#overlay-status{position:fixed;bottom:15%;left:50%;transform:translateX(-50%);z-index:2000;background:#18262ef5;color:white;padding:9px 14px;border-radius:18px;font:14px/1.4 system-ui;width:max-content;max-width:80vw;box-shadow:0 2px 9px #0004}
+#overlay-status{position:fixed;top:62px;box-sizing:border-box;left:50%;transform:translateX(-50%);z-index:2000;background:#18262ef5;color:white;padding:9px 14px;border-radius:18px;font:14px/1.4 system-ui;width:max-content;max-width:calc(100vw - 168px);box-shadow:0 2px 9px #0004}
 #overlay-status.busy{pointer-events:none}
 #overlay-status.busy:before{content:"";display:inline-block;width:13px;height:13px;margin-right:8px;vertical-align:-2px;border:2px solid #ffffff55;border-top-color:white;border-radius:50%;animation:overlay-spin .8s linear infinite}
 @keyframes overlay-spin{to{transform:rotate(360deg)}}
@@ -268,7 +274,7 @@ function clearStatus(){
   overlayStatus.replaceChildren();
 }
 function requestTile(coords,done){
-  const img=document.createElement("img"),url=this.getTileUrl(coords);
+  const img=document.createElement("img"),url=this.getTileUrl(coords),alt=this.altUrl&&this.altUrl(coords);
   img.alt="";
   let timer,attempt=0;
   function stop(){
@@ -279,13 +285,13 @@ function requestTile(coords,done){
     attempt++;
     img.onload=()=>{stop();done(null,img)};
     img.onerror=fail;
-    timer=setTimeout(fail,attempt===1?90000:30000);
-    img.src=url;
+    timer=setTimeout(fail,alt?20000:attempt===1?90000:30000);
+    img.src=attempt===2&&alt?alt:url;
   }
   function fail(){
     stop();
     img.removeAttribute("src");
-    if(attempt===1)timer=setTimeout(start,1000+Math.random()*750);
+    if(attempt===1)timer=setTimeout(start,alt?50:1000+Math.random()*750);
     else done(new Error("Overlay tile unavailable"),img);
   }
   img.cancelRequest=stop;
@@ -327,7 +333,7 @@ for(const [key,layer] of Object.entries(LY)){
 function set(k){try{localStorage.setItem("OIH_ov",k)}catch(e){}if(LY[cur])M.removeLayer(LY[cur]);cur=k;if(LY[k])LY[k].addTo(M);P.style.mixBlendMode="normal";P.style.opacity=f.value/100;D.querySelectorAll(".bt button").forEach(b=>b.classList.toggle("on",b.dataset.k===k));D.querySelector(".om").classList.toggle("on",k!=="none");nt.textContent=NOTE[k];if(k==="key1901"&&(!indexBounds.contains(M.getCenter())||M.getZoom()<14))M.setView([41.593,-93.621],14,{animate:false});if(k==="s1957"&&(M.getZoom()<14||!extent1957.contains(M.getCenter())))M.setView([41.5889,-93.62045],16,{animate:false});if(k==="s1891"&&(M.getZoom()<14||!bounds1891.contains(M.getCenter())))M.setView([41.5889,-93.62045],16,{animate:false});if(k==="s1901"||k==="s1901review"){const SB2=L.latLngBounds((k==="s1901review"?REVIEWED1901:SHEETS).flatMap(s=>s.a||s.b));if(!M.getBounds().intersects(SB2)||M.getZoom()<14)M.setView(SB2.getCenter(),Math.max(15,M.getBoundsZoom(SB2)),{animate:false})}}
 window.OV={LY,set,get cur(){return cur},P,D,f,M,B:{hybrid,hybridS,hybridN,hybridM,street}};D.querySelector(".bt").onclick=e=>{const b=e.target.closest("button");if(b)set(b.dataset.k)};
 D.querySelector(".om").onclick=()=>D.classList.toggle("open");
-f.oninput=()=>{P.style.opacity=f.value/100};gc.onchange=sty;sty();try{const k0=localStorage.getItem("OIH_ov");if(k0&&k0!=="none"&&LY[k0])set(k0)}catch(e){};})();</script><script>(function(){var q=document.getElementById('q');var ol=null;var RX=/^(?:sheet|page|pg|p|s|#)\s*#?\s*(\d{1,3})([a-z]?)$/i;
+f.oninput=()=>{P.style.opacity=f.value/100};gc.onchange=sty;sty();try{const k0=localStorage.getItem("OIH_ov");if(k0&&k0!=="none"&&LY[k0]&&D.querySelector('.bt [data-k="'+k0+'"]'))set(k0)}catch(e){};})();</script><script>(function(){var q=document.getElementById('q');var ol=null;var RX=/^(?:sheet|page|pg|p|s|#)\s*#?\s*(\d{1,3})([a-z]?)$/i;
 function sn(e){return +e.id.slice(-4)}
 function corners(a){return [a[0],a[1],[a[1][0]+a[2][0]-a[0][0],a[1][1]+a[2][1]-a[0][1]],a[2]]}
 function on1901(){if(window.OV&&OV.cur==="s1901review")return;var b=document.querySelector('button[data-k="s1901"]');if(b&&!b.classList.contains('on'))b.click()}
@@ -366,25 +372,24 @@ var z1=parseInt(getComputedStyle(P1).zIndex,10);if(!(z1>0))z1=400;
 var k2='none',L2=null;
 var css=document.createElement('style');
 css.textContent=[
-'.omc .omx{display:none!important}',
-'.obar{display:none;background:#fff;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.3);padding:8px 10px;width:calc(100vw - 96px);max-width:470px;font:600 14px system-ui;color:#1c1c1c}',
-'.omc.act .obar{display:block}.omc.act .row{display:none}',
-'.omc.act.mini .obar{display:none}.opill{display:none;align-items:center;gap:6px;border:0;background:#fff;border-radius:18px;box-shadow:0 2px 8px rgba(0,0,0,.3);padding:9px 14px;font:600 14px system-ui;color:#1c1c1c}.omc.act.mini:not(.open) .opill{display:inline-flex}',
-'.omc.open .obar,.omc.open .opill{display:none!important}.omc .omdone{display:none}.omc.act.open .omdone{display:block;width:100%;margin-top:6px;border:0;background:#1f5fbf;color:#fff;border-radius:8px;padding:9px;font:600 14px system-ui}',
-'.obar .r2{justify-content:space-between;flex-wrap:wrap;row-gap:4px}.obar .r2 .add{margin-right:auto}.obar .lt{display:flex;align-items:center;gap:5px;font:600 13px system-ui;color:#333;white-space:nowrap}.obar .lt input{width:18px;height:18px;margin:0}',
-'.obar .l{display:flex;align-items:center;gap:8px;margin:2px 0}',
-'.obar .nm{flex:0 0 auto;max-width:34%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border:1px solid #ccd;background:#f3f5f9;border-radius:8px;padding:8px 10px;font:600 14px system-ui;color:#1c1c1c}',
-'.obar input[type=range]{flex:1 1 auto;min-width:60px;height:30px}',
-'.obar .x{flex:0 0 auto;width:34px;height:34px;border-radius:17px;border:1px solid #ccd;background:#fff;font:700 18px system-ui;color:#555;line-height:30px;padding:0}',
-'.obar .add{border:0;background:none;color:#1f5fbf;font:600 14px system-ui;padding:6px 2px}',
-'.obar .pk{display:none;flex-wrap:wrap;gap:6px;margin-top:6px}.obar.pick .pk{display:flex}',
-'.obar .pk button{border:1px solid #ccd;background:#f7f8fb;border-radius:8px;padding:7px 9px;font:600 13px system-ui;color:#1c1c1c}',
-'.obar .pk button.g{border-color:#1f5fbf}.obar .pk small{display:block;width:100%;color:#666;font-weight:500}',
-'.obar .tip{color:#666;font-weight:500;font-size:12px;margin-top:2px}',
+'.omc .pn,.omc>.row{display:none!important}.omc{background:none!important;box-shadow:none!important;padding:0!important}',
+'.obar,.olist{background:#fff;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.3);padding:10px;width:calc(100vw - 96px);max-width:420px;box-sizing:border-box;font:600 14px system-ui;color:#1c1c1c}.olist{display:none}',
+'.opill{display:none;align-items:center;gap:7px;border:0;background:#fff;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.3);padding:12px 14px;font:600 14px system-ui;color:#1c1c1c;cursor:pointer}.opill i{font-style:normal;font-size:11px}',
+'.omc.mini .obar{display:none}.omc.mini .opill{display:inline-flex}.omc.open .obar,.omc.open .opill{display:none!important}.omc.open .olist{display:flex}',
+'.obar .l{display:flex;align-items:center;gap:8px}.obar .l2{margin-top:8px}',
+'.obar .nm{flex:0 0 auto;max-width:44%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border:1px solid #ccd;background:#f3f5f9;border-radius:8px;padding:9px 10px;font:600 14px system-ui;color:#1c1c1c;cursor:pointer}',
+'.obar .sw{flex:1 1 auto;min-width:60px}.obar input[type=range]{display:block;width:100%;height:24px;margin:0}.obar .ends{display:flex;justify-content:space-between;font:500 10.5px system-ui;color:#666;margin-top:-2px}',
+'.obar .x{flex:0 0 auto;width:34px;height:34px;border-radius:17px;border:1px solid #ccd;background:#fff;font:700 18px system-ui;color:#555;line-height:30px;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center}',
+'.obar .add{display:block;border:0;background:none;color:#1f5fbf;font:600 14px system-ui;padding:8px 2px 2px;cursor:pointer}',
+'.obar.noov .sw1,.obar.noov .x1,.obar.noov .add,.obar.noov .stlw{display:none!important}.obar.noov .n1{flex:1 1 auto;max-width:none;text-align:left}',
+'.obar .tgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(116px,1fr));gap:2px 8px;margin-top:8px;padding-top:6px;border-top:1px solid #eee}',
+'.obar .lt{display:flex;align-items:center;gap:7px;font:600 13px system-ui;color:#333;white-space:nowrap;min-height:34px;border:0;background:none;padding:0;margin:0;cursor:pointer;text-align:left}.obar .lt input{width:18px;height:18px;margin:0;flex:0 0 auto;accent-color:#1f5fbf}.obar .mp1 input{pointer-events:none}',
+'.obar .tip{color:#666;font-weight:500;font-size:12px;margin-top:4px}.obar .tip:empty{display:none}',
+'.olist{flex-direction:column;max-height:min(62vh,560px);padding:0;overflow:hidden}.olist .oh{display:flex;align-items:center;justify-content:space-between;padding:10px 8px 8px 14px;border-bottom:1px solid #e5e5e5;font:700 13px system-ui;letter-spacing:.06em;text-transform:uppercase;color:#555}.olist .oh button{border:0;background:#f1f2f5;border-radius:16px;width:32px;height:32px;font:700 15px system-ui;color:#444;cursor:pointer}',
+'.olist .ob{overflow:auto;padding:4px 6px 8px;-webkit-overflow-scrolling:touch}.olist h4{margin:10px 8px 2px;font:700 12px system-ui;color:#1f5fbf}.olist .ob button{display:block;width:100%;text-align:left;border:0;background:none;padding:9px 10px;border-radius:8px;font:600 14px system-ui;color:#1c1c1c;cursor:pointer}.olist .ob button.on{background:#e8eefb;color:#1f3f8f}.olist small{display:block;font-weight:500;color:#666;font-size:12px}',
 '.tbx{position:fixed;right:10px;top:132px;z-index:1200;display:flex;flex-direction:column;gap:8px}',
-'.tbx button{width:44px;height:44px;border-radius:22px;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}',
-'.tbx svg{width:22px;height:22px;stroke:#1c1c1c;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}',
-'.bpop .bph{font:700 13px system-ui;letter-spacing:.06em;text-transform:uppercase;color:#555;padding:10px 14px 6px;border-bottom:1px solid #e5e5e5;margin-bottom:4px}.bpop{position:fixed;right:62px;top:132px;z-index:1200;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.3);padding:6px;display:none;min-width:210px;font:600 14px system-ui}',
+'.tbx svg{width:24px;height:24px;stroke:#1c1c1c;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}',
+'.bpop .bph{font:700 13px system-ui;letter-spacing:.06em;text-transform:uppercase;color:#555;padding:10px 14px 6px;border-bottom:1px solid #e5e5e5;margin-bottom:4px}.bpop{position:fixed;right:82px;max-width:calc(100vw - 94px);max-height:calc(100vh - 120px);overflow:auto;box-sizing:border-box;top:132px;z-index:1200;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,.3);padding:6px;display:none;min-width:210px;font:600 14px system-ui}',
 '.bpop.on{display:block}.bpop button{display:block;width:100%;text-align:left;border:0;background:none;padding:10px 12px;border-radius:8px;font:600 14px system-ui;color:#1c1c1c}',
 '.bpop button.on{background:#e8eefb;color:#1f3f8f}.bpop small{display:block;font-weight:500;color:#666;font-size:12px}',
 'body.snapmode .leaflet-control-container,body.snapmode .tbx,body.snapmode .bpop,body.snapmode #bar,body.snapmode #loc,body.snapmode #sqp{visibility:hidden!important}',
@@ -406,7 +411,7 @@ css.textContent=[
 '.rbox .opts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 10px;font-size:13px;color:#333}.rbox .opts label{display:flex;align-items:center;gap:5px}',
 '.rbox .rb{display:flex;flex-wrap:wrap;gap:8px}.rbox .rtip{color:#666;font-size:12px;margin-top:8px}.rbox .busy{color:#666;padding:20px;text-align:center}',
 '.yr{position:relative}.yr::before{content:"";position:absolute;left:-10px;right:-10px;top:-12px;bottom:-12px}',
-'#bar{z-index:1300!important}body:has(#mnd.open) .tbx,body:has(#mnd.open) .bpop{visibility:hidden}',
+'#bar{z-index:1300!important}',
 '.leaflet-control-attribution{cursor:pointer;border-radius:8px;margin:0 8px 8px 0!important;max-width:calc(100vw - 20px);font-size:11px!important;line-height:1.35!important;padding:4px 8px!important;box-shadow:0 1px 4px rgba(0,0,0,.25)}',
 '.leaflet-control-attribution.cmin{width:26px;height:26px;border-radius:13px;overflow:hidden;padding:0!important;font-size:0!important;background:rgba(255,255,255,.9)!important}',
 '.leaflet-control-attribution.cmin::before{content:"\u00a9";font:600 15px system-ui;display:block;text-align:center;line-height:26px;color:#333}',
@@ -414,43 +419,70 @@ css.textContent=[
 ].join('');
 document.head.appendChild(css);
 /* ---------------- overlay bar + second layer ---------------- */
-var bar=document.createElement('div');bar.className='obar';
-bar.innerHTML='<div class="l l1"><button class="nm n1" title="Change map"></button><input type="range" class="s1" min="0" max="100"><button class="x mn" title="Make smaller" aria-label="Make smaller"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button><button class="x x1" title="Turn off">×</button></div>'+
-'<div class="l l2" style="display:none"><button class="nm n2" title="Change map"></button><input type="range" class="s2" min="0" max="100" value="60"><button class="x x2" title="Remove">×</button></div>'+
-'<div class="l r2"><button class="add">+ Add another layer</button><label class="lt"><input type="checkbox" class="lt1"> Lot lines</label></div><div class="tip"></div><div class="pk"></div>';
+/* plain descriptions, grouped the same way for the first and second map */
+var GROUPS=[
+ ['Sanborn maps (every building)',[['s1957','Des Moines. Some areas missing.'],['s1920','Des Moines. Some areas missing.'],['s1901review','The corrected 1901 map. Best one to use.'],['s1901','Our first version. Covers more, but less accurate.'],['key1901','Shows which page covers each area. Rough guide only.'],['s1891','Des Moines. Some areas missing.'],['s1884','Downtown and East Village.']]],
+ ['Old photos from the air',[['o1930',''],['o1950',''],['polk1950','Use this if the other 1950s photo will not load.'],['o1960',''],['o1970',''],['o1980',''],['o1990','']]],
+ ['Land and other maps',[['a1875','County maps from the 1875 Andreas atlas.'],['glo','The first government land survey, 1840s to 1850s.'],['lid','Bare ground with trees and buildings removed. Shows dips and rises.'],['lidc','Bare ground, colored by height.'],['lids','Ground with trees and buildings left on.'],['topo','USGS map of hills, streams and roads.'],['rail','Active and abandoned tracks.']]]
+];
+var bar=document.createElement('div');bar.className='obar noov';
+var SL='<div class="ends"><span>Faint</span><span>Solid</span></div></div>';
+bar.innerHTML='<div class="l l1"><button class="nm n1" title="Choose a map"></button><div class="sw sw1"><input type="range" class="s1" min="0" max="100" aria-label="Fade the old map">'+SL+'<button class="x x1" title="Turn off this map" aria-label="Turn off this map">×</button><button class="x mn" title="Make this smaller" aria-label="Make this smaller"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button></div>'+
+'<div class="l l2" style="display:none"><button class="nm n2" title="Choose a second map"></button><div class="sw"><input type="range" class="s2" min="0" max="100" value="60" aria-label="Fade the second map">'+SL+'<button class="x x2" title="Remove the second map" aria-label="Remove the second map">×</button></div>'+
+'<button class="add">+ Add a second map</button>'+
+'<div class="tgs"><label class="lt stlw"><input type="checkbox" class="stl1"> Street names</label><label class="lt"><input type="checkbox" class="lt1"> Lot lines</label><label class="lt"><input type="checkbox" class="h1"> Old houses</label><label class="lt"><input type="checkbox" class="hn1"> House numbers</label><button class="lt mp1"><input type="checkbox" tabindex="-1" aria-hidden="true"> <span>My pins</span></button></div><div class="tip"></div>';
 D.appendChild(bar);
-var pill=document.createElement('button');pill.className='opill';D.appendChild(pill);var GC=D.querySelector('.omg'),LT=null;var dn=document.createElement('button');dn.className='omdone';dn.textContent='Done';var pn=D.querySelector('.pn');if(pn)pn.appendChild(dn);dn.addEventListener('click',function(e){e.stopPropagation();D.classList.remove('open');sync()});pill.addEventListener('click',function(){D.classList.remove('mini');try{localStorage.removeItem('OIH_obmin')}catch(e){}sync()});try{if(localStorage.getItem('OIH_obmin'))D.classList.add('mini')}catch(e){}MP.on('click',function(){if(D.classList.contains('open')&&O.cur!=='none'){D.classList.remove('open');sync()}});
-L.DomEvent.disableClickPropagation(bar);L.DomEvent.disableScrollPropagation(bar);
-var s1=$q('.s1',bar),s2=$q('.s2',bar);LT=$q('.lt1',bar);LT.addEventListener('change',function(){if(GC){GC.checked=LT.checked;GC.dispatchEvent(new Event('change'))}});
+var ol=document.createElement('div');ol.className='olist';D.appendChild(ol);
+var pill=document.createElement('button');pill.className='opill';D.appendChild(pill);
+var GC=D.querySelector('.omg'),slot=1;
+function mini(v){D.classList.toggle('mini',v);try{localStorage.setItem('OIH_obmin',v?'1':'0')}catch(e){}}
+pill.addEventListener('click',function(){mini(false);sync()});
+MP.on('click',function(){if(D.classList.contains('open')){D.classList.remove('open');sync()}});
+L.DomEvent.disableClickPropagation(bar);L.DomEvent.disableScrollPropagation(bar);L.DomEvent.disableClickPropagation(ol);L.DomEvent.disableScrollPropagation(ol);
+var s1=$q('.s1',bar),s2=$q('.s2',bar),LT=$q('.lt1',bar),H1=$q('.h1',bar),HN1=$q('.hn1',bar),MP1=$q('.mp1',bar);
+LT.addEventListener('change',function(){if(GC){GC.checked=LT.checked;GC.dispatchEvent(new Event('change'))}tips()});
+H1.addEventListener('change',function(){window.HOUSES_UI.set(H1.checked)});
+HN1.addEventListener('change',function(){if(window.HNUM)HNUM.set(HN1.checked);tips()});
+MP1.addEventListener('click',function(){if(window.MYPINS)MYPINS.open()});
+window.addEventListener('houseschange',function(){H1.checked=window.HOUSES_UI.on;setTimeout(placeT,0)});
+window.addEventListener('mypinschange',pinBox);
+function pinBox(){var m=window.MYPINS;if(!m)return;$q('input',MP1).checked=m.on;$q('span',MP1).textContent='My pins'+(m.count?' ('+m.count+')':'')}
 function order(){P2.style.zIndex=(pr(k2)>=pr(O.cur))?(z1+1):(z1-1)}
 function removeSecond(){if(L2){MP.removeLayer(L2);L2.options.pane='old'}L2=null;k2='none';try{localStorage.removeItem('OIH_ov2')}catch(e){}}
 function is1901(k){return k==='s1901'||k==='s1901review'}
-function addSecond(k){if(!LY[k]||k===O.cur||(is1901(k)&&is1901(O.cur)))return;removeSecond();L2=LY[k];L2.options.pane='old2';L2.addTo(MP);k2=k;
- var both=GOOD.indexOf(k)<0&&GOOD.indexOf(O.cur)<0;s2.value=both?50:70;P2.style.opacity=s2.value/100;order();try{localStorage.setItem('OIH_ov2',k)}catch(e){}sync()}
-function sync(){var k=O.cur;if(k2!=='none'&&(k==='none'||k===k2||(is1901(k)&&is1901(k2))))removeSecond();
- var act=k!=='none';D.classList.toggle('act',act);if(!act){bar.classList.remove('pick');return}
- $q('.n1',bar).textContent=NM[k]||k;s1.value=O.f.value;if(LT&&GC)LT.checked=GC.checked;pill.innerHTML=(NM[k]||k)+(k2!=='none'?' + '+(NM[k2]||k2):'')+' <span style="font-size:11px">\u25B4</span>';
+/* two full photos just cover each other, so a second map is offered only when one of the two is a line map */
+function pairs(k){return LY[k]&&NM[k]&&k!==O.cur&&!(is1901(k)&&is1901(O.cur))&&(GOOD.indexOf(k)>=0||GOOD.indexOf(O.cur)>=0)}
+function addSecond(k){if(!pairs(k))return;removeSecond();L2=LY[k];L2.options.pane='old2';L2.addTo(MP);k2=k;
+ s2.value=70;P2.style.opacity=.7;order();try{localStorage.setItem('OIH_ov2',k)}catch(e){}sync()}
+function tips(){var z=MP.getZoom(),t='';if(k2!=='none'){var top=pr(k2)>=pr(O.cur)?k2:O.cur;t=NM[top]+' is on top.'}
+ if(HN1.checked&&z<18)t='Zoom in closer to see house numbers.';else if(LT.checked&&z<16)t='Zoom in closer to see lot lines.';
+ $q('.tip',bar).textContent=t}
+function sync(){var k=O.cur,no=k==='none';if(k2!=='none'&&!pairs(k2))removeSecond();
+ D.classList.add('act');bar.classList.toggle('noov',no);
+ $q('.n1',bar).textContent=no?'Choose an old map':NM[k];s1.value=O.f.value;if(GC)LT.checked=GC.checked;
+ pill.innerHTML=(no?'Maps &amp; Pins':NM[k]+(k2!=='none'?' + '+NM[k2]:''))+' <i>\u25B2</i>';
  var has2=k2!=='none';$q('.l2',bar).style.display=has2?'flex':'none';$q('.add',bar).style.display=has2?'none':'block';
- if(has2){$q('.n2',bar).textContent=NM[k2]||k2;order()}
- var tip='';if(has2){var top=pr(k2)>=pr(k)?k2:k;tip=(NM[top]||top)+' is drawn on top. Slide either bar to fade it.';if(GOOD.indexOf(k)<0&&GOOD.indexOf(k2)<0)tip='Both are full photos/maps, so the top one covers the other. Use its slider to blend them.'}
- $q('.tip',bar).textContent=tip}
-function picker(){var k=O.cur,keys=Object.keys(NM).filter(function(x){return x!=='none'&&x!==k&&LY[x]});
- keys.sort(function(a,b){return (GOOD.indexOf(b)>=0)-(GOOD.indexOf(a)>=0)});
- var pk=$q('.pk',bar);pk.innerHTML='<small>Layers marked ★ are line drawings that show well on top of another map.</small>'+keys.map(function(x){var g=GOOD.indexOf(x)>=0;return '<button data-k="'+x+'" class="'+(g?'g':'')+'">'+(g?'★ ':'')+NM[x]+'</button>'}).join('');}
+ if(has2){$q('.n2',bar).textContent=NM[k2];order()}pinBox();tips()}
+function picker(n){slot=n;var c=n===1?O.cur:k2;
+ ol.innerHTML='<div class="oh"><span>'+(n===1?'Old maps':'Second map')+'</span><button class="oc" aria-label="Close">\u2715</button></div><div class="ob">'+
+ (n===1?'<button data-k="none" class="'+(c==='none'?'on':'')+'">None<small>Just today\u2019s map.</small></button>':'')+
+ GROUPS.map(function(g){var it=g[1].filter(function(x){return NM[x[0]]&&LY[x[0]]&&(n===1||pairs(x[0]))});return it.length?'<h4>'+g[0]+'</h4>'+it.map(function(x){return '<button data-k="'+x[0]+'" class="'+(x[0]===c?'on':'')+'">'+NM[x[0]]+(x[1]?'<small>'+x[1]+'</small>':'')+'</button>'}).join(''):''}).join('')+'</div>';
+ D.classList.add('open');var o=$q('.ob .on',ol);if(o)$q('.ob',ol).scrollTop=Math.max(0,o.offsetTop-90)}
+ol.addEventListener('click',function(e){if(e.target.closest('.oc')){D.classList.remove('open');sync();return}var b=e.target.closest('button[data-k]');if(!b)return;
+ if(slot===2){addSecond(b.dataset.k)}else{O.set(b.dataset.k);if(b.dataset.k!=='none')mini(false)}D.classList.remove('open');sync()});
 bar.addEventListener('click',function(e){var t=e.target;
- if(t.closest('.n1')||t.closest('.n2')){bar.classList.remove('pick');D.classList.add('open');return}
- if(t.closest('.mn')){D.classList.add('mini');try{localStorage.setItem('OIH_obmin','1')}catch(e){}return}
- if(t.closest('.x1')){var b=D.querySelector('.bt button[data-k="none"]');if(b)b.click();return}
- if(t.closest('.x2')){removeSecond();sync();return}
- if(t.closest('.add')){picker();bar.classList.toggle('pick');return}
- var pb=t.closest('.pk button');if(pb){bar.classList.remove('pick');addSecond(pb.dataset.k)}});
+ if(t.closest('.n1')){picker(1);return}if(t.closest('.n2')||t.closest('.add')){picker(2);return}
+ if(t.closest('.mn')){mini(true);sync();return}
+ if(t.closest('.x1')){O.set('none');sync();return}
+ if(t.closest('.x2')){removeSecond();sync()}});
 s1.addEventListener('input',function(){O.f.value=s1.value;O.f.dispatchEvent(new Event('input'))});
 s2.addEventListener('input',function(){P2.style.opacity=s2.value/100});
 O.f.addEventListener('input',function(){s1.value=O.f.value});
-function after(){setTimeout(function(){if(O.cur!=='none')D.classList.remove('open');sync()},0)}
-D.querySelector('.bt').addEventListener('click',function(e){if(e.target.closest('button'))after()});
-var oms=D.querySelector('.oms');if(oms)oms.addEventListener('change',after);
-setTimeout(function(){sync();try{var k=localStorage.getItem('OIH_ov2');if(k&&O.cur!=='none')addSecond(k)}catch(e){}if(O.cur!=='none')D.classList.remove('open')},600);
+MP.on('zoomend',tips);
+/* other buttons (search, sheet lookup) can switch the map too */
+new MutationObserver(function(){sync()}).observe(D.querySelector('.bt'),{subtree:true,attributes:true,attributeFilter:['class']});
+var mn0=null;try{mn0=localStorage.getItem('OIH_obmin')}catch(e){}D.classList.toggle('mini',mn0==='1'||(mn0===null&&O.cur==='none'));sync();
+setTimeout(function(){try{var k=localStorage.getItem('OIH_ov2');if(k&&O.cur!=='none')addSecond(k)}catch(e){}sync()},600);
 /* ---------------- background maps ---------------- */
 var BASES=[
  {id:'leaf',n:'Winter Photo',s:'Newest sharp photo, Iowa 2023 to 2025. Bare trees, so you can see the ground. Default.',l:BB.hybrid},
@@ -462,20 +494,24 @@ var BASES=[
  {id:'blank',n:'No Background',s:'Old map only, on plain white.',l:L.layerGroup()}
 ];
 function curBase(){for(var i=0;i<BASES.length;i++)if(BASES[i].l&&MP.hasLayer(BASES[i].l))return BASES[i].id;return ''}
-function setBase(id){BASES.forEach(function(b){if(b.l&&MP.hasLayer(b.l))MP.removeLayer(b.l)});var b=BASES.filter(function(x){return x.id===id})[0];if(b&&b.l){b.l.addTo(MP);if(b.l.bringToBack)b.l.bringToBack()}try{localStorage.setItem('OIH_base3',id)}catch(e){}drawB()}
+function setBase(id,temp){BASES.forEach(function(b){if(b.l&&MP.hasLayer(b.l))MP.removeLayer(b.l)});var b=BASES.filter(function(x){return x.id===id})[0];if(b&&b.l){b.l.addTo(MP);if(b.l.bringToBack)b.l.bringToBack()}if(!temp)try{localStorage.setItem('OIH_base3',id)}catch(e){}drawB();watchB(id)}
+var BW=null;function watchB(id){if(BW)BW();var b=BASES.filter(function(x){return x.id===id})[0];if(!b||!b.l||id==='sum')return;var ls=[];if(b.l.eachLayer)b.l.eachLayer(function(x){if(/Iowa State/.test(x.options.attribution||''))ls.push(x)});if(!ls.length)return;
+ var bad=0,tm=setTimeout(swap,20000);function good(){BW()}function err(){if(++bad>=3)swap()}
+ function swap(){BW();setBase('sum',true);var d=document.createElement('div');d.className='mptoast';d.textContent=b.n+' is not loading right now. Showing Summer Photo.';d.style.bottom='auto';d.style.top=tbx.style.top;d.style.maxWidth='calc(100vw - 168px)';d.style.boxSizing='border-box';document.body.appendChild(d);setTimeout(function(){d.remove()},6000)}
+ BW=function(){clearTimeout(tm);ls.forEach(function(x){x.off('tileload',good);x.off('tileerror',err)});BW=null};ls.forEach(function(x){x.on('tileload',good);x.on('tileerror',err)})}
 var tbx=document.createElement('div');tbx.className='tbx';
-tbx.innerHTML='<button class="tb-b" title="Background map" aria-label="Background map"><svg viewBox="0 0 24 24"><path d="M12 3 2 8l10 5 10-5-10-5z"/><path d="m2 13 10 5 10-5"/><path d="m2 17.5 10 5 10-5"/></svg></button>'+
-'<button class="tb-s" title="Take a picture of the map" aria-label="Take a picture of the map"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="4"/></svg></button>';
+tbx.innerHTML='<button class="tb-b ib" title="Change the background map" aria-label="Change the background map"><svg viewBox="0 0 24 24"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Map type</span></button>'+
+'<button class="tb-s ib" title="Save a picture of the map" aria-label="Save a picture of the map"><svg viewBox="0 0 24 24"><path d="M3 7V4a1 1 0 0 1 1-1h3M17 3h3a1 1 0 0 1 1 1v3M21 17v3a1 1 0 0 1-1 1h-3M7 21H4a1 1 0 0 1-1-1v-3"/><path d="M7 9.5h2l1.2-1.7h3.6L15 9.5h2v6.7H7z"/><circle cx="12" cy="12.7" r="1.8"/></svg><span>Screenshot</span></button>';
 document.body.appendChild(tbx);
 var bp=document.createElement('div');bp.className='bpop';document.body.appendChild(bp);
-function placeT(){var h=document.getElementById('bar');var t=h?Math.round(h.getBoundingClientRect().bottom)+10:132;tbx.style.top=t+'px';bp.style.top=t+'px'}window.addEventListener('resize',function(){setTimeout(placeT,50)});
-function drawB(){var c=curBase();bp.innerHTML='<div class="bph">Background Map</div>'+BASES.map(function(b){return '<button data-b="'+b.id+'" class="'+(b.id===c?'on':'')+'">'+b.n+'<small>'+b.s+'</small></button>'}).join('')}
+function placeT(){var h=document.getElementById('bar');var t=h?Math.round(h.getBoundingClientRect().bottom)+10:132;tbx.style.top=t+'px';bp.style.top=t+'px';['rsb','lotmsg','overlay-status'].forEach(function(i){var e=document.getElementById(i);if(e)e.style.top=t+'px'})}window.placeT=placeT;window.addEventListener('resize',function(){setTimeout(placeT,50)});
+function drawB(){var c=curBase();bp.innerHTML='<div class="bph">Map Type</div>'+BASES.map(function(b){return '<button data-b="'+b.id+'" class="'+(b.id===c?'on':'')+'">'+b.n+'<small>'+b.s+'</small></button>'}).join('')}
 drawB();placeT();setTimeout(placeT,800);
 $q('.tb-b',tbx).onclick=function(){drawB();bp.classList.toggle('on')};
 bp.onclick=function(e){var b=e.target.closest('button[data-b]');if(b){setBase(b.dataset.b);bp.classList.remove('on')}};
 MP.on('click',function(){bp.classList.remove('on')});
 var lc=document.querySelector('.leaflet-control-layers');if(lc)lc.style.display='none';
-try{var b0=localStorage.getItem('OIH_base3')||'leaf';if(!BASES.some(function(b){return b.id===b0}))b0='leaf';if(b0!==curBase())setBase(b0)}catch(e){}
+try{var b0=localStorage.getItem('OIH_base3')||'leaf';if(!BASES.some(function(b){return b.id===b0}))b0='leaf';if(b0!==curBase())setBase(b0);else watchB(b0)}catch(e){}
 /* ---------------- map picture: select area, preview, save / share ---------------- */
 var sb=document.createElement('div');sb.className='snapbar';
 sb.innerHTML='<span class="t">Move the map, then</span><button class="p" data-a="sel">Select area</button><button data-a="all">Whole screen</button><button class="x" data-a="x" aria-label="Cancel">✕</button>';
@@ -581,7 +617,7 @@ function getP(raw){if(CACHE.k===raw)return CACHE.p;var P=parse(raw);NOTE='';STAT
  P.mode=(P.ymin||P.ymax||P.yeq.length||P.neg.length||P.own)?'filter':na?'addr':no?'owner':'none';
  STAT={own:0,addr:0};CACHE={k:raw,p:P};return P}
 function addrAll(h,P){for(var i=0;i<P.w.length;i++){var a=P.w[i].a;if(h._a.indexOf(' '+a+(/\d/.test(a)?' ':''))<0)return false}return true}
-window.SQM=function(h,qv){var P=getP(q.value.trim());if(P.mode==='filter'||P.mode==='owner')return match(h,P);return true};
+window.SQM=function(h,qv){var P=getP(q.value.trim());if(P.mode==='filter'||P.mode==='owner'||(window.HOUSES_AUTO&&P.mode==='addr'))return match(h,P);return true};window.SQMODE=function(){return getP(q.value.trim()).mode};
 var HL=null;function hilite(v){var M=window.OV&&window.OV.M;if(!M)return;if(HL){M.removeLayer(HL);HL=null}if(!v)return;var P=getP(v);if(P.mode!=='addr')return;var pts=[];HS.forEach(function(h){if(match(h,P))pts.push([h[0],h[1]])});if(!pts.length)return;HL=L.layerGroup(pts.slice(0,400).map(function(p){return L.circleMarker(p,{radius:15,color:'#ff2d55',weight:3,fill:false,interactive:false})})).addTo(M);M.fitBounds(L.latLngBounds(pts),{padding:[60,60],maxZoom:18})}
 var htm=null;
 /* ---------- results panel (places, streets, owner note, 1901 text) ---------- */
@@ -672,8 +708,8 @@ var tm=null;function go(){clearTimeout(tm);tm=setTimeout(function(){if(!on||O.cu
 MP.on('moveend zoomend',go);
 var D=O.D;if(D){D.addEventListener('click',function(){setTimeout(go,50)});var oms=D.querySelector('.oms');if(oms)oms.addEventListener('change',function(){setTimeout(go,50)})}
 /* toggle on the overlay bar, next to Lot lines */
-setTimeout(function(){var lt=document.querySelector('.obar .lt');if(!lt)return;var lb=document.createElement('label');lb.className='lt';lb.innerHTML='<input type="checkbox" class="stl1"'+(on?' checked':'')+'> Street names';lt.parentNode.insertBefore(lb,lt);
- lb.querySelector('input').addEventListener('change',function(e){on=e.target.checked;try{localStorage.setItem('OIH_stl',on?'1':'0')}catch(x){}go()})},700);
+(function(){var c=document.querySelector('.obar .stl1');if(!c)return;c.checked=on;c.addEventListener('change',function(){on=c.checked;try{localStorage.setItem('OIH_stl',on?'1':'0')}catch(x){}go()})})();
+new MutationObserver(go).observe(D.querySelector('.bt'),{subtree:true,attributes:true,attributeFilter:['class']});
 setTimeout(go,900);
 })();
 </script><script id="addonpins">(function(){
@@ -744,11 +780,11 @@ L.DomEvent.disableClickPropagation(P);L.DomEvent.disableScrollPropagation(P);
 var FL='all';
 function list(){var ls=P.querySelector('.ls');P.querySelector('.fl').style.display=ME()?'':'none';if(!ME())FL='all';var arr=PINS.filter(function(p){return FL==='all'||p.s===FL}).slice().sort(function(a,b){return (b.m||b.t)-(a.m||a.t)});
  ls.innerHTML=arr.length?arr.map(function(p){return '<div class="it" data-id="'+p.id+'"><span class="dot" style="background:'+(ME()?COL[p.s]:'#1f6fd1')+'"></span><div>'+esc(p.a||(p.la.toFixed(5)+', '+p.lo.toFixed(5)))+'<small>'+(ME()?LBL[p.s]+' · ':'')+dstr(p.t)+(p.n?' · '+esc(p.n.slice(0,70)):'')+'</small></div></div>'}).join(''):'<div class="em">No pins yet.</div>';
- P.querySelector('.tg').textContent=on?'Hide my pins':'Show my pins';sy()}
+ P.querySelector('.tg').textContent=on?'Hide my pins':'Show my pins';cnt();sy()}
 P.addEventListener('click',function(e){var t=e.target;
  if(t.closest('.cl')){P.classList.remove('on');return}
  var f=t.closest('[data-f]');if(f){FL=f.dataset.f;P.querySelectorAll('[data-f]').forEach(function(x){x.classList.toggle('on',x===f)});list();return}
- var it=t.closest('.it');if(it){var p=find(it.dataset.id);P.classList.remove('on');if(!on){on=true;LG.addTo(MP)}MP.setView([p.la,p.lo],Math.max(MP.getZoom(),19));setTimeout(function(){MK[p.id].openPopup()},400);return}
+ var it=t.closest('.it');if(it){var p=find(it.dataset.id);P.classList.remove('on');if(!on){on=true;LG.addTo(MP)}cnt();MP.setView([p.la,p.lo],Math.max(MP.getZoom(),19));setTimeout(function(){MK[p.id].openPopup()},400);return}
  if(t.closest('.tg')){on=!on;if(on)LG.addTo(MP);else MP.removeLayer(LG);try{localStorage.setItem(SHOW,on?'1':'0')}catch(x){}list();return}
  if(t.closest('.sha')){var arr=PINS.filter(function(p){return FL==='all'||p.s===FL});if(!arr.length)return;shareLink(arr,arr.length+' pins');return}
  if(t.closest('.csv')){fileOut('﻿'+csv(PINS),'my-pins.csv','text/csv');return}
@@ -784,11 +820,8 @@ function connect(u){if(!u)return;u=u.trim();
  .catch(function(){msg('Could not connect. Check the address, and that the web app is set to “Anyone”.')})}
 addEventListener('online',function(){sync()});
 (function(){var m=location.hash.match(/pinsync=([^&]+)/);if(!m)return;history.replaceState(null,'',location.pathname+location.search);connect(decodeURIComponent(m[1]))})();document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')sync()});
-function cnt(){var b=document.querySelector('#mnd button[data-a="mypins"]');if(b)b.textContent='My pins ('+PINS.length+')'}
+window.MYPINS={open:openList,get on(){return on},get count(){return PINS.length}};function cnt(){window.dispatchEvent(new Event('mypinschange'))}
 function openList(){list();P.classList.add('on')}
-/* add to the hamburger menu */
-function hook(){var d=document.getElementById('mnd');if(!d||d.querySelector('[data-a="mypins"]'))return;var b=document.createElement('button');b.dataset.a='mypins';d.insertBefore(b,d.firstChild);cnt();b.addEventListener('click',function(e){e.stopPropagation();d.classList.remove('open');openList()})}
-hook();setTimeout(hook,800);
 /* files */
 function fileOut(text,name,type){var f=new File([text],name,{type:type});if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:name}).catch(function(){});return}var a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},2000)}
 function x(s){return String(s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
@@ -822,7 +855,17 @@ function show(){if(q.value.trim()){hide();return}var a=get();if(!a.length){hide(
 q.addEventListener("focus",show);q.addEventListener("click",show);q.addEventListener("input",function(){if(q.value.trim())hide();else show()});
 q.addEventListener("change",function(){save(q.value)});q.addEventListener("keydown",function(e){if(e.key==="Enter"){save(q.value);hide()}});q.addEventListener("blur",function(){save(q.value);setTimeout(hide,150)});
 })();</script><script>(function(){var PU="https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query";
-window.OIHL=async function(la,lo){var fail=function(){var e=document.querySelector(".leaflet-popup .oiha");if(e)e.remove()};try{var u=new URLSearchParams({geometry:lo+","+la,geometryType:"esriGeometryPoint",inSR:"4326",spatialRel:"esriSpatialRelIntersects",outFields:"UNPARCELID,COUNTYNAME",returnGeometry:"false",f:"json"});var j=await (await fetch(PU+"?"+u.toString())).json();var f=(j.features||[])[0];var g=f?String(f.attributes.UNPARCELID||"").replace(/\D/g,""):"";var el=document.querySelector(".leaflet-popup .oiha");if(!el)return;if(f&&/^POLK$/i.test(f.attributes.COUNTYNAME||"")&&/^\d{12}$/.test(g)){el.href="https://polk.iowaassessors.com/parcel/"+g;el.style.opacity=1;el.textContent="Assessor ↗"}else fail()}catch(e){fail()}};
+/* Lot records are a 2017 statewide copy. Retry hiccups, then try the closest lot, and prefer one with a usable Polk record number. */
+window.PARCEL=async function(la,lo){
+ const base={geometry:lo+","+la,geometryType:"esriGeometryPoint",inSR:"4326",spatialRel:"esriSpatialRelIntersects",outFields:"PARCELNUMB,PARCELCLAS,COUNTYNAME,UNPARCELID",returnGeometry:"true",outSR:"4326",geometryPrecision:"6",f:"geojson"};
+ async function ask(extra){let err;for(let i=0;i<3;i++){const c=new AbortController(),t=setTimeout(()=>c.abort(),9000);try{const r=await fetch(PU+"?"+new URLSearchParams(Object.assign({},base,extra)),{signal:c.signal});const j=await r.json();if(!r.ok||j.error||!Array.isArray(j.features))throw new Error("lot service");return j.features}catch(e){err=e}finally{clearTimeout(t)}await new Promise(r=>setTimeout(r,500*(i+1)))}throw err}
+ const gid=f=>{const g=String(f.properties.UNPARCELID||"").replace(/\D/g,"");return /^POLK$/i.test(f.properties.COUNTYNAME||"")&&/^\d{12}$/.test(g)?g:""};
+ const kx=Math.cos(la*Math.PI/180);
+ const far=f=>{let b=1e9;const g=f.geometry;if(!g)return b;(g.type==="Polygon"?[g.coordinates]:g.coordinates).forEach(p=>p.forEach(r=>{for(let i=1;i<r.length;i++){const ax=(r[i-1][0]-lo)*kx,ay=r[i-1][1]-la,dx=(r[i][0]-lo)*kx-ax,dy=r[i][1]-la-ay,n=dx*dx+dy*dy,u=n?Math.max(0,Math.min(1,-(ax*dx+ay*dy)/n)):0;b=Math.min(b,Math.hypot(ax+u*dx,ay+u*dy))}}));return b};
+ let fs=await ask({}),near=false;if(!fs.length){near=true;fs=await ask({distance:"15",units:"esriSRUnit_Meter"});fs.sort((a,b)=>far(a)-far(b))}
+ const f=near?fs[0]:fs.find(gid)||fs[0];return f?{f,gid:gid(f),near}:null};
+window.NEARADDR=async function(la,lo){try{const r=await fetch("https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/reverseGeocode?f=json&featureTypes=PointAddress,StreetAddress&location="+lo+","+la);const a=(await r.json()).address||{};return a.Address||""}catch(e){return ""}};
+window.OIHL=async function(la,lo){var fail=function(){var e=document.querySelector(".leaflet-popup .oiha");if(e)e.remove()};try{var R=await window.PARCEL(la,lo),g=R?R.gid:"";var el=document.querySelector(".leaflet-popup .oiha");if(!el)return;if(g){el.href="https://polk.iowaassessors.com/parcel/"+g;el.style.opacity=1;el.textContent="Assessor ↗"}else fail()}catch(e){fail()}};
 var CO=/\b(llc|inc|trust|estate|corp|co|company|ltd|bank)\b/i,TY=/\b(st|street|ave|avenue|rd|road|dr|drive|blvd|pkwy|ln|lane|ct|court|pl|place|way|ter|cir|hwy)\b|\d+(st|nd|rd|th)\b/i,SP=/\s*(?:&|\band\b|\/|\bat\b)\s*/i;
 document.addEventListener("keydown",function(e){if(e.key!=="Enter")return;var q=document.getElementById("q");if(!q||e.target!==q)return;var t=q.value.trim();var ps=t.split(SP).filter(Boolean);if(ps.length!==2||CO.test(t)||/^\d+\s/.test(ps[0])||!window.RSRUN)return;
 if(TY.test(t)){e.preventDefault();e.stopImmediatePropagation();window.RSRUN(t);return}
@@ -833,22 +876,22 @@ document.addEventListener('click',function(e){
  var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a||e.defaultPrevented)return;
  var u=a.href;if(!/^https?:/i.test(u)||a.hostname===location.hostname)return;
  if(/assess\.co\.polk\.ia\.us/i.test(u)){var d=u.match(/dp=(\d{14})/),v=d&&window.OIHM&&OIHM[d[1]];if(!v)return;u=(typeof v[0]==='string'?'https://polk.iowaassessors.com/parcel/':'https://polk.iowaassessors.com/parcel/gid/')+v[0];a.href=u;e.stopPropagation()}
- try{var m=MP(),p=m&&m._popup;if(p&&m.hasLayer(p)){var ll=p.getLatLng();sessionStorage.setItem('OIH_back',JSON.stringify({la:ll.lat,lo:ll.lng,t:Date.now()}))}}catch(x){}
+ try{var m=MP(),p=m&&m._popup;if(p&&m.hasLayer(p)){var ll=p.getLatLng();sessionStorage.setItem('OIH_back',JSON.stringify({la:ll.lat,lo:ll.lng,t:Date.now(),h:!!(window.HOUSES_UI&&HOUSES_UI.on)}))}}catch(x){}
  a.target='_blank';a.rel='noopener';
  var w=null;try{w=window.open(u,'_blank')}catch(x){}
  if(w){try{w.opener=null}catch(x){}e.preventDefault()}
 },true);
-function back(){try{var b=JSON.parse(sessionStorage.getItem('OIH_back')||'null');sessionStorage.removeItem('OIH_back');if(!b||Date.now()-b.t>3600000)return;var m=MP();if(!m)return setTimeout(back,500);if(m._popup&&m.hasLayer(m._popup))return;var ll=L.latLng(b.la,b.lo);m.setView(ll,Math.max(m.getZoom(),17),{animate:false});setTimeout(function(){var best=null,bd=3;m.eachLayer(function(l){if(l.getLatLng&&l.getPopup&&l.getPopup()){var d=m.distance(l.getLatLng(),ll);if(d<bd){bd=d;best=l}}});if(best)best.openPopup()},900)}catch(x){}}
+function back(){try{var b=JSON.parse(sessionStorage.getItem('OIH_back')||'null');sessionStorage.removeItem('OIH_back');if(!b||Date.now()-b.t>3600000)return;var m=MP();if(!m)return setTimeout(back,500);if(m._popup&&m.hasLayer(m._popup))return;if(b.h&&window.HOUSES_UI)HOUSES_UI.set(true);var ll=L.latLng(b.la,b.lo);m.setView(ll,Math.max(m.getZoom(),17),{animate:false});setTimeout(function(){var best=null,bd=3;m.eachLayer(function(l){if(l.getLatLng&&l.getPopup&&l.getPopup()){var d=m.distance(l.getLatLng(),ll);if(d<bd){bd=d;best=l}}});if(best)best.openPopup()},900)}catch(x){}}
 window.addEventListener('pageshow',function(){setTimeout(back,1500)});
 })();
 </script>
 </body>
-<script>(function(){let dp=null;M.on("contextmenu_old",e=>{const la=e.latlng.lat.toFixed(6),lo=e.latlng.lng.toFixed(6);if(dp)M.removeLayer(dp);dp=L.marker(e.latlng).addTo(M);dp.bindPopup('<div style="font:13px system-ui;min-width:170px"><b>Dropped pin</b><div style="color:#666;font-size:11px;margin:2px 0 8px">'+la+', '+lo+'</div><div style="display:flex;flex-direction:column;gap:6px"><a href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+la+','+lo+'" target="_blank" rel="noopener">Street View here</a><a href="https://earth.google.com/web/@'+la+','+lo+',300a,250d,35y,0h,45t,0r" target="_blank" rel="noopener">Google Earth (3D)</a><a href="https://www.google.com/maps/search/?api=1&query='+la+','+lo+'" target="_blank" rel="noopener">Google Maps</a><a href="#" onclick="return false" class="dprm">Remove pin</a></div></div>').openPopup();dp.on("popupopen",()=>{const r=document.querySelector(".dprm");if(r)r.onclick=()=>{M.removeLayer(dp);dp=null;return false}});const r=document.querySelector(".dprm");if(r)r.onclick=()=>{M.removeLayer(dp);dp=null;return false}})})();</script><style>#cty,#typ,#cnt{display:none!important}#mnu{flex:0 0 auto;width:44px;border:0;border-radius:10px;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.3);font:600 20px system-ui;color:#111;cursor:pointer}#mnd{position:absolute;right:0;top:52px;z-index:1001;background:#fff;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.35);padding:6px;display:none;min-width:170px}#mnd.open{display:block}#mnd button{display:block;width:100%;text-align:left;border:0;background:none;padding:10px 12px;font:600 14px system-ui;color:#111;border-radius:6px;cursor:pointer}#mnd button:hover{background:#f1f1f1}#bar .row{position:relative}</style>
-<script>(function(){const r=document.querySelector("#bar .row");const b=document.createElement("button");b.id="mnu";b.setAttribute("aria-label","Menu");b.textContent="☰";r.appendChild(b);const d=document.createElement("div");d.id="mnd";d.innerHTML='<button data-a="pins">Hide pins</button><button data-a="hn">Hide house numbers</button><button data-a="dl">Download data</button>';let BK=null;const getBK=async()=>{let t=await (await fetch(location.pathname+"?b="+Date.now())).text();const i=t.lastIndexOf("</html>");if(i>0)t=t.slice(0,i+7)+"\n";BK=t};b.addEventListener("click",()=>{if(!BK)getBK()});setTimeout(()=>{d.querySelector('[data-a=dl]').onclick=()=>{if(!BK){alert("Preparing the backup, tap Download backup again in a few seconds.");getBK();return}d.classList.remove("open");const nm="iowa-old-houses-"+new Date().toISOString().slice(0,10)+".html";const f=new File([BK],nm,{type:"text/html"});if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:nm}).catch(()=>{});return}const u=URL.createObjectURL(f);const x=document.createElement("a");x.href=u;x.download=nm;document.body.appendChild(x);x.click();setTimeout(()=>URL.revokeObjectURL(u),8000)}},0);r.appendChild(d);b.onclick=e=>{e.stopPropagation();d.classList.toggle("open")};document.addEventListener("click",e=>{if(!d.contains(e.target))d.classList.remove("open")});d.querySelector('[data-a=pins]').onclick=e=>{const on=M.hasLayer(CL);if(on)M.removeLayer(CL);else M.addLayer(CL);e.target.textContent=on?"Show pins":"Hide pins";d.classList.remove("open")};L.DomEvent.disableClickPropagation(r)})();</script><style>.hnl{color:#fff;font:700 11px system-ui;text-shadow:0 0 2px #000,0 0 3px #000,0 0 1px #000;white-space:nowrap;transform:translate(-50%,9px);pointer-events:auto;cursor:pointer;padding:2px 3px}.omx{position:absolute;top:4px;right:4px;border:0;background:#eee;border-radius:6px;width:26px;height:22px;font:700 14px system-ui;cursor:pointer;color:#333;line-height:20px;padding:0}.omc{position:relative}</style><script>(function(){M.createPane("hnums");const HP=M.getPane("hnums");HP.style.zIndex=650;HP.style.pointerEvents="none";const G=L.layerGroup().addTo(M);const SEEN={};let on=true;const SU="https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/USA_Structures_View/FeatureServer/0/query";
+<script>(function(){let dp=null;M.on("contextmenu_old",e=>{const la=e.latlng.lat.toFixed(6),lo=e.latlng.lng.toFixed(6);if(dp)M.removeLayer(dp);dp=L.marker(e.latlng).addTo(M);dp.bindPopup('<div style="font:13px system-ui;min-width:170px"><b>Dropped pin</b><div style="color:#666;font-size:11px;margin:2px 0 8px">'+la+', '+lo+'</div><div style="display:flex;flex-direction:column;gap:6px"><a href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+la+','+lo+'" target="_blank" rel="noopener">Street View here</a><a href="https://earth.google.com/web/@'+la+','+lo+',300a,250d,35y,0h,45t,0r" target="_blank" rel="noopener">Google Earth (3D)</a><a href="https://www.google.com/maps/search/?api=1&query='+la+','+lo+'" target="_blank" rel="noopener">Google Maps</a><a href="#" onclick="return false" class="dprm">Remove pin</a></div></div>').openPopup();dp.on("popupopen",()=>{const r=document.querySelector(".dprm");if(r)r.onclick=()=>{M.removeLayer(dp);dp=null;return false}});const r=document.querySelector(".dprm");if(r)r.onclick=()=>{M.removeLayer(dp);dp=null;return false}})})();</script><style>#cty,#typ,#cnt{display:none!important}#bar .row{position:relative}</style>
+<style>.hnl{color:#fff;font:700 11px system-ui;text-shadow:0 0 2px #000,0 0 3px #000,0 0 1px #000;white-space:nowrap;transform:translate(-50%,9px);pointer-events:auto;cursor:pointer;padding:2px 3px}.omx{position:absolute;top:4px;right:4px;border:0;background:#eee;border-radius:6px;width:26px;height:22px;font:700 14px system-ui;cursor:pointer;color:#333;line-height:20px;padding:0}.omc{position:relative}</style><script>(function(){M.createPane("hnums");const HP=M.getPane("hnums");HP.style.zIndex=650;HP.style.pointerEvents="none";const G=L.layerGroup().addTo(M);const SEEN={};let on=false;const SU="https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/USA_Structures_View/FeatureServer/0/query";
 function vis(){const v=on&&M.getZoom()>=18;HP.style.display=v?"":"none";return v}
 async function load(){if(!vis())return;const b=M.getBounds();const q=new URLSearchParams({geometry:[b.getWest(),b.getSouth(),b.getEast(),b.getNorth()].join(","),geometryType:"esriGeometryEnvelope",inSR:4326,spatialRel:"esriSpatialRelIntersects",outFields:"PROP_ADDR,SQMETERS",returnGeometry:false,returnCentroid:true,outSR:4326,f:"json",resultRecordCount:2000});try{const j=await (await fetch(SU,{method:"POST",body:q})).json();const best={};for(const f of j.features||[]){const a=f.attributes.PROP_ADDR||"",n=a.split(" ")[0],m=f.attributes.SQMETERS||0;if(!/^\d/.test(n)||m<45||!f.centroid)continue;const k=a;if(!best[k]||best[k].m<m)best[k]={n,m,c:f.centroid}}for(const k in best){if(SEEN[k])continue;SEEN[k]=1;const o=best[k];L.marker([o.c.y,o.c.x],{pane:"hnums",interactive:true,keyboard:false,icon:L.divIcon({className:"",html:'<div class="hnl">'+o.n+'</div>',iconSize:[0,0]})}).on("click",ev=>{const la=o.c.y.toFixed(6),lo=o.c.x.toFixed(6);L.popup({offset:[0,12]}).setLatLng([o.c.y,o.c.x]).setContent('<b>'+o.n+'</b><br><a target="_blank" href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+la+','+lo+'">Street View ↗</a> · <a target="_blank" href="https://www.google.com/maps/search/?api=1&query='+la+','+lo+'">Google Maps ↗</a><br><a class="oiha" target="_blank" rel="noopener" href="#" style="opacity:.5">Assessor …</a>').openOn(M);window.OIHL&&window.OIHL(o.c.y,o.c.x);L.DomEvent.stopPropagation(ev)}).addTo(G)}}catch(e){}}
 M.on("moveend zoomend",load);load();
-setTimeout(()=>{const btn=document.querySelector('#mnd [data-a=hn]');if(btn)btn.onclick=e=>{on=!on;e.target.textContent=on?"Hide house numbers":"Show house numbers";document.getElementById("mnd").classList.remove("open");load();vis()}},0)})();</script><script>(function(){
+window.HNUM={get on(){return on},set(v){on=!!v;load();vis()}};vis();})();</script><script>(function(){
 var O=window.OV;if(!O||!O.M||!window.L)return;var MP=O.M;
 var U='https://services.arcgis.com/HT7H9QGiZQoRJDpJ/arcgis/rest/services/Street_Centerlines_view/FeatureServer/0/query';
 var AB={street:'st',str:'st',avenue:'ave',av:'ave',drive:'dr',court:'ct',place:'pl',road:'rd',lane:'ln',boulevard:'blvd',parkway:'pkwy',terrace:'ter',circle:'cir',highway:'hwy',north:'n',south:'s',east:'e',west:'w',northeast:'ne',northwest:'nw',southeast:'se',southwest:'sw',mount:'mt',saint:'st',
@@ -910,28 +953,33 @@ window.ROADS={run:run,showStreet:showStreet,names:names,crossPts:crossPts};
 })();</script><script>(function(){
 var O=window.OV;if(!O||!O.M||!window.L)return;var MP=O.M;
 var PU='https://services3.arcgis.com/kd9gaiUExYqUbnoq/ArcGIS/rest/services/Iowa_Parcels_2017/FeatureServer/0/query';
-var css=document.createElement('style');css.textContent='.tbx .tb-l.on{background:#1e6dff}.tbx .tb-l.on svg{stroke:#fff}.tb-l svg{width:22px;height:22px;stroke:#1c1c1c;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#lotmsg{position:fixed;z-index:1250;left:50%;transform:translateX(-50%);top:84px;background:#1e6dff;color:#fff;font:600 13px system-ui,-apple-system,sans-serif;padding:7px 12px;border-radius:16px;display:none;box-shadow:0 2px 8px rgba(0,0,0,.3)}#lotmsg.on{display:block}.lotp a{display:inline-block;margin:6px 10px 0 0;font-weight:700}.lotp .c{font-size:12px;color:#555}';
+var css=document.createElement('style');css.textContent='.tbx .tb-l.on{background:#1e6dff}.tbx .tb-l.on svg{stroke:#fff}.tbx .tb-l.on{color:#fff}.tb-l svg{width:22px;height:22px;stroke:#1c1c1c;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#lotmsg{position:fixed;z-index:1250;left:50%;transform:translateX(-50%);top:84px;background:#1e6dff;color:#fff;font:600 13px system-ui,-apple-system,sans-serif;padding:7px 12px;border-radius:16px;display:none;box-shadow:0 2px 8px rgba(0,0,0,.3)}#lotmsg.on{display:block}.lotp a{display:inline-block;margin:6px 10px 0 0;font-weight:700}.lotp .c{font-size:12px;color:#555}';
 document.head.appendChild(css);
 var tbx=document.querySelector('.tbx');if(!tbx)return;
-var on=false,hl=null,pane=MP.createPane('lotp');pane.style.zIndex=635;pane.style.pointerEvents='none';
+var on=false,hl=null,seq=0,pane=MP.createPane('lotp');pane.style.zIndex=635;pane.style.pointerEvents='none';
 var note=document.createElement('div');note.id='lotmsg';note.textContent='Tap any lot to open its assessor record';document.body.appendChild(note);
-var b=document.createElement('button');b.className='tb-l';b.title='Tap a lot to open its record';b.setAttribute('aria-label','Tap a lot to open its assessor record');b.innerHTML='<svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M4 12h16M12 5v14"/></svg>';
-b.onclick=function(){on=!on;b.classList.toggle('on',on);note.classList.toggle('on',on);if(!on&&hl){MP.removeLayer(hl);hl=null;MP.closePopup()}};tbx.appendChild(b);
+var b=document.createElement('button');b.className='tb-l ib';b.title='Look up the record for any lot';b.setAttribute('aria-label','Tap a lot to open its assessor record');b.innerHTML='<svg viewBox="0 0 24 24"><path d="M14 21H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h9l4 4v3"/><path d="M8 9h5M8 13h3"/><circle cx="16" cy="16" r="3.2"/><path d="m18.5 18.5 2.8 2.8"/></svg><span>Lot record</span>';
+b.onclick=function(){on=!on;b.classList.toggle('on',on);note.classList.toggle('on',on);window.LOTMODE=on;if(window.placeT)placeT();if(!on&&hl){MP.removeLayer(hl);hl=null;MP.closePopup()}};tbx.appendChild(b);
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 MP.getContainer().addEventListener('click',async function(ev){
- if(!on)return;var t=ev.target;if(t.closest&&t.closest('.leaflet-control,.leaflet-popup,.tbx,#rsb,#bar,.bpop,#loc,.marker-cluster,.leaflet-marker-icon'))return;
+ if(!on)return;var t=ev.target;if(t.closest&&t.closest('.leaflet-control,.leaflet-popup,.tbx,#rsb,#bar,.bpop,#loc,.marker-cluster'))return;
+ var ic=t.closest&&t.closest('.leaflet-marker-icon');if(ic&&!ic.querySelector('.hnl'))return;
+ if(MP.dragging&&MP.dragging.moved&&MP.dragging.moved())return;
  ev.stopImmediatePropagation();ev.preventDefault();
- var ll=MP.mouseEventToLatLng(ev);
- try{var u=new URLSearchParams({geometry:ll.lng+','+ll.lat,geometryType:'esriGeometryPoint',inSR:'4326',spatialRel:'esriSpatialRelIntersects',outFields:'PARCELNUMB,PARCELCLAS,COUNTYNAME,UNPARCELID',returnGeometry:'true',outSR:'4326',geometryPrecision:'6',f:'geojson'});
-  var j=await (await fetch(PU+'?'+u.toString())).json();var f=(j.features||[])[0];
-  if(hl){MP.removeLayer(hl);hl=null}
-  if(!f){L.popup().setLatLng(ll).setContent('<div class="lotp">No parcel found here.</div>').openOn(MP);return}
-  var p=f.properties,dp=p.PARCELNUMB||'',cty=String(p.COUNTYNAME||'');
-  hl=L.geoJSON(f.geometry,{pane:'lotp',style:{color:'#fff',weight:5,fill:false,opacity:.95},interactive:false}).addTo(MP);
-  L.geoJSON(f.geometry,{pane:'lotp',style:{color:'#1e6dff',weight:3,fill:true,fillColor:'#1e6dff',fillOpacity:.12},interactive:false}).addTo(hl);
-  var la=ll.lat.toFixed(6),lo=ll.lng.toFixed(6),html='<div class="lotp"><b>Parcel '+esc(dp)+'</b><div class="c">'+esc(String(p.PARCELCLAS||'').toLowerCase())+(cty?' · '+esc(cty.charAt(0)+cty.slice(1).toLowerCase())+' County':'')+'</div>';
-  var ug=String(p.UNPARCELID||'').replace(/\D/g,'');if(/^POLK$/i.test(cty)&&/^\d{12}$/.test(ug))html+='<a target="_blank" rel="noopener" href="https://polk.iowaassessors.com/parcel/'+ug+'">Assessor record ↗</a>';
-  html+='<a target="_blank" rel="noopener" href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+la+','+lo+'">Street View ↗</a></div>';
-  L.popup({offset:[0,0]}).setLatLng(ll).setContent(html).openOn(MP)}catch(e){L.popup().setLatLng(ll).setContent('<div class="lotp">Lot lookup failed. Try again.</div>').openOn(MP)}
+ var ll=MP.mouseEventToLatLng(ev),my=++seq,la=ll.lat.toFixed(6),lo=ll.lng.toFixed(6);
+ var gv='<a target="_blank" rel="noopener" href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+la+','+lo+'">Street View ↗</a>';
+ function find(a){return a?'<a target="_blank" rel="noopener" href="https://www.assess.co.polk.ia.us/?straddr__address='+encodeURIComponent(a)+'">Search assessor by address ↗</a>':''}
+ var pop=L.popup({offset:[0,0],minWidth:210,maxWidth:250,autoPanPaddingTopLeft:[12,110],autoPanPaddingBottomRight:[84,20]}).setLatLng(ll).setContent('<div class="lotp">Looking up this lot…</div>').openOn(MP);
+ if(hl){MP.removeLayer(hl);hl=null}
+ var ad=window.NEARADDR(ll.lat,ll.lng),R=null,bad=false;
+ try{R=await window.PARCEL(ll.lat,ll.lng)}catch(e){bad=true}
+ var a=await Promise.race([ad,new Promise(function(r){setTimeout(function(){r('')},5000)})]);
+ if(my!==seq||!on||!MP.hasLayer(pop))return;
+ if(!R){pop.setContent('<div class="lotp"><b>'+(a?'Near '+esc(a):bad?'The lot service is not answering':'No lot here')+'</b><div class="c">'+(bad?'Lot records did not load. Tap again in a minute.':'This may be a street, river or rail land.')+'</div>'+find(a)+gv+'</div>');return}
+ var f=R.f,p=f.properties,cty=String(p.COUNTYNAME||'');
+ if(f.geometry){hl=L.geoJSON(f.geometry,{pane:'lotp',style:{color:'#fff',weight:5,fill:false,opacity:.95},interactive:false}).addTo(MP);
+ L.geoJSON(f.geometry,{pane:'lotp',style:{color:'#1e6dff',weight:3,fill:true,fillColor:'#1e6dff',fillOpacity:.12},interactive:false}).addTo(hl)}
+ pop.setContent('<div class="lotp"><b>'+(a?'Near '+esc(a):'Lot '+esc(p.PARCELNUMB||''))+'</b><div class="c">'+(R.near?'Closest lot to your tap · ':'')+esc(String(p.PARCELCLAS||'').toLowerCase())+(cty?' · '+esc(cty.charAt(0)+cty.slice(1).toLowerCase())+' County':'')+'</div>'+
+  (R.gid?'<a target="_blank" rel="noopener" href="https://polk.iowaassessors.com/parcel/'+R.gid+'">Assessor record ↗</a>':'')+gv+(/^POLK$/i.test(cty)&&a?'<div class="c" style="margin-top:8px">'+(R.gid?'Record missing? The lot may have changed since 2017.':'No record number for this lot.')+'</div>'+find(a):'')+'</div>')
 },true);
 })();</script><script>(function(){var NEW="https://polk.iowaassessors.com/search/res/",GB="https://polk.iowaassessors.com/parcel/gid/";window.OIHM={};try{fetch("gidmap.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){window.OIHM=j}).catch(function(){})}catch(e){}window.OIHP=function(card){var m=(card||"").match(/dp=(\d{14})/);var v=m&&window.OIHM[m[1]];return v&&v[1]?{u:(typeof v[0]=="string"?"https://polk.iowaassessors.com/parcel/":GB)+v[0],i:"https://azurephotos.camavision.com/"+v[1]+"/750"}:null};var AI=null;function byAddr(a){if(!AI){AI={};try{(window.HOUSES||[]).forEach(function(h){var m=(h[11]||"").match(/dp=(\d{14})/);if(m&&h[3])AI[String(h[3]).toUpperCase().trim()]=m[1]})}catch(e){}}return AI[a.toUpperCase().trim()]}function toast(m){var t=document.getElementById("oihT");if(!t){t=document.createElement("div");t.id="oihT";t.style.cssText="position:fixed;left:50%;bottom:76px;transform:translateX(-50%);max-width:88%;background:#222;color:#fff;padding:10px 14px;border-radius:10px;font:14px/1.3 system-ui,sans-serif;z-index:99999;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.4)";document.body.appendChild(t)}t.textContent=m;t.style.display="block";clearTimeout(t._h);t._h=setTimeout(function(){t.style.display="none"},7000)}function copy(s){try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s)["catch"](function(){})}else{throw 0}}catch(e){try{var x=document.createElement("textarea");x.value=s;x.style.cssText="position:fixed;opacity:0";document.body.appendChild(x);x.select();document.execCommand("copy");x.remove()}catch(e2){}}}function pin(dp){return dp.slice(0,3)+"/"+dp.slice(3,8)+"-"+dp.slice(8,11)+"-"+dp.slice(11)}function OT(u){var a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener";a.style.display="none";document.body.appendChild(a);a.click();setTimeout(function(){a.remove()},500)}function go(txt,msg){copy(txt);toast(msg);OT(NEW)}function direct(dp){var v=window.OIHM[dp];if(v){OT((typeof v[0]=="string"?"https://polk.iowaassessors.com/parcel/":GB)+v[0]);return true}return false}document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href*=\"assess.co.polk.ia.us\"]"):null;if(!a)return;e.preventDefault();e.stopPropagation();var h=a.getAttribute("href")||"";var m=h.match(/straddr__address=([^&]*)/);var d=h.match(/dp=(\d{14})/);if(d&&direct(d[1]))return;if(m){var ad=decodeURIComponent(m[1].replace(/\+/g," "));var dp2=byAddr(ad);if(dp2&&direct(dp2))return;go(ad,"Address copied: "+ad+". Agree on the Assessor page, then paste it into Address.")}else if(d){go(pin(d[1]),"Parcel number copied: "+pin(d[1])+". Agree on the Assessor page, then paste it into Parcel Number.")}else{var p=a.closest(".pop");var el=p&&p.querySelector(".a");var ad2=el?el.textContent.trim():"";go(ad2,ad2?"Address copied: "+ad2+". Agree on the Assessor page, then paste it into Address.":"Opening the Assessor search.")}},true)})();</script></html>

@@ -402,3 +402,15 @@ The automatic trimming splits two overlapping pages halfway between their centre
 Best test of a 1920 placement: today's county parcels (the map's Lot lines layer, Iowa_Parcels_2017 FeatureServer). Work-page code in POST20: parcelsFor(n), getMask2(n) (thin dark lines, page-edge borders erased), pfield (per-block profile of drawn lines across each parcel edge), pfCons/pfSolveT (consensus shift), getB + rowTest (drawn lines and coloured houses landing in today's streets), runPT (all pages, results in localStorage PT1, decisions DEC1).
 
 Rules learned: only slide the page (no turn/stretch, those fit to noise). Reject any move of 6 m or more: today's lots are 50 ft wide, so the fit can lock onto the next lot (13-16 m jumps). Accept a 1-6 m move only if fewer drawn lines and fewer houses fall in today's streets; on tinted (brownish) scans the house test is blind, so only small moves there. Old placement kept in STAT[n].aPrevPL. The neighbour-edge check (LMAP2/seam2/seamAll) gave mostly false alarms; do not act on it without looking.
+
+## Map controls cleanup · January 1, 2027
+
+Tyler asked for a simpler map. Keep these when editing `index.html`:
+
+- House pins, house numbers and My pins always start off on load. From scripts: `HOUSES_UI.set(true)`, `HNUM.set(true)`, `MYPINS.open()`. The `HOUSES` data is unchanged. The decade buttons show only while house pins show.
+- A search that finds houses shows just its matches until the search is cleared.
+- The old menu, Download data and zoom buttons are gone on purpose. Everything is in the bottom panel (`.obar`) and its list (`.olist`, `GROUPS`).
+- `NOTE` text is still updated by the sheet work but is no longer shown to visitors. Plain descriptions live in `GROUPS`.
+- 1930s, 1950s, 1960s and 1970s aerials load from the Iowa DNR (`programs.iowadnr.gov/geospatial/rest/services/reference/imagery1930x` and so on), and each tile falls back to Iowa State. Iowa State image services returned error 500 on January 1, 2027. The 1980s, 1990s, LiDAR, survey, atlas and topo layers still have only Iowa State.
+- If the Winter Photo, Summer 2025 or other Iowa State background fails, the map shows Summer Photo for that visit without changing the saved choice.
+- Lot lookup uses a statewide 2017 copy of parcels. `PARCEL()` retries, prefers a usable Polk number and falls back to the closest lot, and the popup offers an address search because lots may have changed.
