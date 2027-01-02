@@ -423,3 +423,10 @@ Tyler asked for a simpler map. Keep these when editing `index.html`:
 - Slider ends read Today and the map's year. Do not bring back Faint/Solid.
 - Map type names are short: season and year plus a few words. Spring 2026 first, Summer 2017 second.
 - Locate asks the browser the way the original button did, then tries precise GPS, and always says what happened.
+
+### Credits page · January 1, 2027
+
+- The © button opens a credits page (`#credp`). The Leaflet strip is hidden, but every layer must still set `attribution`: the page lists what is showing now, and saved pictures print it.
+- When a source is added, add it to `BODY` in the credits code too. The year updates itself.
+- Library of Congress Sanborn scans are public domain: credit them, no ©. OldInsuranceMaps.net layers are CC0; they ask for the Library of Congress credit line and volunteer names.
+- City of Des Moines street centerlines are marked all rights reserved.
