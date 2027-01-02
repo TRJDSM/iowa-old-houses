@@ -414,3 +414,12 @@ Tyler asked for a simpler map. Keep these when editing `index.html`:
 - 1930s, 1950s, 1960s and 1970s aerials load from the Iowa DNR (`programs.iowadnr.gov/geospatial/rest/services/reference/imagery1930x` and so on), and each tile falls back to Iowa State. Iowa State image services returned error 500 on January 1, 2027. The 1980s, 1990s, LiDAR, survey, atlas and topo layers still have only Iowa State.
 - If the Winter Photo, Summer 2025 or other Iowa State background fails, the map shows Summer Photo for that visit without changing the saved choice.
 - Lot lookup uses a statewide 2017 copy of parcels. `PARCEL()` retries, prefers a usable Polk number and falls back to the closest lot, and the popup offers an address search because lots may have changed.
+
+### Controls rework · January 1, 2027 (evening)
+
+- One tools button (`#tools`) beside the search opens `.tbx` with Map type, Screenshot and Lot record. It turns blue while lot lookup is on.
+- `#loc` and the collapsed copyright button are both 48 px circles, stacked bottom right. `--ah` holds the copyright box height so the pin stays above it.
+- The bottom panel has three sizes set by `size()` and saved in `OIH_panel`: `full` (all options), `slim` (map name, Revised/Original switch for 1901, slider) and `mini` (just the button). Slim must open by itself when a map is picked, and the slider must stay usable there. Tyler relies on this.
+- Slider ends read Today and the map's year. Do not bring back Faint/Solid.
+- Map type names are short: season and year plus a few words. Spring 2026 first, Summer 2017 second.
+- Locate asks the browser the way the original button did, then tries precise GPS, and always says what happened.
