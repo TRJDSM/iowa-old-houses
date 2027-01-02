@@ -419,7 +419,7 @@ Tyler asked for a simpler map. Keep these when editing `index.html`:
 
 - One tools button (`#tools`) beside the search opens `.tbx` with Map type, Screenshot and Lot record. It turns blue while lot lookup is on.
 - `#loc` and the collapsed copyright button are both 48 px circles, stacked bottom right. `--ah` holds the copyright box height so the pin stays above it.
-- The bottom panel has three sizes set by `size()` and saved in `OIH_panel`: `full` (all options), `slim` (map name, Revised/Original switch for 1901, slider) and `mini` (just the button). Slim must open by itself when a map is picked, and the slider must stay usable there. Tyler relies on this.
+- The bottom box stays small: map name, Options drop-down, shrink arrow, slider. Street names, lot lines, houses, numbers, pins and second map are in Options. It opens by itself when a map is picked and shrinks to one button (`size()`, saved in `OIH_panel`). Tyler did not want Revised/Original buttons; both 1901 maps are in the map list.
 - Slider ends read Today and the map's year. Do not bring back Faint/Solid.
 - Map type names are short: season and year plus a few words. Spring 2026 first, Summer 2017 second.
 - Locate asks the browser the way the original button did, then tries precise GPS, and always says what happened.
